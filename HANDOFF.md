@@ -38,3 +38,7 @@ Creator requested bracketed delivery cues for ElevenLabs. Episodes/02-Salo/Eleve
 ## Revision 005 • Final voice edit
 
 Use Episodes/02-Salo/Final/Salo-Final.mp4. Male track ends after Agaw ni Lola. Only Grandma delivers the last line. Final/Dialogue.wav is the edited stem. Final/finish.sh rebuilds from that and the previous clean master. Raw MP3s excluded. Verified 312 frames, 13 seconds and the final voice transition. Not posted to YouTube.
+
+## Revision 006 • Royal Salo study
+
+See Studies/Look03/README.md for observations, measured colors and differences. Review Royal-Salo.mp4 or smaller Preview.mp4. Courtyard.blend and render.py work together. The original Salo edit is unchanged. This is a castle look test pending review, with no public upload.
