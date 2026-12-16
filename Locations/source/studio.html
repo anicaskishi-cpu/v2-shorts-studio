@@ -1,0 +1,96 @@
+<!doctype html><html lang="fil"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>V2 • Location Studio</title><style>
+*{box-sizing:border-box}
+body{margin:0;font:15px/1.5 system-ui,sans-serif;color:#183632;background:#f7f3e8}
+header{height:68px;background:#143834;color:#fffdf4;display:flex;align-items:center;justify-content:space-between;padding:0 max(calc(50% - 500px),5vw);font-size:23px;font-weight:820;letter-spacing:-.9px}
+header b{color:#ffcc68}
+small,h3{font-size:11px;letter-spacing:1.6px;font-weight:800;text-transform:uppercase}
+main{max-width:984px;margin:24px auto;display:grid;grid-template-columns:minmax(280px,440px) 1fr;align-items:center;gap:48px;padding:0 24px}
+figure{margin:0;display:grid;place-items:center}
+canvas{width:auto;max-width:100%;max-height:calc(100vh - 127px);aspect-ratio:9/16;border-radius:17px;cursor:grab;touch-action:none;box-shadow:0 8px 35px #3324091c;background:#c3b298}
+canvas:active{cursor:grabbing}figcaption{color:#697a70;font-size:12px;margin-top:9px}
+h1{font-size:clamp(28px,3.3vw,40px);letter-spacing:-1.8px;line-height:1.03;margin:7px 0 15px}
+h3{margin:0;color:#8d5827}
+.row{display:flex;gap:10px;margin:11px 0 0;align-items:center}
+.row>*{min-width:0;flex:1}
+button,select{font:inherit;font-weight:650;font-size:14px;border:1px solid #d9d6c8;border-radius:10px;cursor:pointer;background:#fffef8;color:inherit;padding:11px;width:100%}
+button:hover,select:hover{border-color:#153d39}
+button.active{background:#183e3b;color:white;border-color:#183e3b}
+#sets button{padding:4px 4px 8px;font-size:12px;white-space:nowrap}#sets img{border-radius:7px;width:100%;height:86px;object-fit:cover;object-position:50% 33%;display:block;margin-bottom:7px}
+label{font-size:12px;font-weight:700;display:block}
+input{accent-color:#17443b;margin:0;vertical-align:middle}input[type=range]{width:100%}
+select{display:block;margin-top:5px}hr{border:0;border-top:1px solid #d6d4c8;margin:20px 0 14px}
+section p{font-size:13px;color:#51665d;margin:7px 0 0}
+#save{background:#ffcb63;border-color:#eeb956;padding:15px;flex:2}
+#save:disabled{opacity:.6}
+@media(max-width:735px){header{height:52px;font-size:18px}header small{font-size:9px}main{display:block;margin:12px auto;padding:0 15px;max-width:500px}canvas{max-height:45vh;border-radius:12px}section{margin:14px 0 28px}h1{font-size:25px}#sets img{height:55px}hr{margin:14px 0}}
+</style></head>
+<body>
+<header><div>Location Studio <b>V2</b></div><small>Cutout series &nbsp; / &nbsp; 01</small></header>
+<main>
+<figure><canvas id="scene" width="1080" height="1920"></canvas><figcaption>Drag the character to move it • 9:16</figcaption></figure>
+<section><h3>Choose a setting</h3><h1 id="heading"></h1><div class="row" id="sets"></div>
+<hr>
+<div class="row"><label>Character<select id="person"></select></label><label>Reaction<select id="face"></select></label></div>
+<div class="row"><label>Pose<select id="pose"></select></label><label>Wardrobe<select id="coat"></select></label></div>
+<div class="row"><label>Size <input aria-label="Size" id="scale" type="range" min="15" max="105" value="53"></label>
+<label>Head tilt <input aria-label="Tilt" type="range" min="-14" max="14" id="roll"></label></div>
+<div class="row"><label><input type="checkbox" id="blank"> &nbsp;Background only</label><label><input type="checkbox" id="mirror"> &nbsp;Flip character</label></div>
+<hr>
+<div class="row"><button id="reset">Reset shot</button><button id="save" disabled>↓ &nbsp; Save PNG</button></div>
+<p>1080 × 1920 • Offline preview. For a moving camera or prop changes, open the matching Blender set.</p>
+</section>
+</main>
+<script>
+const data=__CAST__;
+__ART__
+const pics=__SETS__;
+const $=id=>document.getElementById(id),cv=$('scene'),ctx=cv.getContext('2d');
+const E=Object.keys(data.faces),casts=data.people.map(m=>m.info),titles=['Sun Gate','Panaderya','Panaderya after dark'],names=['Gate','Bakery','Evening'];
+let idx=0,x,y,actor,version=0,drag=null;
+const images=pics.map((src,i)=>{
+ let img=new Image();img.src=src;
+ let btn=document.createElement('button');btn.append(img,['Sun Gate','Bakery','Evening'][i]);btn.onclick=()=>{idx=i;setBG();draw()};$('sets').appendChild(btn);return img
+});
+function setBG(){
+ $('heading').textContent=titles[idx];Array.from($('sets').children).forEach((b,i)=>b.classList.toggle('active',i===idx))
+}
+function list(id,arr){arr.forEach((n,i)=>$(id).add(new Option(n,i)))}
+list('person',casts.map(c=>c[0]));list('coat',casts.map(c=>c[3]));list('face',E);list('pose',gestures);
+function draw(){
+ if(!images[idx].naturalWidth)return;
+ ctx.drawImage(images[idx],0,0,1080,1920)
+ if($('blank').checked||!actor)return;
+ const h=+$('scale').value*19.2,w=h*9/16,dir=$('mirror').checked?-1:1;
+ ctx.save();ctx.translate(x,y);ctx.scale(dir,1);
+ let shade=ctx.createRadialGradient(0,0,1,0,0,w*.34);
+ shade.addColorStop(0,'#1c1127a1');shade.addColorStop(1,'#1c112700');
+ ctx.save();ctx.scale(1,.14);ctx.fillStyle=shade;ctx.fillRect(-w*.4,-w*.4,w*.8,w*.8);ctx.restore()
+ ctx.save();ctx.transform(1,0,dir*(idx===0?.62:-.56),-.134,0,0);ctx.filter='brightness(0) blur(6px)';ctx.globalAlpha=.24;ctx.drawImage(actor,-w/2,-.971*h,w,h);ctx.restore()
+ ctx.filter=['brightness(.91) saturate(.94)','brightness(.97) sepia(.09)','brightness(.78) saturate(.87) hue-rotate(-5deg)'][idx]
+ ctx.drawImage(actor,-w/2,-.971*h,w,h);ctx.restore();
+}
+async function update(){
+ let token=++version;$('save').disabled=true;
+ let im=new Image();im.src=URL.createObjectURL(new Blob([svg(+$('person').value,+$('coat').value,E[+$('face').value],+$('pose').value,+$('roll').value)],{type:'image/svg+xml'}));
+ await im.decode();URL.revokeObjectURL(im.src);
+ if(token!==version)return;
+ actor=im;draw();$('save').disabled=false
+}
+function react(){const k=+$('face').value;$('pose').value=accents[k];$('roll').value=tilt[k];update()}
+function changeCast(){const p=+$('person').value;$('coat').value=p;$('face').value=E.indexOf(casts[p][4]);$('blank').checked=false;react()}
+function reset(){
+ x=idx?441:466;y=idx?1514:1544;
+ $('scale').value=idx?50:49;$('person').value=idx?7:12;$('mirror').checked=false;
+ setBG();changeCast()
+}
+$('person').onchange=changeCast;$('face').onchange=react;
+for(const k of ['coat','pose','roll'])$(k).oninput=update;
+for(const k of ['blank','mirror','scale'])$(k).oninput=draw;
+cv.onpointerdown=e=>{cv.setPointerCapture(e.pointerId);drag=[e.clientX,e.clientY,x,y]};
+cv.onpointermove=e=>{if(!drag)return;const r=cv.getBoundingClientRect();x=Math.max(25,Math.min(1055,drag[2]+(e.clientX-drag[0])*1080/r.width));y=Math.max(220,Math.min(2320,drag[3]+(e.clientY-drag[1])*1920/r.height));draw()};
+cv.onlostpointercapture=()=>drag=null;
+$('reset').onclick=reset;
+$('save').onclick=()=>{let a=document.createElement('a');a.download=names[idx]+'-'+($('blank').checked?'Empty':casts[+$('person').value][0]+'-'+E[+$('face').value])+'.png';a.href=cv.toDataURL();a.click()};
+Promise.all(images.map(i=>i.decode())).then(reset)
+</script></body></html>

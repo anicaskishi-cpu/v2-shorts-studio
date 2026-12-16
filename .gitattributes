@@ -1,0 +1,8 @@
+# Preserve the original byte-level asset baseline on Windows, macOS and Linux.
+* -text
+*.png binary
+*.blend binary
+*.glb binary
+*.mp4 binary
+*.wav binary
+*.pdf binary

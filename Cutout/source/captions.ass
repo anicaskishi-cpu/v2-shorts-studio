@@ -1,0 +1,27 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Pop,Open Sans Extrabold,117,&H00FFFFFF,&H00FFFFFF,&H001A0D16,&H750B0510,-1,0,0,0,100,100,-1,0,1,9,7,5,0,0,0,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.02,0:00:00.42,Pop,,0,0,0,,{\pos(524,1370)\fscx90\fscy90\t(0,68,\fscx105\fscy105)\t(68,140,\fscx100\fscy100)}He spent
+Dialogue: 0,0:00:00.42,0:00:00.92,Pop,,0,0,0,,{\pos(524,1370)\fscx90\fscy90\t(0,68,\fscx105\fscy105)\t(68,140,\fscx100\fscy100)}his last
+Dialogue: 0,0:00:00.92,0:00:01.43,Pop,,0,0,0,,{\pos(524,1370)\fscx90\fscy90\t(0,68,\fscx105\fscy105)\t(68,140,\fscx100\fscy100)}dollar
+Dialogue: 0,0:00:01.43,0:00:02.14,Pop,,0,0,0,,{\pos(524,1370)\fscx90\fscy90\t(0,68,\fscx105\fscy105)\t(68,140,\fscx100\fscy100)}on chips.
+Dialogue: 0,0:00:02.99,0:00:03.48,Pop,,0,0,0,,{\pos(524,1370)\fscx90\fscy90\t(0,68,\fscx105\fscy105)\t(68,140,\fscx100\fscy100)}They got
+Dialogue: 0,0:00:03.48,0:00:04.17,Pop,,0,0,0,,{\pos(524,1370)\fscx90\fscy90\t(0,68,\fscx105\fscy105)\t(68,140,\fscx100\fscy100)}{\1c&H54DEFF&}stuck.
+Dialogue: 0,0:00:04.56,0:00:04.95,Pop,,0,0,0,,{\pos(524,1370)\fscx90\fscy90\t(0,68,\fscx105\fscy105)\t(68,140,\fscx100\fscy100)}Then the
+Dialogue: 0,0:00:04.95,0:00:05.39,Pop,,0,0,0,,{\pos(524,1370)\fscx90\fscy90\t(0,68,\fscx105\fscy105)\t(68,140,\fscx100\fscy100)}machine
+Dialogue: 0,0:00:05.39,0:00:05.81,Pop,,0,0,0,,{\pos(524,1370)\fscx90\fscy90\t(0,68,\fscx105\fscy105)\t(68,140,\fscx100\fscy100)}asked for
+Dialogue: 0,0:00:05.81,0:00:06.65,Pop,,0,0,0,,{\pos(524,1370)\fscx90\fscy90\t(0,68,\fscx105\fscy105)\t(68,140,\fscx100\fscy100)}{\1c&H54DEFF&}a tip.
+Dialogue: 0,0:00:07.75,0:00:08.11,Pop,,0,0,0,,{\pos(524,1370)\fscx90\fscy90\t(0,68,\fscx105\fscy105)\t(68,140,\fscx100\fscy100)}So he
+Dialogue: 0,0:00:08.11,0:00:08.52,Pop,,0,0,0,,{\pos(524,1370)\fscx90\fscy90\t(0,68,\fscx105\fscy105)\t(68,140,\fscx100\fscy100)}gave it
+Dialogue: 0,0:00:08.52,0:00:09.10,Pop,,0,0,0,,{\pos(524,1370)\fscx90\fscy90\t(0,68,\fscx105\fscy105)\t(68,140,\fscx100\fscy100)}one.
+Dialogue: 0,0:00:09.46,0:00:09.79,Pop,,0,0,0,,{\pos(524,1370)\fscx90\fscy90\t(0,68,\fscx105\fscy105)\t(68,140,\fscx100\fscy100)}Try
+Dialogue: 0,0:00:09.79,0:00:10.12,Pop,,0,0,0,,{\pos(524,1370)\fscx90\fscy90\t(0,68,\fscx105\fscy105)\t(68,140,\fscx100\fscy100)}doing your
+Dialogue: 0,0:00:10.12,0:00:10.76,Pop,,0,0,0,,{\pos(524,1370)\fscx90\fscy90\t(0,68,\fscx105\fscy105)\t(68,140,\fscx100\fscy100)}{\1c&H54DEFF&}job.

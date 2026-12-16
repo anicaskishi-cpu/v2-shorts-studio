@@ -1,0 +1,12 @@
+import fs from 'node:fs';
+import zlib from 'node:zlib';
+import {createRequire} from 'node:module';
+import path from 'node:path';
+import {fileURLToPath} from 'node:url';
+const where=path.dirname(fileURLToPath(import.meta.url));
+const modules=path.resolve(process.env.NODE_PATH||path.join(where,'node_modules'));
+const require=createRequire(path.join(modules,'esbuild','index.js'));
+const esbuild=require('esbuild');
+const read=x=>fs.readFileSync(path.resolve(where,x),'utf8');
+const js=esbuild.buildSync({entryPoints:[where+'/viewer.js'],minify:true,bundle:true,write:false,nodePaths:[modules]}).outputFiles[0].text;
+fs.writeFileSync(where+'/../CharacterStudio.html',read('viewer.html').replace('__DATA__',zlib.gzipSync(read('../assets/cast.json')).toString('base64')).replace('__SET__',zlib.gzipSync(read('../assets/stage.json'),{level:5}).toString('base64')).replace('__CODE__',()=>js).replace('__LICENSE__',read(modules+'/three/LICENSE')));

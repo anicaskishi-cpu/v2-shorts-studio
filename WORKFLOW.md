@@ -1,0 +1,7 @@
+# Production and transfer
+
+1. Open the project root. Read HANDOFF.md, PROJECT_MEMORY.md, STYLE_GUIDE.md and ASSET_LIBRARY.md. If present run python verify_v2.py. In a partial transfer identify missing files before editing. Check actual software versions. The previous setup used bpy 5.3.1 with Python 3.13, Node 24 and FFmpeg. See each folder README for exact build steps. HTML pickers run offline.
+2. Use the latest explicit brief. For a new episode create Episodes/NN-title and work in copies. Define the visual hook, failed attempt, reaction and payoff. Mark shots in frames at 24 fps. Cast from the existing sheets first.
+3. Block a still in Locations/LocationStudio.html. In Blender hide collection 90 for a clean set, append an editable actor from CastV2 and align feet, camera and light. For the pilot pipeline inspect Cutout/SKILL.md and source/story.py. Existing build scripts overwrite generated outputs. Run in a working copy.
+4. Test wide, action and reaction frames before the full render. Inspect foot contact, props behind or in front of hands, silhouette, clipping and captions. Export 1080 × 1920 vertical H.264, audio and a clean master. Check playback, audio sync, duration and final frame. Publish only on explicit instruction.
+5. At each switch update HANDOFF.md. Include all changed source, packed assets and outputs in the next transfer. Give each revision a unique name. Use the newest complete revision in one workspace at a time. Keep the prior copy until verified. Baseline checksums flag deliberate edits too.
