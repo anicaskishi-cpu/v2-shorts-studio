@@ -1,0 +1,22 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Pop,Open Sans Extrabold,117,&H00FFFFFF,&H00FFFFFF,&H001A0D16,&H750B0510,-1,0,0,0,100,100,-1,0,1,9,7,5,0,0,0,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.04,0:00:01.12,Pop,,0,0,0,,{\pos(511,1350)\fs87\fscx93\fscy93\t(0,85,\fscx100\fscy100)}My last dollar.
+Dialogue: 0,0:00:01.21,0:00:02.40,Pop,,0,0,0,,{\pos(511,1350)\fs93\fscx93\fscy93\t(0,85,\fscx100\fscy100)}Your last bag.
+Dialogue: 0,0:00:03.06,0:00:03.97,Pop,,0,0,0,,{\pos(511,1350)\fs116\fscx93\fscy93\t(0,85,\fscx100\fscy100)}{\1c&H54DEFF&}Seriously?
+Dialogue: 0,0:00:04.08,0:00:04.87,Pop,,0,0,0,,{\pos(511,1350)\fs109\fscx93\fscy93\t(0,85,\fscx100\fscy100)}I don’t even
+Dialogue: 0,0:00:04.87,0:00:05.74,Pop,,0,0,0,,{\pos(511,1350)\fs72\fscx93\fscy93\t(0,85,\fscx100\fscy100)}have my chips yet.
+Dialogue: 0,0:00:05.95,0:00:06.52,Pop,,0,0,0,,{\pos(511,1350)\fs109\fscx93\fscy93\t(0,85,\fscx100\fscy100)}And you want
+Dialogue: 0,0:00:06.52,0:00:07.24,Pop,,0,0,0,,{\pos(511,1350)\fs116\fscx93\fscy93\t(0,85,\fscx100\fscy100)}{\1c&H54DEFF&}a TIP?
+Dialogue: 0,0:00:07.81,0:00:08.25,Pop,,0,0,0,,{\pos(511,1350)\fs116\fscx93\fscy93\t(0,85,\fscx100\fscy100)}Fine.
+Dialogue: 0,0:00:08.25,0:00:09.15,Pop,,0,0,0,,{\pos(511,1350)\fs100\fscx93\fscy93\t(0,85,\fscx100\fscy100)}Here’s a tip.
+Dialogue: 0,0:00:09.59,0:00:10.77,Pop,,0,0,0,,{\pos(511,1350)\fs109\fscx93\fscy93\t(0,85,\fscx100\fscy100)}{\1c&H54DEFF&}DO YOUR JOB!
+Dialogue: 0,0:00:12.00,0:00:12.96,Pop,,0,0,0,,{\pos(511,1350)\fs116\fscx93\fscy93\t(0,85,\fscx100\fscy100)}Oh. Thanks.

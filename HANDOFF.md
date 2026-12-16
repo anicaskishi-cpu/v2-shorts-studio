@@ -14,3 +14,11 @@ Known limits — Blender location files have a 96-frame camera move and a static
 - Tests actually run and results
 - Pending work, blockers and next action
 - Files needed by the other workspace
+
+## Revision 002 • Episode 01, May Tip Pa?!
+
+The creator paused sales plans and requested a first review Short with a personal VO script. Episodes/01-Tip reuses the existing V2 pilot animation for a first-person performance. No new 3D shots. Preview.mp4 is a small Taglish review copy. Taglish.mp4 includes music, FX and captions. Record.mp4 has no text or dialogue. English.mp4 uses a synthetic scratch performance. Voiceover.txt has the recording cues.
+
+Verified 312 frames and 13 s of audio in the three full HD editions. Inspected caption placement, measured English audio peak and decoded the preview. Run edit.py inside the episode folder with numpy, soundfile, FFmpeg and Open Sans Extrabold. It can reuse English-guide.wav. Optional guide.py requires external Kokoro ONNX model and preset files.
+
+Next step is creator feedback or the recorded Taglish take. Fit the take, retain the spring and drop beats, retime captions and review before publication. Nothing published to YouTube.
