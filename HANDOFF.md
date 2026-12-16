@@ -34,3 +34,7 @@ Verification — decoded all three exports. Each has 312 frames and 13 seconds o
 ## Revision 004 • Tagalog script and second motion pass
 
 Creator requested bracketed delivery cues for ElevenLabs. Episodes/02-Salo/ElevenLabs.txt is plain paste-ready input. Voiceover.txt is the timing guide. The new animation and guide captions retain 13 seconds. No generated voice has been received or mixed. Next step is to sync the supplied audio, protecting the bite and silent final reaction.
+
+## Revision 005 • Final voice edit
+
+Use Episodes/02-Salo/Final/Salo-Final.mp4. Male track ends after Agaw ni Lola. Only Grandma delivers the last line. Final/Dialogue.wav is the edited stem. Final/finish.sh rebuilds from that and the previous clean master. Raw MP3s excluded. Verified 312 frames, 13 seconds and the final voice transition. Not posted to YouTube.
