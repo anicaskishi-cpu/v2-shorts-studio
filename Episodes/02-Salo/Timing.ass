@@ -9,13 +9,11 @@ Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour,
 Style: Pop,Open Sans Extrabold,117,&H00FFFFFF,&H00FFFFFF,&H001A0D16,&H750B0510,-1,0,0,0,100,100,-1,0,1,9,7,5,0,0,0,1
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 0,0:00:00.00,0:00:00.65,Pop,,0,0,0,,{\pos(512,1375)\fs132\fscx82\fscy82\t(0,75,\fscx105\fscy105)\t(75,133,\fscx100\fscy100)}Pag nasalo
-Dialogue: 0,0:00:00.65,0:00:01.23,Pop,,0,0,0,,{\pos(512,1375)\fs132\fscx82\fscy82\t(0,75,\fscx105\fscy105)\t(75,133,\fscx100\fscy100)}mo ’to,
-Dialogue: 0,0:00:01.23,0:00:02.01,Pop,,0,0,0,,{\pos(512,1375)\fs132\fscx82\fscy82\t(0,75,\fscx105\fscy105)\t(75,133,\fscx100\fscy100)}{\1c&H52E3FF&}LIBRE!
-Dialogue: 0,0:00:02.40,0:00:02.81,Pop,,0,0,0,,{\pos(512,1375)\fs132\fscx82\fscy82\t(0,75,\fscx105\fscy105)\t(75,133,\fscx100\fscy100)}Si Nico,
-Dialogue: 0,0:00:02.81,0:00:03.33,Pop,,0,0,0,,{\pos(512,1375)\fs132\fscx82\fscy82\t(0,75,\fscx105\fscy105)\t(75,133,\fscx100\fscy100)}{\1c&H52E3FF&}MVP.
-Dialogue: 0,0:00:03.36,0:00:03.98,Pop,,0,0,0,,{\pos(512,1375)\fs130\fscx82\fscy82\t(0,75,\fscx105\fscy105)\t(75,133,\fscx100\fscy100)}Nag-warm-up
-Dialogue: 0,0:00:03.98,0:00:04.44,Pop,,0,0,0,,{\pos(512,1375)\fs132\fscx82\fscy82\t(0,75,\fscx105\fscy105)\t(75,133,\fscx100\fscy100)}pa!
+Dialogue: 0,0:00:00.00,0:00:01.14,Pop,,0,0,0,,{\pos(512,1375)\fs95\fscx82\fscy82\t(0,75,\fscx105\fscy105)\t(75,133,\fscx100\fscy100)}Saluhin mo ’to,
+Dialogue: 0,0:00:01.14,0:00:02.01,Pop,,0,0,0,,{\pos(512,1375)\fs132\fscx82\fscy82\t(0,75,\fscx105\fscy105)\t(75,133,\fscx100\fscy100)}{\1c&H52E3FF&}LIBRE NA!
+Dialogue: 0,0:00:02.26,0:00:02.62,Pop,,0,0,0,,{\pos(512,1375)\fs132\fscx82\fscy82\t(0,75,\fscx105\fscy105)\t(75,133,\fscx100\fscy100)}Si Nico,
+Dialogue: 0,0:00:02.62,0:00:03.45,Pop,,0,0,0,,{\pos(512,1375)\fs89\fscx82\fscy82\t(0,75,\fscx105\fscy105)\t(75,133,\fscx100\fscy100)}{\1c&H52E3FF&}alas ng koponan.
+Dialogue: 0,0:00:03.45,0:00:04.44,Pop,,0,0,0,,{\pos(512,1375)\fs119\fscx82\fscy82\t(0,75,\fscx105\fscy105)\t(75,133,\fscx100\fscy100)}Nag-inat pa!
 Dialogue: 0,0:00:04.75,0:00:05.23,Pop,,0,0,0,,{\pos(512,1375)\fs132\fscx82\fscy82\t(0,75,\fscx105\fscy105)\t(75,133,\fscx100\fscy100)}Pasa
 Dialogue: 0,0:00:05.23,0:00:05.95,Pop,,0,0,0,,{\pos(512,1375)\fs132\fscx82\fscy82\t(0,75,\fscx105\fscy105)\t(75,133,\fscx100\fscy100)}{\1c&H52E3FF&}ni Maya…
 Dialogue: 0,0:00:06.39,0:00:06.99,Pop,,0,0,0,,{\pos(512,1420)\fs132\fscx82\fscy82\t(0,75,\fscx105\fscy105)\t(75,133,\fscx100\fscy100)}Talon

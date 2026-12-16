@@ -30,3 +30,7 @@ Creator retired the vending-machine idea and wants to record their own voice. Ne
 Next step is to review the motion and receive the creator's voice recording. Keep the crunch clear, match the read, retime any captions and mouth poses as needed. Keep prior masters and save changes separately. No YouTube upload.
 
 Verification — decoded all three exports. Each has 312 frames and 13 seconds of AAC audio. Reviewed the contact sheet and action frames. Tested the booth controls and WAV export using a simulated mic. No actual voice received.
+
+## Revision 004 • Tagalog script and second motion pass
+
+Creator requested bracketed delivery cues for ElevenLabs. Episodes/02-Salo/ElevenLabs.txt is plain paste-ready input. Voiceover.txt is the timing guide. The new animation and guide captions retain 13 seconds. No generated voice has been received or mixed. Next step is to sync the supplied audio, protecting the bite and silent final reaction.

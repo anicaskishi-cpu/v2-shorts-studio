@@ -43,3 +43,9 @@ node booth.cjs
 ```
 
 The guide uses gesture and facial cues. Final speech animation, caption timing and mix are pending the recorded take.
+
+## Tagalog performance edit
+
+Paste ElevenLabs.txt into Eleven v3 for the requested performance cues. Voiceover.txt is a separate timing guide. Audio tags suggest delivery and do not enforce timecodes. If an automatic pause misses the crunch, generate the five spoken blocks separately, omitting the standalone pause tags. Place them near 0.00, 2.26, 4.75, 8.55 and 10.93 seconds. Keep the bite at 8.33 seconds exposed. No speech track is included.
+
+The second motion pass staggers Nico's arms and legs, strengthens the bend before his leap and the rebound on landing, and gives Luz a faster entrance, head recoil and speaking beats. Retiming to the actual voice take is still pending.

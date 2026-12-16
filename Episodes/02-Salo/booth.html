@@ -17,7 +17,7 @@ li.on{background:#ffcb63;color:#102c29}li.beat{font-size:14px;font-weight:400;fo
 </section></main>
 <script>
 const $=s=>document.getElementById(s),film=$('film'),say=t=>$('status').textContent=t
-const lines=[[0,'Pag nasalo mo ’to, libre!'],[2.4,'Si Nico, MVP.'],[3.36,'Nag-warm-up pa!'],[4.75,'Pasa ni Maya…'],[6.39,'Talon ni Nico…'],[7.65,'[Kagat • pause]'],[8.55,'AGAW NI LOLA!'],[9.78,'[Nguyâ • pause]'],[10.93,'Wala bang kape?'],[12.06,'[Hold for Nico]']]
+const lines=[[0,'Saluhin mo ’to, libre na!'],[2.26,'Si Nico, alas ng koponan.'],[3.45,'Nag-inat pa!'],[4.75,'Pasa ni Maya…'],[6.39,'Talon ni Nico…'],[7.65,'[Kagat • pause]'],[8.55,'AGAW NI LOLA!'],[9.78,'[Nguyâ • pause]'],[10.93,'Wala bang kape?'],[12.06,'[Hold for Nico]']]
 lines.forEach(([a,l])=>{let el=document.createElement('li');el.innerHTML='<span>'+a.toFixed(2)+'</span>'+l;if(l.startsWith('['))el.className='beat';$('cues').append(el)})
 let ctx,mode='idle',stream,node,mic,blocks=[],activeTake,source,start,token=0
 function sync(){

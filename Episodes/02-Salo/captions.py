@@ -1,8 +1,8 @@
 from pathlib import Path
 head=Path('../../Cutout/source/captions.ass').read_text().split('Dialogue:')[0]
 lines=[
-(0,65,'Pag nasalo',0),(65,123,'mo ’to,',0),(123,201,'LIBRE!',1),
-(240,281,'Si Nico,',0),(281,333,'MVP.',1),(336,398,'Nag-warm-up',0),(398,444,'pa!',0),
+(0,114,'Saluhin mo ’to,',0),(114,201,'LIBRE NA!',1),
+(226,262,'Si Nico,',0),(262,345,'alas ng koponan.',1),(345,444,'Nag-inat pa!',0),
 (475,523,'Pasa',0),(523,595,'ni Maya…',1),
 (639,699,'Talon',0),(699,764,'ni Nico…',1),
 (855,902,'AGAW',0),(902,977,'NI LOLA!',1),

@@ -1,7 +1,7 @@
-SALÓ!  •  13 seconds  •  One-person Taglish voice-over
+SALÓ!  •  13 seconds  •  One-person Tagalog voice-over
 
-MAYA     “Pag nasalo mo ’to, libre!”
-SPORTS   “Si Nico, MVP. Nag-warm-up pa!”
+MAYA     “Saluhin mo ’to, libre na!”
+SPORTS   “Si Nico, alas ng koponan. Nag-inat pa!”
 SPORTS   “Pasa ni Maya… talon ni Nico…”
          [CRUNCH]
 SPORTS   “AGAW NI LOLA!”
@@ -11,8 +11,8 @@ Record one dry take. Leave a beat of silence at the end.
 You can send a longer take with extra space between lines.
 
 00.00–02.04   Maya • Parang nang-aasar. Idiin ang “libre.”
-02.40–03.31   Si Nico, MVP. • Pumasok na parang courtside commentator.
-03.36–04.44   Nag-warm-up pa! • Bahagyang tumawa.
+02.26–03.45   Si Nico, alas ng koponan. • Pumasok na parang courtside commentator.
+03.45–04.44   Nag-inat pa! • Bahagyang tumawa.
 04.75–05.95   Pasa ni Maya… • Bilisan. Bitaw ng tinapay sa 5.21.
 06.39–07.64   Talon ni Nico… • Pahabain ang “Ni-co” habang nasa ere.
 07.65–08.54   Huwag magsalita. Kagat sa 8.33.
