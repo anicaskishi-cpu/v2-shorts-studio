@@ -22,3 +22,11 @@ The creator paused sales plans and requested a first review Short with a persona
 Verified 312 frames and 13 s of audio in the three full HD editions. Inspected caption placement, measured English audio peak and decoded the preview. Run edit.py inside the episode folder with numpy, soundfile, FFmpeg and Open Sans Extrabold. It can reuse English-guide.wav. Optional guide.py requires external Kokoro ONNX model and preset files.
 
 Next step is creator feedback or the recorded Taglish take. Fit the take, retain the spring and drop beats, retime captions and review before publication. Nothing published to YouTube.
+
+## Revision 003 • Salo! at the bakery
+
+Creator retired the vending-machine idea and wants to record their own voice. New original Episode 02 in Episodes/02-Salo has Maya, Nico and Lola Luz, animated in 3D bakery scenery with 2.5D mesh characters, moving cameras, whip pans, a throw, interception, chew and double take. This is the first candidate for publication in the new direction. See README.md in the episode folder for the shot map and build process. No voice has been recorded for this cut.
+
+Next step is to review the motion and receive the creator's voice recording. Keep the crunch clear, match the read, retime any captions and mouth poses as needed. Keep prior masters and save changes separately. No YouTube upload.
+
+Verification — decoded all three exports. Each has 312 frames and 13 seconds of AAC audio. Reviewed the contact sheet and action frames. Tested the booth controls and WAV export using a simulated mic. No actual voice received.

@@ -1,0 +1,85 @@
+<!doctype html><html lang="fil"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Salo! • Voice booth</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#132929;color:#fffae9;font:16px/1.4 system-ui}main{display:grid;grid-template-columns:minmax(240px,370px) minmax(320px,440px);gap:45px;align-items:center;justify-content:center;margin:4vh auto;padding:0 20px}
+video{display:block;width:100%;border-radius:20px;background:#0a1717;max-height:90vh}small{font-size:12px;text-transform:uppercase;letter-spacing:2px;color:#ffcd60;font-weight:800}
+h1{font-size:48px;margin:0;letter-spacing:-2px}p{font-size:14px;color:#c2d1cb;margin:6px 0 16px}
+ul{list-style:none;padding:0;margin:18px 0}li{padding:10px 8px;border-bottom:1px solid #ffffff25;font-size:18px;font-weight:650;border-radius:5px}li span{display:inline-block;width:62px;font-size:13px;font-weight:700;font-variant-numeric:tabular-nums;opacity:.72}
+li.on{background:#ffcb63;color:#102c29}li.beat{font-size:14px;font-weight:400;font-style:italic}
+.actions{display:grid;grid-template-columns:1fr 1fr;gap:9px}button{cursor:pointer;font:700 14px system-ui;border:none;background:#e7f1df;color:#193734;border-radius:10px;padding:13px 6px}button:disabled{opacity:.4;cursor:default}#rec{background:#ffcb63}#status{min-height:40px;color:#ffe39a;font-size:15px;margin:14px 0 0}
+@media(max-width:695px){main{display:block;max-width:460px;margin:12px auto;padding:0 12px}video{height:36vh}h1{font-size:26px;display:inline;margin-left:10px}small{font-size:10px}li{font-size:15px;padding:5px}ul{margin:5px 0 10px}p{font-size:12px;margin:0}button{padding:10px}}
+</style>
+<main><video id="film" playsinline preload="auto" src="data:video/mp4;base64,__FILM__"></video><section>
+<small>V2 Shorts • Voice booth</small><h1>Salo!</h1>
+<p>Rehearse first. Record with the video muted. Your take stays in this tab until you save it. No uploads.</p>
+<ul id="cues"></ul>
+<div class="actions"><button id="watch">Watch guide</button><button id="rec">● Record voice</button><button id="hear" disabled>Play with take</button><button id="save" disabled>Save voice WAV</button></div>
+<p id="status" aria-live="polite">Open locally in desktop Chrome. Allow mic access when ready.</p>
+</section></main>
+<script>
+const $=s=>document.getElementById(s),film=$('film'),say=t=>$('status').textContent=t
+const lines=[[0,'Pag nasalo mo ’to, libre!'],[2.4,'Si Nico, MVP.'],[3.36,'Nag-warm-up pa!'],[4.75,'Pasa ni Maya…'],[6.39,'Talon ni Nico…'],[7.65,'[Kagat • pause]'],[8.55,'AGAW NI LOLA!'],[9.78,'[Nguyâ • pause]'],[10.93,'Wala bang kape?'],[12.06,'[Hold for Nico]']]
+lines.forEach(([a,l])=>{let el=document.createElement('li');el.innerHTML='<span>'+a.toFixed(2)+'</span>'+l;if(l.startsWith('['))el.className='beat';$('cues').append(el)})
+let ctx,mode='idle',stream,node,mic,blocks=[],activeTake,source,start,token=0
+function sync(){
+ const t=film.currentTime
+ Array.from($('cues').children).forEach((el,i)=>el.classList.toggle('on',mode!=='idle'&&mode!=='count'&&t>=lines[i][0]&&t<(lines[i+1]?.[0]??13)))
+ if(mode!=='idle')requestAnimationFrame(sync)
+}
+function buttons(){
+ $('watch').textContent=mode==='idle'?'Watch guide':'Stop'
+ $('rec').disabled=mode!=='idle'
+ $('rec').textContent=activeTake?'● Retake':'● Record voice'
+ $('save').disabled=$('hear').disabled=!activeTake||mode!=='idle'
+}
+function end(done=false){
+ token++
+ const was=mode;mode='idle';film.pause();film.muted=false
+ if(node){node.disconnect();node.onaudioprocess=null;node=null}
+ if(mic){mic.disconnect();mic=null}
+ stream?.getTracks().forEach(t=>t.stop());stream=null
+ if(source){source.stop();source=null}
+ if(was==='rec'&&done&&blocks.length){
+  const s=ctx.sampleRate
+  let buf=ctx.createBuffer(1,s*13,s),out=buf.getChannelData(0)
+  for(const [when,chunk] of blocks){
+   const i=Math.round((when-start)*s),lo=Math.max(0,-i),hi=Math.min(chunk.length,out.length-i)
+   if(hi>lo)out.set(chunk.subarray(lo,hi),Math.max(i,0))
+  }
+  activeTake=buf;say(out.some(x=>Math.abs(x)>.008)?'Take ready. Listen, then save your WAV before closing.':'Very quiet take. Check your microphone and try again.')
+ }else say(done?'Ready for another take.':'Stopped.')
+ blocks=[];buttons()
+}
+async function run(kind){
+ if(mode!=='idle'){end();return}
+ const id=++token
+ mode='count';buttons();film.currentTime=0
+ try{
+ if(kind!=='watch'){
+  ctx??=new AudioContext({sampleRate:48000});await ctx.resume()
+ }
+ if(kind==='rec'){
+  say('Allow microphone access…')
+  const input=await navigator.mediaDevices.getUserMedia({audio:{channelCount:1,echoCancellation:false,autoGainControl:false}})
+  if(token!==id){input.getTracks().forEach(t=>t.stop());return}
+  stream=input;mic=ctx.createMediaStreamSource(stream);node=ctx.createScriptProcessor(2048,1,1)
+  node.onaudioprocess=e=>{if(mode==='rec')blocks.push([ctx.currentTime-2048/ctx.sampleRate,e.inputBuffer.getChannelData(0).slice()])}
+  mic.connect(node);node.connect(ctx.destination)
+  for(let n=3;n;n--){say('Ready in '+n+'…');await new Promise(r=>setTimeout(r,1000));if(token!==id)return}
+ }
+ film.muted=kind==='rec';film.volume=kind==='hear'?.46:1
+ await film.play();if(id!==token)return
+ mode=kind;start=ctx?.currentTime;sync()
+ if(kind==='hear'){source=ctx.createBufferSource();source.buffer=activeTake;source.connect(ctx.destination);source.start()}
+ say(kind==='rec'?'● Recording • 13 seconds':kind==='hear'?'Your voice + music + effects':'Timing guide • music and effects')
+ }catch(err){end();say('Could not start. Check browser permissions or use a phone recorder. '+err.name)}
+}
+film.onended=()=>end(true)
+$('watch').onclick=()=>run('watch');$('rec').onclick=()=>run('rec');$('hear').onclick=()=>run('hear')
+$('save').onclick=()=>{
+ const samples=activeTake.getChannelData(0),b=new ArrayBuffer(44+2*samples.length),d=new DataView(b),sr=activeTake.sampleRate
+ const str=(n,t)=>[...t].forEach((c,k)=>d.setUint8(n+k,c.charCodeAt(0))),u=(i,v)=>d.setUint32(i,v,true)
+ str(0,'RIFF');u(4,b.byteLength-8);str(8,'WAVEfmt ');u(16,16);u(20,65537);u(24,sr);u(28,sr*2);u(32,1048578);str(36,'data');u(40,b.byteLength-44)
+ samples.forEach((v,i)=>d.setInt16(44+i*2,Math.min(1,Math.max(-1,v))*32767,true))
+ const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([b],{type:'audio/wav'}));a.download='Salo-Voice.wav';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000)
+}
+</script></html>
