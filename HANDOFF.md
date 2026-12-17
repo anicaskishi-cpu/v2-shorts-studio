@@ -46,3 +46,7 @@ See Studies/Look03/README.md for observations, measured colors and differences. 
 ## Revision 007 • Lubang
 
 Review Episodes/03-Lubang/Lubang.mp4 or Preview.mp4. 45 seconds with English captions and the supplied Adam voice, condensed pauses and pitch-preserving tempo change. The Blender staging uses props and sets throughout. Clean.mp4 has no captions. The 48-cue SRT, sound stems and rebuilding notes are in the same folder. No public upload.
+
+## Revision 008 • Wharf review
+
+Episodes/03-Lubang/Wharf/Wharf.mp4 is a new 8-second 1080p30 study, separate from the 45-second edit. It pairs the wooden outrigger with the leaflet action, animated fictional local residents Lina and Tomas and six timed subtitles. Banca.blend is a reusable Cycles asset. The rendered review uses the OpenGL workflow and a photographic panorama for the background. This scene is awaiting feedback. Do not treat it as approval of the old 45-second cut.

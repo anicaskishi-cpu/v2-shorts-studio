@@ -1,0 +1,17 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Pop,Open Sans Extrabold,117,&H00FFFFFF,&H00FFFFFF,&H001A0D16,&H750B0510,-1,0,0,0,100,100,-1,0,1,9,5,5,0,0,0,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:03.12,0:00:03.66,Pop,,0,0,0,,{\pos(508,1310)\fs110\fscx87\fscy87\t(0,74,\fscx103\fscy103)\t(74,128,\fscx100\fscy100)}Even when
+Dialogue: 0,0:00:03.66,0:00:04.55,Pop,,0,0,0,,{\pos(508,1310)\fs98\fscx87\fscy87\t(0,74,\fscx103\fscy103)\t(74,128,\fscx100\fscy100)}planes dropped
+Dialogue: 0,0:00:04.55,0:00:05.10,Pop,,0,0,0,,{\pos(508,1310)\fs110\fscx87\fscy87\t(0,74,\fscx103\fscy103)\t(74,128,\fscx100\fscy100)\1c&H6097FF&}leaflets
+Dialogue: 0,0:00:05.10,0:00:05.78,Pop,,0,0,0,,{\pos(508,1310)\fs110\fscx87\fscy87\t(0,74,\fscx103\fscy103)\t(74,128,\fscx100\fscy100)}announcing
+Dialogue: 0,0:00:05.78,0:00:06.24,Pop,,0,0,0,,{\pos(508,1310)\fs110\fscx87\fscy87\t(0,74,\fscx103\fscy103)\t(74,128,\fscx100\fscy100)}the war
+Dialogue: 0,0:00:06.24,0:00:06.88,Pop,,0,0,0,,{\pos(508,1310)\fs110\fscx87\fscy87\t(0,74,\fscx103\fscy103)\t(74,128,\fscx100\fscy100)}was over,
