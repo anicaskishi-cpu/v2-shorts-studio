@@ -42,3 +42,7 @@ Use Episodes/02-Salo/Final/Salo-Final.mp4. Male track ends after Agaw ni Lola. O
 ## Revision 006 • Royal Salo study
 
 See Studies/Look03/README.md for observations, measured colors and differences. Review Royal-Salo.mp4 or smaller Preview.mp4. Courtyard.blend and render.py work together. The original Salo edit is unchanged. This is a castle look test pending review, with no public upload.
+
+## Revision 007 • Lubang
+
+Review Episodes/03-Lubang/Lubang.mp4 or Preview.mp4. 45 seconds with English captions and the supplied Adam voice, condensed pauses and pitch-preserving tempo change. The Blender staging uses props and sets throughout. Clean.mp4 has no captions. The 48-cue SRT, sound stems and rebuilding notes are in the same folder. No public upload.
