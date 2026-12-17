@@ -50,3 +50,7 @@ Review Episodes/03-Lubang/Lubang.mp4 or Preview.mp4. 45 seconds with English cap
 ## Revision 008 • Wharf review
 
 Episodes/03-Lubang/Wharf/Wharf.mp4 is a new 8-second 1080p30 study, separate from the 45-second edit. It pairs the wooden outrigger with the leaflet action, animated fictional local residents Lina and Tomas and six timed subtitles. Banca.blend is a reusable Cycles asset. The rendered review uses the OpenGL workflow and a photographic panorama for the background. This scene is awaiting feedback. Do not treat it as approval of the old 45-second cut.
+
+## Revision 009 • Original V2 cast styling restored
+
+Episodes/03-Lubang/Wharf/Wharf.mp4 uses the original Maya and Nico V2 drawings with coastal outfits. The original wharf environment, outrigger shot and audio remain in place. The read and shared reaction have revised framing. The 45-second parent film is unchanged.

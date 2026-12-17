@@ -2,7 +2,6 @@ from pathlib import Path
 here=Path(__file__).resolve().parent
 base=(here.parent/'render.py').read_text().split('exec(src)')[0]
 exec(base.replace('here.parents[1]','here.parents[2]').replace('here/(n+', 'here.parent/(n+').replace('Lubang.blend','Wharf.blend').replace('from shots import starts','starts=[0,1.2,2.067,2.7,3.7,4.633,5.6]').replace('range(1,1081)','range(1,241)').replace('(f-1)/24','(f-1)/30').replace('1-abs(t-starts[i])/.157','1-abs(t-starts[i])/.104').replace('i in [1,2,3,6,7,10,14,15,17,22]','i in [2,3,4]').replace('i in [4,5,8,9,11,12,13,16,18,20,21]','i in [1,5]').replace('(.32*amt','(.18*amt').replace('(0,.172*amt)','(.025*amt,.057*amt)'))
-src=src.replace('vec3(.976,.966,.979),vec3(.823,.787,.862)','c*vec3(1.,1.02,1.06),c*vec3(.735,.65,.68)').replace('col-=.059','col-=.033').replace('col+=.014*dust','col+=.01*dust')
 src=src.replace('if(type!=5.){\n  col+=vec3(.95','if(type>4. && type!=5.){\n  col+=vec3(.95').replace('3.4,abs(dist-focus))*1.78','4.7,abs(dist-focus))*2.05')
 src=src.replace('typ=5 if','typ=14 if "deck" in c else 5 if').replace('uniform float seconds;', '''uniform sampler2D ocean,deck,relief,mirror;
 uniform mat4 mp;
@@ -68,14 +67,14 @@ for j,(e,a,h) in enumerate([((-4.82,4.37,2.68),(-.6,7.55,-.16),8.67),((-5.6,4.88
 src=src.replace('uniform float seconds;', 'uniform vec3 heel0,heel1,heel2,heel3; uniform float seconds;').replace(" pr['seconds']=", """ for k,o in enumerate(boots):
   pr['heel'+str(k)]=o.matrix_world.translation
  pr['seconds']=""").replace('G=Geometry()',"""G=Geometry()
-boots=[o for o in s.objects if o.name.startswith('Sandals')]""")
+boots=[o for o in s.objects if o.name.startswith('Foot contact')]""")
 src=src.replace('if(type==14.){','''if(type==14.){''').replace('*.034;','*.029;').replace('smoothstep(8.,27.,P.y)','smoothstep(9.5,19.5,length(P.xy-eye.xy))')
 src=src.replace(' pixel=vec4(col,1.);','''
  if(type==14.){
   vec3 feet[4]=vec3[4](heel0,heel1,heel2,heel3);
   for(int j=0;j<4;j++){
    vec3 delta=feet[j]-P;
-   float q=length(delta*vec3(4.6,7.,4.));
+   float q=length(delta*vec3(6.8,10.,5.));
    col*=1.-.77*exp(-q*q)-.14*exp(-q*.38);
   }
  }
