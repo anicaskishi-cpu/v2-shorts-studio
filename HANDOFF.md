@@ -54,3 +54,7 @@ Episodes/03-Lubang/Wharf/Wharf.mp4 is a new 8-second 1080p30 study, separate fro
 ## Revision 009 • Original V2 cast styling restored
 
 Episodes/03-Lubang/Wharf/Wharf.mp4 uses the original Maya and Nico V2 drawings with coastal outfits. The original wharf environment, outrigger shot and audio remain in place. The read and shared reaction have revised framing. The 45-second parent film is unchanged.
+
+## Revision 010 • Full island film
+
+Use Episodes/03-Lubang/Full/Island.mp4 for the current 45-second cut. Preview.mp4 is smaller, Island-Clean.mp4 omits overlays, and Island.srt contains the English narration captions. Island.blend and Harbour.blend are complementary sources. Camera transitions now use eased aerial travel and straight cuts. The fictional island residents appear in 1944–45 and 1974. The earlier 8-second test and the first object study are preserved separately. No public upload.

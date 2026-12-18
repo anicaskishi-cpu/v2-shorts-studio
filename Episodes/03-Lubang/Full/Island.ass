@@ -1,0 +1,73 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Pop,Open Sans Extrabold,117,&H00FFFFFF,&H00FFFFFF,&H001A0D16,&H750B0510,-1,0,0,0,100,100,-1,0,1,9,5,5,0,0,0,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.97,Pop,,0,0,0,,{\pos(508,1310)\fs110\fscx87\fscy87\t(0,74,\fscx103\fscy103)\t(74,128,\fscx100\fscy100)}This soldier
+Dialogue: 0,0:00:00.97,0:00:01.90,Pop,,0,0,0,,{\pos(508,1310)\fs105\fscx87\fscy87\t(0,74,\fscx103\fscy103)\t(74,128,\fscx100\fscy100)}kept fighting
+Dialogue: 0,0:00:01.90,0:00:02.86,Pop,,0,0,0,,{\pos(508,1310)\fs110\fscx87\fscy87\t(0,74,\fscx103\fscy103)\t(74,128,\fscx100\fscy100)\1c&H6097FF&}World War II
+Dialogue: 0,0:00:02.86,0:00:03.56,Pop,,0,0,0,,{\pos(508,1310)\fs110\fscx87\fscy87\t(0,74,\fscx103\fscy103)\t(74,128,\fscx100\fscy100)}for almost
+Dialogue: 0,0:00:03.56,0:00:04.56,Pop,,0,0,0,,{\pos(508,1310)\fs110\fscx87\fscy87\t(0,74,\fscx103\fscy103)\t(74,128,\fscx100\fscy100)\1c&H6097FF&}30 years
+Dialogue: 0,0:00:04.56,0:00:05.46,Pop,,0,0,0,,{\pos(508,1310)\fs91\fscx87\fscy87\t(0,74,\fscx103\fscy103)\t(74,128,\fscx100\fscy100)}after it ended.
+Dialogue: 0,0:00:05.46,0:00:07.04,Pop,,0,0,0,,{\pos(508,1428)\fs110\fscx87\fscy87\t(0,74,\fscx103\fscy103)\t(74,128,\fscx100\fscy100)}In 1944,
+Dialogue: 0,0:00:07.04,0:00:07.78,Pop,,0,0,0,,{\pos(508,1428)\fs110\fscx87\fscy87\t(0,74,\fscx103\fscy103)\t(74,128,\fscx100\fscy100)}a Japanese
+Dialogue: 0,0:00:07.78,0:00:08.86,Pop,,0,0,0,,{\pos(508,1428)\fs105\fscx87\fscy87\t(0,74,\fscx103\fscy103)\t(74,128,\fscx100\fscy100)}soldier named
+Dialogue: 0,0:00:08.86,0:00:09.79,Pop,,0,0,0,,{\pos(508,1428)\fs110\fscx87\fscy87\t(0,74,\fscx103\fscy103)\t(74,128,\fscx100\fscy100)\1c&H6097FF&}Hiroo Onoda
+Dialogue: 0,0:00:09.79,0:00:10.48,Pop,,0,0,0,,{\pos(508,1310)\fs110\fscx87\fscy87\t(0,74,\fscx103\fscy103)\t(74,128,\fscx100\fscy100)}was sent to
+Dialogue: 0,0:00:10.48,0:00:11.44,Pop,,0,0,0,,{\pos(508,1310)\fs98\fscx87\fscy87\t(0,74,\fscx103\fscy103)\t(74,128,\fscx100\fscy100)}a small island
+Dialogue: 0,0:00:11.44,0:00:12.56,Pop,,0,0,0,,{\pos(508,1310)\fs73\fscx87\fscy87\t(0,74,\fscx103\fscy103)\t(74,128,\fscx100\fscy100)\1c&H6097FF&}in the Philippines.
+Dialogue: 0,0:00:12.56,0:00:13.22,Pop,,0,0,0,,{\pos(508,1428)\fs110\fscx87\fscy87\t(0,74,\fscx103\fscy103)\t(74,128,\fscx100\fscy100)}His orders
+Dialogue: 0,0:00:13.22,0:00:14.09,Pop,,0,0,0,,{\pos(508,1428)\fs110\fscx87\fscy87\t(0,74,\fscx103\fscy103)\t(74,128,\fscx100\fscy100)}were simple.
+Dialogue: 0,0:00:14.09,0:00:15.37,Pop,,0,0,0,,{\pos(508,1428)\fs86\fscx87\fscy87\t(0,74,\fscx103\fscy103)\t(74,128,\fscx100\fscy100)\1c&H6097FF&}Never surrender.
+Dialogue: 0,0:00:15.37,0:00:16.72,Pop,,0,0,0,,{\pos(508,1310)\fs91\fscx87\fscy87\t(0,74,\fscx103\fscy103)\t(74,128,\fscx100\fscy100)}And stay alive.
+Dialogue: 0,0:00:16.72,0:00:17.70,Pop,,0,0,0,,{\pos(508,1310)\fs98\fscx87\fscy87\t(0,74,\fscx103\fscy103)\t(74,128,\fscx100\fscy100)}But when Japan
+Dialogue: 0,0:00:17.70,0:00:18.49,Pop,,0,0,0,,{\pos(508,1310)\fs110\fscx87\fscy87\t(0,74,\fscx103\fscy103)\t(74,128,\fscx100\fscy100)}surrendered
+Dialogue: 0,0:00:18.49,0:00:19.76,Pop,,0,0,0,,{\pos(508,1310)\fs110\fscx87\fscy87\t(0,74,\fscx103\fscy103)\t(74,128,\fscx100\fscy100)\1c&H6097FF&}in 1945,
+Dialogue: 0,0:00:19.76,0:00:20.40,Pop,,0,0,0,,{\pos(508,1310)\fs110\fscx87\fscy87\t(0,74,\fscx103\fscy103)\t(74,128,\fscx100\fscy100)}he refused
+Dialogue: 0,0:00:20.40,0:00:21.28,Pop,,0,0,0,,{\pos(508,1310)\fs98\fscx87\fscy87\t(0,74,\fscx103\fscy103)\t(74,128,\fscx100\fscy100)}to believe it.
+Dialogue: 0,0:00:21.28,0:00:21.82,Pop,,0,0,0,,{\pos(508,1310)\fs110\fscx87\fscy87\t(0,74,\fscx103\fscy103)\t(74,128,\fscx100\fscy100)}Even when
+Dialogue: 0,0:00:21.82,0:00:22.71,Pop,,0,0,0,,{\pos(508,1310)\fs98\fscx87\fscy87\t(0,74,\fscx103\fscy103)\t(74,128,\fscx100\fscy100)}planes dropped
+Dialogue: 0,0:00:22.71,0:00:23.26,Pop,,0,0,0,,{\pos(508,1310)\fs110\fscx87\fscy87\t(0,74,\fscx103\fscy103)\t(74,128,\fscx100\fscy100)\1c&H6097FF&}leaflets
+Dialogue: 0,0:00:23.26,0:00:23.94,Pop,,0,0,0,,{\pos(508,1310)\fs110\fscx87\fscy87\t(0,74,\fscx103\fscy103)\t(74,128,\fscx100\fscy100)}announcing
+Dialogue: 0,0:00:23.94,0:00:24.40,Pop,,0,0,0,,{\pos(508,1310)\fs110\fscx87\fscy87\t(0,74,\fscx103\fscy103)\t(74,128,\fscx100\fscy100)}the war
+Dialogue: 0,0:00:24.40,0:00:25.04,Pop,,0,0,0,,{\pos(508,1310)\fs110\fscx87\fscy87\t(0,74,\fscx103\fscy103)\t(74,128,\fscx100\fscy100)}was over,
+Dialogue: 0,0:00:25.04,0:00:25.67,Pop,,0,0,0,,{\pos(508,1310)\fs110\fscx87\fscy87\t(0,74,\fscx103\fscy103)\t(74,128,\fscx100\fscy100)}he thought
+Dialogue: 0,0:00:25.67,0:00:26.01,Pop,,0,0,0,,{\pos(508,1310)\fs110\fscx87\fscy87\t(0,74,\fscx103\fscy103)\t(74,128,\fscx100\fscy100)}it was
+Dialogue: 0,0:00:26.01,0:00:27.04,Pop,,0,0,0,,{\pos(508,1310)\fs91\fscx87\fscy87\t(0,74,\fscx103\fscy103)\t(74,128,\fscx100\fscy100)\1c&H6097FF&}an enemy trick.
+Dialogue: 0,0:00:27.04,0:00:27.90,Pop,,0,0,0,,{\pos(508,1310)\fs110\fscx87\fscy87\t(0,74,\fscx103\fscy103)\t(74,128,\fscx100\fscy100)}So he stayed
+Dialogue: 0,0:00:27.90,0:00:28.28,Pop,,0,0,0,,{\pos(508,1310)\fs110\fscx87\fscy87\t(0,74,\fscx103\fscy103)\t(74,128,\fscx100\fscy100)}hidden
+Dialogue: 0,0:00:28.28,0:00:29.04,Pop,,0,0,0,,{\pos(508,1310)\fs105\fscx87\fscy87\t(0,74,\fscx103\fscy103)\t(74,128,\fscx100\fscy100)}in the jungle
+Dialogue: 0,0:00:29.04,0:00:30.23,Pop,,0,0,0,,{\pos(508,1310)\fs110\fscx87\fscy87\t(0,74,\fscx103\fscy103)\t(74,128,\fscx100\fscy100)\1c&H6097FF&}for decades.
+Dialogue: 0,0:00:30.23,0:00:31.82,Pop,,0,0,0,,{\pos(508,1310)\fs110\fscx87\fscy87\t(0,74,\fscx103\fscy103)\t(74,128,\fscx100\fscy100)}Until 1974,
+Dialogue: 0,0:00:31.82,0:00:32.71,Pop,,0,0,0,,{\pos(508,1310)\fs91\fscx87\fscy87\t(0,74,\fscx103\fscy103)\t(74,128,\fscx100\fscy100)}when his former
+Dialogue: 0,0:00:32.71,0:00:33.57,Pop,,0,0,0,,{\pos(508,1310)\fs110\fscx87\fscy87\t(0,74,\fscx103\fscy103)\t(74,128,\fscx100\fscy100)}commanding
+Dialogue: 0,0:00:33.57,0:00:34.24,Pop,,0,0,0,,{\pos(508,1310)\fs110\fscx87\fscy87\t(0,74,\fscx103\fscy103)\t(74,128,\fscx100\fscy100)}officer
+Dialogue: 0,0:00:34.24,0:00:35.14,Pop,,0,0,0,,{\pos(508,1310)\fs110\fscx87\fscy87\t(0,74,\fscx103\fscy103)\t(74,128,\fscx100\fscy100)}finally came
+Dialogue: 0,0:00:35.14,0:00:36.32,Pop,,0,0,0,,{\pos(508,1310)\fs105\fscx87\fscy87\t(0,74,\fscx103\fscy103)\t(74,128,\fscx100\fscy100)}to the island
+Dialogue: 0,0:00:36.32,0:00:37.67,Pop,,0,0,0,,{\pos(508,1428)\fs98\fscx87\fscy87\t(0,74,\fscx103\fscy103)\t(74,128,\fscx100\fscy100)}and personally
+Dialogue: 0,0:00:37.67,0:00:38.66,Pop,,0,0,0,,{\pos(508,1428)\fs110\fscx87\fscy87\t(0,74,\fscx103\fscy103)\t(74,128,\fscx100\fscy100)}ordered him
+Dialogue: 0,0:00:38.66,0:00:39.85,Pop,,0,0,0,,{\pos(508,1428)\fs81\fscx87\fscy87\t(0,74,\fscx103\fscy103)\t(74,128,\fscx100\fscy100)\1c&H6097FF&}to stop fighting.
+Dialogue: 0,0:00:39.85,0:00:41.28,Pop,,0,0,0,,{\pos(508,1310)\fs110\fscx87\fscy87\t(0,74,\fscx103\fscy103)\t(74,128,\fscx100\fscy100)}World War II
+Dialogue: 0,0:00:41.28,0:00:42.22,Pop,,0,0,0,,{\pos(508,1310)\fs110\fscx87\fscy87\t(0,74,\fscx103\fscy103)\t(74,128,\fscx100\fscy100)}had ended…
+Dialogue: 0,0:00:42.22,0:00:43.44,Pop,,0,0,0,,{\pos(508,1310)\fs110\fscx87\fscy87\t(0,74,\fscx103\fscy103)\t(74,128,\fscx100\fscy100)\1c&H6097FF&}29 years
+Dialogue: 0,0:00:43.44,0:00:44.86,Pop,,0,0,0,,{\pos(508,1310)\fs110\fscx87\fscy87\t(0,74,\fscx103\fscy103)\t(74,128,\fscx100\fscy100)\1c&H6097FF&}earlier.
+Dialogue: 0,0:00:10.07,0:00:12.46,Pop,,0,0,0,,{\move(540,222,540,261,0,220)\fad(129,159)\fs49\bord6\shad2}L U B A N G   •   1 9 4 4
+Dialogue: 0,0:00:30.40,0:00:32.59,Pop,,0,0,0,,{\move(540,222,540,261,0,220)\fad(129,159)\fs49\bord6\shad2}L U B A N G   •   1 9 7 4
+Dialogue: 0,0:00:28.68,0:00:28.81,Pop,,0,0,0,,{\fs146\pos(534,384)\bord7\shad6}1945
+Dialogue: 0,0:00:28.81,0:00:28.94,Pop,,0,0,0,,{\fs146\pos(534,384)\bord7\shad6}1947
+Dialogue: 0,0:00:28.94,0:00:29.07,Pop,,0,0,0,,{\fs146\pos(534,384)\bord7\shad6}1950
+Dialogue: 0,0:00:29.07,0:00:29.20,Pop,,0,0,0,,{\fs146\pos(534,384)\bord7\shad6}1953
+Dialogue: 0,0:00:29.20,0:00:29.33,Pop,,0,0,0,,{\fs146\pos(534,384)\bord7\shad6}1956
+Dialogue: 0,0:00:29.33,0:00:29.46,Pop,,0,0,0,,{\fs146\pos(534,384)\bord7\shad6}1959
+Dialogue: 0,0:00:29.46,0:00:29.59,Pop,,0,0,0,,{\fs146\pos(534,384)\bord7\shad6}1962
+Dialogue: 0,0:00:29.59,0:00:29.72,Pop,,0,0,0,,{\fs146\pos(534,384)\bord7\shad6}1965
+Dialogue: 0,0:00:29.72,0:00:29.85,Pop,,0,0,0,,{\fs146\pos(534,384)\bord7\shad6}1968
+Dialogue: 0,0:00:29.85,0:00:29.98,Pop,,0,0,0,,{\fs146\pos(534,384)\bord7\shad6}1971
+Dialogue: 0,0:00:29.98,0:00:30.11,Pop,,0,0,0,,{\fs146\pos(534,384)\bord7\shad6}1973
+Dialogue: 0,0:00:42.43,0:00:44.86,Pop,,0,0,0,,{\move(525,276,525,302,0,271)\fad(155,213)\fs81\bord6\shad3}1945   –   1974
