@@ -2,9 +2,9 @@
 
 Timing animatic only. The source is the full supplied Pochology recording (309.89 s). Draft captions use script text and approximate speech boundaries. Jun, Bea and Rafi stand in for Gabriel, Sofia and Adrian. Sets and props are simplified boards. Full action, custom wardrobes, lighting and final render remain pending.
 
-Singsing-Preview.mp4 adds the 1219.MP3 instrumental to the timing animatic. Singsing-BGM.mp3 is the episode bed and Singsing-Mix.mp3 includes Pochology. The source and full 12-minute stem stay outside Git. Automated transcription found no intelligible reference speech. Review separation artifacts and music rights before publishing.
+Singsing-Preview.mp4 uses Panaginip with the full Pochology voice. Singsing-BGM.mp3 is the music alone. Singsing-Mix.mp3 includes narration. Review music rights before publishing.
 
-Decode 1219.MP3 to stereo 44100 Hz f32le. Run python separate.py UVR-MDX-NET-Inst_HQ_3.onnx input.raw output.raw with NumPy, SciPy and ONNX Runtime. Then bash mix.sh output.raw. Run one job at a time because temporary names overlap.
+After rendering, run bash panaginip.sh /path/to/extracted/stems with the original Bass, Drums and Other MP3s. The music starts at source 5.10 s and runs continuously for 309.89 s. The legacy mix.sh, score.py and separate.py belong to the former 1219 mix.
 
 Rebuild in this directory with python captions.py then python render.py using Playwright, Chromium, FFmpeg with libass and the repo CastV2 library. The HTML preview alone has no burned captions.
 
