@@ -24,7 +24,7 @@ def cyl(r,h,col,k=27,r2=None):
  q=np.linspace(0,2*pi,53);d=np.stack([np.cos(q),np.sin(q),np.zeros_like(q)],1)
  tri=np.stack([d[:-1],d[1:],np.zeros_like(d[1:])],1).reshape(-1,3)
  cap=lambda z,rr:np.column_stack([tri*rr+[0,0,z],np.tile([0.,0.,1.],(len(tri),1))])
- return np.vstack([paint(wall,col,k),paint(cap(h,r if r2 is None else r2),(.85,.86,.39),28),paint(cap(0,r),(.66,.69,.24),28)])
+ return np.vstack([paint(wall,col,k),paint(cap(h,r if r2 is None else r2),(.76,.91,.51),28),paint(cap(0,r),(.66,.69,.24),28)])
 leafparts=[]
 for i in range(11):
  a=i*2.4;l=rand(1.07,1.56);slope=1.72-i*.15
@@ -38,8 +38,8 @@ for i in range(11):
   def point(q):return (l*q,0,slope*q-.99*q*q)
   lp=np.vstack([lp,paint(lo,(.39,.6,.06),3,m@beam(point(j/7),point((j+1)/7),.021-.002*j))])
  leafparts.append(lp)
-trunk=cyl(.153,2.27,(.32,.54,.061),27,.091)
-base=cyl(.167,.461,(.31,.49,.06),27,.153)
+trunk=cyl(.153,2.27,(.113,.465,.041),27,.091)
+base=cyl(.167,.461,(.122,.45,.039),27,.153)
 layers=[]
 for j in range(8):
  u,v=np.meshgrid(np.linspace(-1.54,1.54,27),np.linspace(0,1,18))
@@ -54,8 +54,8 @@ if os.getenv('SAVE'):
     o.rotation_euler.y=ang;o.keyframe_insert('rotation_euler',frame=fr)
  b.ops.wm.save_as_mainfile(filepath=os.path.abspath('Suhi.blend'),compress=True);sys.exit()
 leaves=list(map(vao,leafparts));shaft=vao(trunk);stump=vao(base);wrap=list(map(vao,layers))
-disk=vao(cyl(.151,.083,(.44,.64,.079)))
-log=vao(cyl(.196,.5,(.22,.083,.025),13))
+disk=vao(cyl(.151,.083,(.187,.56,.055)))
+log=vao(cyl(.196,.5,(.11,.49,.039),27))
 @lru_cache(None)
 def blob(col):return vao(paint(mid,col,26))
 def ell(m,x,y,z,rx,ry,rz,col,rot=I):draw(blob(col),m@T(x,y,z)@rot@D(rx,ry,rz))
@@ -88,7 +88,8 @@ def plant(x,y,v,dry=0,fr=0):
   draw(bunch,m@T(.375,-.78,2.46)@D(fr*.8,fr*.8,fr*.8)@T(-.36,0,-2.46))
 def under(q):
  draw(wall);draw(rootsV)
- for i in range(5):ell(I,.15,0,-.226+.044*i,.196+.049*sin(i*.86),.159,.096,(.72-.06*i,.41+.05*i,.124))
+ ell(I,.15,0,-.145,.229,.191,.179,(.59,.395,.127))
+ for i in range(3):ell(I,.15,0,-.091+.032*i,.218-.032*i,.175-.016*i,.043,(.42-.1*i,.38+.047*i,.056))
  ell(I,.37,0,-.091,.108,.1,.085,(.77,.61,.14))
  ell(I,.426,0,-.054,.044,.048,.077,(.56,.68,.03),R(.37))
  draw(stump,T(.15,0,0))
@@ -98,7 +99,7 @@ def chips(t):
   a=j*2.4;r=.21+.07*(j%4)
   x=.42+r*cos(a);y=r*sin(a)
   z=max(0,1-((t-79.47-.025*j)*1.83)**2) if t>=79.47+.025*j else 1
-  if z<1:ell(I,x,y,z+.022,.051,.022,.021,(.54,.55,.095),Z(a+z*11))
+  if z<1:ell(I,x,y,z+.022,.051,.022,.021,(.29,.58,.079),Z(a+z*11))
 def chop(t):
  q=(t-76.85)*2.18;d=q%1;i=int(q)
  hand=(-.31,-.212,.51+.446*(1-E(d,.3,.66)+E(d,.7,1)))

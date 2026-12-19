@@ -20,7 +20,7 @@ void main(){
  vec3 base=B;
  if(k>=20){sun=max(0.,dot(l,n));}
  if(k==27){base*=.91+.053*sin(Q.z*4.+Q.x*210.)+.043*cos(Q.y*420.);base*=1.-.29*smoothstep(.93,1.,sin(Q.x*72.+Q.z*3.)*cos(Q.z*19.));}
- if(k==28)base*=.8+.18*cos(length(Q.xy)*401.)+.12*sin(length(Q.xy)*750.);
+ if(k==28){float radial=length(Q.xy);float fold=sin(radial*288.+Q.y*10.+sin(atan(Q.y,Q.x)*3.)*.63);base*=.88-.31*smoothstep(.54,1.,fold)+.047*sin(Q.x*640.);base=mix(base,vec3(.11,.39,.03),smoothstep(.905,.99,radial/.196));}
  if(k==29)base=pow(texture(soil,Q.xz*.72).rgb,vec3(1.84))*vec3(1.2,.85,.54);
  if(k==20){
  float g=fract(sin(dot(floor(Q*224.),vec3(17.,93.,33.)))*933.71);
@@ -94,10 +94,10 @@ L=Matrix.Diagonal((.32,.32,-.093,1))@V((-.65,-.76,1.15)).to_track_quat('Z','Y').
 depthTex=ctx.depth_texture((3072,3072));depthTex.compare_func='';shadow=ctx.framebuffer(depth_attachment=depthTex);p['shadowMap']=2
 w=int(os.getenv('W',1080));h=w*16//9;out=ctx.simple_framebuffer((w,h));dg=b.context.evaluated_depsgraph_get()
 def draw(g,m=I):put('M',m);g.render()
-@lru_cache(None)
+@lru_cache(48)
 def skin(f):
  im=Image.open(f+'.png').convert('RGBA').transpose(Image.Transpose.FLIP_TOP_BOTTOM);q=ctx.texture(im.size,4,im.tobytes());q.build_mipmaps();return q
-@lru_cache(None)
+@lru_cache(48)
 def prim(sphere,col):
  a=(ball if sphere else stick).copy();a[:,6:9]=col;a[:,9]=11 if max(col)>=1 else 0;return vao(a)
 ink=(.013,.008,.021);gold=(1,.81,.095);blue=(.19,.91,1);rope=(.76,.39,.049)
@@ -108,15 +108,14 @@ def E(x,a,b):
  q=min(1,max(0,(x-a)/(b-a)));return q*q*(3-2*q)
 def actor(i,x,emo,pose='rest',y=-.22,lean=0,hand=None,walk=0,other=None,elev=0,look=0):
  beat=sin(t*6+i);f=sin(t*14)*walk;lift=.011*beat+.052*abs(f);m=T(x,y,.94+lift+elev)@R(lean+.024*beat+.052*f)
- if (t+i*.32)%3.57<.091:emo='Blink'
- if emo=='say':emo=['Talk','Round','Shout','Talk','Smile'][int(t*9)%5]
- skin("../03-Kuwago/faces/"+str(round(max(-3,min(3,(look-angle)*3))))+"_"+str(i)+emo).use(0);draw(person,m@Matrix.Rotation(pi/2,4,'X'))
+ emo=expression(t,i,emo)
+ skin("faces/"+str(round(max(-3,min(3,(look-angle)*3))))+"_"+str(i)+emo).use(0);draw(person,m@Matrix.Rotation(pi/2,4,'X'))
  for j in [-1,1]:
   a=m@V((.124*j,-.018,.04));b=m@V((.25*j,-.04,-.412+.18*f*j));e=m@V((.278*j,-.034,-.19))
   if pose=='laugh' or (pose=='hips' and j==-1):b=m@V((.113*j,-.044,-.22));e=m@V((.346*j,-.04,-.15))
   if pose=='point' and j==1:b=m@V((.512,-.09,.1+.05*beat))
   if pose=='up':b=m@V((j*(.42+.084*sin(t*15+i)),-.095,.38+.058*beat))
-  if pose=="scratch" and j==1:b=m@V((.225+.037*beat,-.065,.684));e=m@V((.423,-.05,.268))
+  if pose=="scratch" and j==1:b=m@V((.277+.022*beat,-.065,.622));e=m@V((.468,-.05,.271))
   if j==1 and hand is not None:b=V(hand)
   if j==-1 and other is not None:b=V(other)
   if (b-a).length>.52:e=a.lerp(b,.51)+V((j*.046,-.04,-.048))

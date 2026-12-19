@@ -1,1 +1,1 @@
-for part in ['base','botany','story']:exec(open(part+'.py').read())
+for part in ['base','speech','botany','story']:exec(open(part+'.py').read())
