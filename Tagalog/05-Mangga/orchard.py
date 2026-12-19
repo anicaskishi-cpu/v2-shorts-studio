@@ -76,7 +76,7 @@ def fly(m,flap,sting=0):
    rod(m,p1,p2,.012,dark);rod(m,p2,p3,.009,straw);rod(m,p3,p4,.008,dark)
  rod(m,(.316,0,-.066),(.394,0,-.13-.25*sting),.016,dark)
  for d in [-1,1]:
-  wm=m@T(0,.047*d,.071)@Z(d*.56)@R(-.36-flap)
+  wm=m@T(0,.047*d,.071)@Z(d*(1.01 if 30<=t<35.34 else .56))@R(-.36-flap)
   ctx.enable(gl.BLEND);ctx.blend_func=gl.SRC_ALPHA,gl.ONE_MINUS_SRC_ALPHA
   egg(wm,.215,0,0,.24,.099,.009,(.5,.73,.8),25)
   ctx.disable(gl.BLEND)

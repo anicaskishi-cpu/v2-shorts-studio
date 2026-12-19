@@ -2,7 +2,7 @@
 
 Read [AGENTS.md](AGENTS.md) for creative direction and [PASTE.txt](PASTE.txt) for the next account. That account needs access to the private GitHub repository. Chat history and Space links may be unavailable there.
 
-[Mangga](Tagalog/05-Mangga/README.md) • Pochology starts directly on Mang Kanor noticing the wrapping. No introductory questions. Follow is visual. Comment prompt and farewell are spoken. Full HD render in progress.
+[Mangga](Tagalog/05-Mangga/README.md) • Pochology starts directly on Mang Kanor noticing the wrapping. No introductory questions. Follow is visual. Comment prompt and farewell are spoken. [Full HD master](Tagalog/Masters/Mangga-Full.mp4) and [preview](Tagalog/05-Mangga/Preview.mp4) verified, 3000 frames at 30 fps.
 The [vertical cover](Tagalog/03-Kuwago/Thumbnail.png) is a reimagined promotional scene based on three episode frames. It is separate from the master.
 [Ang ₱150 na Singsing](Tagalog/04-Singsing/README.md) • Episode 1 full 2.5D cut in Tagalog/04-Singsing/Singsing-Full.mp4. Keep the full Pochology voice and Panaginip mix. Await creator review before the next episode.
 
