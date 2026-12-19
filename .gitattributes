@@ -7,3 +7,6 @@
 *.wav binary
 *.pdf binary
 Tagalog/Masters/*.mp4 filter=lfs diff=lfs merge=lfs -text
+
+Tagalog/04-Singsing/Singsing.mp4 filter=lfs diff=lfs merge=lfs -text
+Tagalog/04-Singsing/Singsing-Full.mp4 filter=lfs diff=lfs merge=lfs -text

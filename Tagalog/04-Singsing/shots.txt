@@ -1,0 +1,144 @@
+0 work load
+1.5 work GGrit close
+2.6 home SSmile dream
+4 night GSmile hold
+5.49 ring jewel
+7.95 shop GStartled shock
+9 hall GCry close
+11.56 work GReady walk
+13.08 work load
+16 work GGrit close
+19 home GSigh walk
+21.5 home plates
+23.5 home scold
+26 home MClench yell
+28 home GWorried close
+30.58 home parents
+32.3 home SWorried close
+34.25 home scold
+36 home clean
+39 home GSigh close
+41.86 home GReady side
+43.32 home SSmile dream
+45.32 home gift
+47.35 home cash
+48 home SSmile say
+49.4 home gift
+51.6 night save
+54 home SReady side
+55.9 night save
+58.85 work load
+61 work GSigh drink
+63.49 night cash
+65.15 night save
+67.15 night bed
+69 night GSmile hold
+71 home SDelighted dream
+74.58 home couple
+76.5 home hands
+79 home GSigh side
+80.5 night bed
+82.65 night GSigh close
+84.77 home SSmile say
+87.06 home couple
+89 night GSmile close
+91 night save
+94.7 night GDelighted close
+96.7 shop GSmile walk
+99 shop sale
+100 shop GSmile say
+102 shop JReady side
+103.5 ring jewel
+105 shop GLovestruck hold
+107 home proposal
+110 shop GSideEye side
+112 shop GStartled close
+114 shop SDelighted say
+116 shop SLaugh close
+117.99 shop GPanic shock
+119 shop reveal
+121 shop SLovestruck side
+122 shop lovers
+124.6 shop touch
+126.2 shop lovers
+128 shop SLaugh close
+129.5 home hands
+131 shop GWorried close
+133 shop hide
+135 shop GCry hold
+138 ring jewel
+139.5 hall follow
+142 hall arrive
+145 hall GWorried side
+147.6 door GDeadpan walk
+149.9 door number
+151.88 room listen
+154 room SLaugh close
+156 room lovers
+158 room listen
+161.42 room SLovestruck say
+163.87 room fall
+167 room GCry close
+169 home gift
+171 work load
+173.85 work GSigh drink
+175 work GGrit close
+176 home scold
+178 home hands
+180.93 room GCry say
+183 room GCry close
+185 room GCry say
+188.02 hall GSigh walk
+190 door drop
+192.3 door found
+194.21 hall number
+196 door lovers
+199 door SStartled say
+201 door pickup
+203 door SSmug hold
+206 shop lovers
+208 shop SSmile hold
+210 shop JStartled shock
+212.6 shop JStartled say
+215 shop GSmile hold
+218 shop JSmile say
+221.5 shop SWorried hold
+223.9 ring jewel
+227 ring jewel
+230.73 shop SPanic shock
+232 shop drop
+234 shop SPanic close
+235 hall SWorried run
+237 home case
+239 home pack
+241 home SWorried say
+243 home GDeadpan say
+246 home SStartled say
+247 home GSigh say
+248 home SWorried say
+250 home couple
+251.07 home GDeadpan close
+252 home GSmile close
+253 home GSigh side
+255 home GDeadpan close
+257.56 night bed
+261 night phone
+263 night GFocus walk
+265.67 night GStartled call
+267 city FFocus say
+270 city skyline
+273 home scold
+276.4 home clean
+278 shop lovers
+281 city skyline
+284 city fuel
+288.18 city logo
+291 city boss
+295.82 night GFocus call
+297.55 night GDeadpan call
+299.2 city boss
+301 night GFocus call
+303.19 city skyline
+305 home SWorried close
+307 city boss
+310 end cut
