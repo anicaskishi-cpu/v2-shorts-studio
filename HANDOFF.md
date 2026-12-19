@@ -2,7 +2,7 @@
 
 Read [AGENTS.md](AGENTS.md) for creative direction and [PASTE.txt](PASTE.txt) for the next account. That account needs access to the private GitHub repository. Chat history and Space links may be unavailable there.
 
-[Suhi](Tagalog/06-Suhi/README.md) • Episode 06 uses the Arcel replacement recording throughout. Blade pickup, fall, leaf sheaths, corm, suckers and mulch. Full HD render in progress.
+[Suhi](Tagalog/06-Suhi/README.md) • Episode 06 uses the Arcel replacement recording throughout. Blade pickup, fall, leaf sheaths, corm, suckers and mulch. [Full HD](Tagalog/Masters/Suhi-Full.mp4) and [mobile](Tagalog/06-Suhi/Preview.mp4) verified. Green freshly cut pseudostems and audio-driven V2 mouth poses. Keep expressive eyes independent of speech.
 
 [Mangga](Tagalog/05-Mangga/README.md) • Pochology starts directly on Mang Kanor noticing the wrapping. No introductory questions. Follow is visual. Comment prompt and farewell are spoken. [Full HD master](Tagalog/Masters/Mangga-Full.mp4) and [preview](Tagalog/05-Mangga/Preview.mp4) verified, 3000 frames at 30 fps.
 The [vertical cover](Tagalog/03-Kuwago/Thumbnail.png) is a reimagined promotional scene based on three episode frames. It is separate from the master.
