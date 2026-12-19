@@ -20,3 +20,5 @@ bash build.sh
 - captions.py converts cues.txt to Singsing.srt. The SRT is based on the script and approximate speech boundaries.
 - The episode uses the complete Pochology voice and the Panaginip music mix. build.sh copies the AAC stream from Singsing-Preview.mp4. That file and Animatic.mp4 contain the previous storyboard visuals.
 - To recreate the audio from the three original stems, run bash panaginip.sh /path/to/extracted/stems. Check music usage rights before public posting. The older score.py, mix.sh and separate.py refer to the superseded 1219 track.
+
+[Reels cover • 10 TAON, SINAYANG?! 💔](Thumbnail.png)
