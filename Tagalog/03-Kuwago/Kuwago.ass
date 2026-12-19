@@ -1,0 +1,63 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Gold,Open Sans Extrabold,94,&H0000DFFF,&H0000DFFF,&H00170F09,&H80060609,-1,0,0,0,100,100,0,0,1,7,4,2,65,84,369,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.14,Gold,,0,0,0,,{\fscx94\fscy94\t(0,75,\fscx100\fscy100)}HABANG\NABALANG-ABALA
+Dialogue: 0,0:00:01.14,0:00:02.08,Gold,,0,0,0,,{\fscx94\fscy94\t(0,75,\fscx100\fscy100)}ANG MGA\NMAGSASAKA
+Dialogue: 0,0:00:02.08,0:00:03.80,Gold,,0,0,0,,{\fscx94\fscy94\t(0,75,\fscx100\fscy100)}SA PAGPUKSA\NNG MGA DAGA,
+Dialogue: 0,0:00:03.80,0:00:05.22,Gold,,0,0,0,,{\fscx94\fscy94\t(0,75,\fscx100\fscy100)}NAGTAYO NAMAN\NSI MANG JOSE
+Dialogue: 0,0:00:05.22,0:00:06.57,Gold,,0,0,0,,{\fscx94\fscy94\t(0,75,\fscx100\fscy100)}NG MALIIT NA BAHAY
+Dialogue: 0,0:00:06.57,0:00:08.38,Gold,,0,0,0,,{\fscx94\fscy94\t(0,75,\fscx100\fscy100)}SA GITNA NG\NKANYANG PALAYAN!
+Dialogue: 0,0:00:08.38,0:00:09.70,Gold,,0,0,0,,{\fscx94\fscy94\t(0,75,\fscx100\fscy100)}HA HA HA!
+Dialogue: 0,0:00:09.70,0:00:10.52,Gold,,0,0,0,,{\fscx94\fscy94\t(0,75,\fscx100\fscy100)}JOSE!
+Dialogue: 0,0:00:10.52,0:00:11.30,Gold,,0,0,0,,{\fscx94\fscy94\t(0,75,\fscx100\fscy100)}ANO ’YAN?
+Dialogue: 0,0:00:11.30,0:00:12.80,Gold,,0,0,0,,{\fscx94\fscy94\t(0,75,\fscx100\fscy100)}PATI BA NAMAN\NMGA DAGA,
+Dialogue: 0,0:00:12.80,0:00:14.78,Gold,,0,0,0,,{\fscx94\fscy94\t(0,75,\fscx100\fscy100)}PINATAYUAN MO\NNA NG BAHAY?!
+Dialogue: 0,0:00:14.78,0:00:16.18,Gold,,0,0,0,,{\fscx94\fscy94\t(0,75,\fscx100\fscy100)}PANG-AASAR\NNG KAPITBAHAY
+Dialogue: 0,0:00:16.18,0:00:17.55,Gold,,0,0,0,,{\fscx94\fscy94\t(0,75,\fscx100\fscy100)}NIYANG SI\NMANG TINO.
+Dialogue: 0,0:00:17.55,0:00:18.46,Gold,,0,0,0,,{\fscx94\fscy94\t(0,75,\fscx100\fscy100)}PERO NGUMITI LANG
+Dialogue: 0,0:00:18.46,0:00:19.22,Gold,,0,0,0,,{\fscx94\fscy94\t(0,75,\fscx100\fscy100)}SI MANG JOSE
+Dialogue: 0,0:00:19.22,0:00:20.06,Gold,,0,0,0,,{\fscx94\fscy94\t(0,75,\fscx100\fscy100)}AT IKINABIT ANG
+Dialogue: 0,0:00:20.06,0:00:20.97,Gold,,0,0,0,,{\fscx94\fscy94\t(0,75,\fscx100\fscy100)}KAHOY NA BAHAY
+Dialogue: 0,0:00:20.97,0:00:23.11,Gold,,0,0,0,,{\fscx94\fscy94\t(0,75,\fscx100\fscy100)}SA ISANG MATAAS\NNA POSTE.
+Dialogue: 0,0:00:23.11,0:00:24.97,Gold,,0,0,0,,{\fscx94\fscy94\t(0,75,\fscx100\fscy100)}MAKALIPAS ANG\NILANG LINGGO,
+Dialogue: 0,0:00:24.97,0:00:26.19,Gold,,0,0,0,,{\fscx94\fscy94\t(0,75,\fscx100\fscy100)}MAY KAKAIBANG\NNILALANG
+Dialogue: 0,0:00:26.19,0:00:27.65,Gold,,0,0,0,,{\fscx94\fscy94\t(0,75,\fscx100\fscy100)}NA NANIRAHAN DITO.
+Dialogue: 0,0:00:27.65,0:00:29.08,Gold,,0,0,0,,{\fscx94\fscy94\t(0,75,\fscx100\fscy100)}ISANG KUWAGO!
+Dialogue: 0,0:00:29.08,0:00:30.26,Gold,,0,0,0,,{\fscx94\fscy94\t(0,75,\fscx100\fscy100)}PAGSAPIT NG GABI,
+Dialogue: 0,0:00:30.26,0:00:31.31,Gold,,0,0,0,,{\fscx94\fscy94\t(0,75,\fscx100\fscy100)}HABANG\NMAHIMBING NA
+Dialogue: 0,0:00:31.31,0:00:33.18,Gold,,0,0,0,,{\fscx94\fscy94\t(0,75,\fscx100\fscy100)}NATUTULOG ANG\NMGA MAGSASAKA,
+Dialogue: 0,0:00:33.18,0:00:34.19,Gold,,0,0,0,,{\fscx94\fscy94\t(0,75,\fscx100\fscy100)}NAGSISIMULA\NNAMAN
+Dialogue: 0,0:00:34.19,0:00:35.49,Gold,,0,0,0,,{\fscx94\fscy94\t(0,75,\fscx100\fscy100)}ANG TRABAHO\NNG KUWAGO.
+Dialogue: 0,0:00:35.49,0:00:37.05,Gold,,0,0,0,,{\fscx94\fscy94\t(0,75,\fscx100\fscy100)}TAHIMIK ITONG\NLUMILIPAD
+Dialogue: 0,0:00:37.05,0:00:38.86,Gold,,0,0,0,,{\fscx94\fscy94\t(0,75,\fscx100\fscy100)}SA IBABAW\NNG PALAYAN,
+Dialogue: 0,0:00:38.86,0:00:39.87,Gold,,0,0,0,,{\fscx94\fscy94\t(0,75,\fscx100\fscy100)}PINAKIKINGGAN
+Dialogue: 0,0:00:39.87,0:00:41.40,Gold,,0,0,0,,{\fscx94\fscy94\t(0,75,\fscx100\fscy100)}ANG BAWAT\NKALUSKOS
+Dialogue: 0,0:00:41.40,0:00:43.46,Gold,,0,0,0,,{\fscx94\fscy94\t(0,75,\fscx100\fscy100)}SA ILALIM NG\NMGA HALAMAN.
+Dialogue: 0,0:00:43.46,0:00:44.15,Gold,,0,0,0,,{\fscx94\fscy94\t(0,75,\fscx100\fscy100)}AT SA ISANG MABILIS
+Dialogue: 0,0:00:44.15,0:00:45.06,Gold,,0,0,0,,{\fscx94\fscy94\t(0,75,\fscx100\fscy100)}NA PAGSISID…
+Dialogue: 0,0:00:45.06,0:00:46.25,Gold,,0,0,0,,{\fscx94\fscy94\t(0,75,\fscx100\fscy100)}HULI ANG DAGA!
+Dialogue: 0,0:00:46.25,0:00:47.61,Gold,,0,0,0,,{\fscx94\fscy94\t(0,75,\fscx100\fscy100)}ANG MGA\NKUWAGO AY LIKAS
+Dialogue: 0,0:00:47.61,0:00:49.17,Gold,,0,0,0,,{\fscx94\fscy94\t(0,75,\fscx100\fscy100)}NA MANGANGASO\NNG MGA DAGA.
+Dialogue: 0,0:00:49.17,0:00:49.94,Gold,,0,0,0,,{\fscx94\fscy94\t(0,75,\fscx100\fscy100)}DAHIL DITO,
+Dialogue: 0,0:00:49.94,0:00:50.93,Gold,,0,0,0,,{\fscx94\fscy94\t(0,75,\fscx100\fscy100)}MAKATUTULONG SILA
+Dialogue: 0,0:00:50.93,0:00:51.60,Gold,,0,0,0,,{\fscx94\fscy94\t(0,75,\fscx100\fscy100)}SA PAGKONTROL
+Dialogue: 0,0:00:51.60,0:00:52.36,Gold,,0,0,0,,{\fscx94\fscy94\t(0,75,\fscx100\fscy100)}NG MGA PESTENG
+Dialogue: 0,0:00:52.36,0:00:54.29,Gold,,0,0,0,,{\fscx94\fscy94\t(0,75,\fscx100\fscy100)}SUMISIRA SA\NPANANIM.
+Dialogue: 0,0:00:54.29,0:00:55.33,Gold,,0,0,0,,{\fscx94\fscy94\t(0,75,\fscx100\fscy100)}ISANG UMAGA,
+Dialogue: 0,0:00:55.33,0:00:56.45,Gold,,0,0,0,,{\fscx94\fscy94\t(0,75,\fscx100\fscy100)}NAPANSIN NI\NMANG TINO
+Dialogue: 0,0:00:56.45,0:00:57.19,Gold,,0,0,0,,{\fscx94\fscy94\t(0,75,\fscx100\fscy100)}NA NABAWASAN ANG
+Dialogue: 0,0:00:57.19,0:00:58.46,Gold,,0,0,0,,{\fscx94\fscy94\t(0,75,\fscx100\fscy100)}MGA SIRANG PALAY\NNI MANG JOSE.
+Dialogue: 0,0:00:58.46,0:00:59.31,Gold,,0,0,0,,{\fscx94\fscy94\t(0,75,\fscx100\fscy100)}JOSE…
+Dialogue: 0,0:00:59.31,0:01:00.34,Gold,,0,0,0,,{\fscx94\fscy94\t(0,75,\fscx100\fscy100)}MAGKANO BA\NANG RENTA
+Dialogue: 0,0:01:00.34,0:01:01.95,Gold,,0,0,0,,{\fscx94\fscy94\t(0,75,\fscx100\fscy100)}SA BAHAY NG\NKUWAGO MO?
+Dialogue: 0,0:01:01.95,0:01:02.78,Gold,,0,0,0,,{\fscx94\fscy94\t(0,75,\fscx100\fscy100)}LIBRE!
+Dialogue: 0,0:01:02.78,0:01:04.38,Gold,,0,0,0,,{\fscx94\fscy94\t(0,75,\fscx100\fscy100)}PERO DAGA\NANG BAYAD!
+Dialogue: 0,0:01:04.38,0:01:05.72,Gold,,0,0,0,,{\fscx94\fscy94\t(0,75,\fscx100\fscy100)}HA HA HA!

@@ -1,0 +1,11 @@
+#!/bin/sh
+set -eu
+[ "$(git symbolic-ref --quiet --short HEAD || true)" = main ] || exit 0
+repo=anicaskishi-cpu/v2-shorts-studio
+[ "$(git remote get-url --push origin)" = "https://github.com/$repo.git" ] || { echo 'Sync stopped: unexpected push destination.' >&2; exit 1; }
+[ "$(gh api "repos/$repo" --jq .private)" = true ] || { echo 'Sync stopped: cannot verify private repo.' >&2; exit 1; }
+git -c credential.helper='!gh auth git-credential' push origin HEAD:refs/heads/main
+local_sha=$(git rev-parse HEAD)
+remote_sha=$(gh api "repos/$repo/git/ref/heads/main" --jq .object.sha)
+[ "$local_sha" = "$remote_sha" ] || { echo 'Check remote main before continuing.' >&2; exit 1; }
+echo "Verified private main $local_sha"

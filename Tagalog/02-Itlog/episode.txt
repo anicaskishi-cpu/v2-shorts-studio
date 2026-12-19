@@ -1,0 +1,5 @@
+Ang Pekeng Itlog ni Mang Jose
+Run bash build-itlog.sh in a fresh folder on Linux. Use Python 3.13 with bpy 5.3.1, ModernGL EGL, Pillow, NumPy and SciPy. The encoder uses FFmpeg with libass and Open Sans ExtraBold.
+Pugad.blend contains the modeled chicken parts, nest, house and props. Bolo.blend provides the matching V2 terrain and camera baseline. farm.py regenerates the former and caches the model triangles under /tmp. poultry.py uses the Blender geometry, OpenGL lighting, V2 PNG faces and time-based poses to create the animation. The Blender files alone do not contain the final animation. Remove old frames in itlog/ before rebuilding changed shots.
+The original stereo music has a gain of 1 throughout. Voice adjustments are in pair.py. Itlog.wav is the floating point mix. Pugad.ass contains styled Tagalog subtitles. The original audio files are included for private editing. Check music rights before distribution.
+Textures Rainforest Trail and Forest Ground 04 from Poly Haven, CC0.

@@ -1,0 +1,18 @@
+#!/bin/sh
+set -eu
+cd "$(git rev-parse --show-toplevel)"
+if git config --get core.hooksPath >/dev/null; then echo "Existing custom hooks directory: keep it and run Tagalog/Tools/sync-main after commits." >&2; exit 1; fi
+hook=$(git rev-parse --git-path hooks/post-commit)
+mkdir -p "$(dirname "$hook")"
+if [ -e "$hook" ]; then
+ grep -Fxq '# V2 studio sync' "$hook" && exit 0
+ grep -Fxq 'git lfs post-commit "$@"' "$hook" || { echo "Existing custom hook preserved." >&2; exit 1; }
+else
+ echo '#!/bin/sh' > "$hook"
+fi
+cat >> "$hook" <<'HOOK'
+
+# V2 studio sync
+[ -f Tagalog/Tools/sync-main ] && exec sh Tagalog/Tools/sync-main
+HOOK
+chmod +x "$hook"

@@ -1,4 +1,5 @@
 # V2 Shorts Studio
+Current work → [Tagalog episodes](Tagalog/) · [Current handoff](HANDOFF.md) · [New chat prompt](PASTE.txt). Older pilot notes follow.
 
 A reusable production workspace for vertical comedy Shorts. Open [HANDOFF.md](HANDOFF.md) first. The next episode is open.
 

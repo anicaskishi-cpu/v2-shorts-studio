@@ -1,3 +1,23 @@
+# Current handoff • Tagalog Shorts
+
+Read [AGENTS.md](AGENTS.md) for creative direction and [PASTE.txt](PASTE.txt) for the next account. That account needs access to the private GitHub repository. Chat history and Space links may be unavailable there.
+
+Latest episode is **03 Kuwago** (Mang Tino, daga and owl nest box, about 66 seconds). The creator flagged softness. Compare the master at native resolution with the small preview before diagnosing it. Check the beard and animal realism on future passes. Next episode topic is open. The old vending machine pilot is retired.
+
+| Source folder under Tagalog | Build script | Master under Tagalog/Masters |
+|---|---|---|
+| 01-Saging | rebuild.sh | Saging-Full.mp4 |
+| 02-Itlog | build-itlog.sh | Pekeng-Itlog.mp4 |
+| 03-Kuwago | rebuildowl.sh | Kuwago-Full.mp4 |
+
+Run `git lfs pull` and `sha256sum -c Tagalog/masters.sha256` from repo root. Use the 1080×1920 30 fps masters for quality review. Preview.mp4 files are 540×960.
+
+For rebuilds inspect each shell script in a separate working copy first. Run sequentially because temporary paths can overlap. Blender assets feed scripted rendering with ModernGL. F12 alone cannot reproduce the edit. Check Linux Python 3.13, bpy 5.3.1, Pillow, NumPy, SciPy, EGL, ModernGL, FFmpeg with libass and Open Sans. Tagalog/Tools/Bean.html is a face prototype. The optional motion analysis needs external reference footage.
+
+---
+
+## Historical archive • superseded by the notes above
+
 # Handoff 001 • transfer ready
 
 Completed — Last Snack V2 pilot, 14-character library, two 3D locations with three lighting/set combinations, offline selectors and portable notes. No next episode selected. No public upload made.

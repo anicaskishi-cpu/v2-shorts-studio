@@ -6,3 +6,4 @@
 *.mp4 binary
 *.wav binary
 *.pdf binary
+Tagalog/Masters/*.mp4 filter=lfs diff=lfs merge=lfs -text

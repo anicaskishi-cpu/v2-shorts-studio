@@ -1,0 +1,4 @@
+Ang Bahay ng Kuwago • Episode 3
+Run bash rebuildowl.sh inside this directory on Linux. Use Python 3.13 with bpy 5.3.1, Pillow, NumPy, SciPy, ModernGL EGL and FFmpeg with libass and Open Sans ExtraBold. The two exports go into the parent folder. Temporary geometry cache is written to /tmp.
+Kuwago.blend contains the new meshes. wild.py regenerates them. Bolo.blend supplies the earlier episode's projection, ground and V2 cutout geometry. fly.py animates and renders with OpenGL, using seven face directions from the supplied PNGs. F12 in Blender does not produce the final animation. The characters are layered cutouts. The montage is a stylized illustration and the nest box is not a building plan.
+Original Tagalog VO and previously supplied stereo music included for private editing. The backing track stays at unity gain and ends slightly before the voice. Check music licensing before publication. Ground texture Forest Ground 04 from Poly Haven (CC0).
