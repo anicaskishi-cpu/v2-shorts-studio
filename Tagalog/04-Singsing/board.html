@@ -1,0 +1,138 @@
+<meta charset=utf-8><style>body{margin:0;background:#10141e;text-align:center}canvas{height:90vh}audio{display:block;margin:auto}</style><canvas width=540 height=960></canvas><audio controls src="voice.mp3"></audio>
+<script>
+let c=document.querySelector('canvas'),g=c.getContext('2d'),audio=document.querySelector('audio'),imgs={}
+let shots=`0 work JunGrit
+2.6 dream BeaSmile
+5 shop ring
+9 night JunCry
+11.5 work JunReady
+15 work JunGrit
+19 home JunSigh
+22 home LuzClench JunWorried
+26 home LuzShout
+30 home JunWorried
+34 home LuzGrit JunSigh
+39 home JunDeadpan
+43 home BeaSmile
+45 home money
+48 home JunSmile BeaTalk
+51 home BeaDelighted
+54 night JunFocus
+56 night money
+59 work JunSigh
+63 home money
+69 dream ring
+71 dream BeaDelighted
+74 home JunLovestruck BeaReady
+78 home BeaSideEye
+80 night JunWorried
+84 dream BeaTalk
+87 night JunSmile
+91 home money
+95 home JunDelighted
+97 shop JunSmile MayaReady
+100 shop JunTalk
+102 shop ring
+107 dream BeaLovestruck
+110 shop JunStartled
+114 shop BeaDelighted
+117.9 shop JunPanic
+121 shop BeaSmile RafiSmug
+125 shop RafiSmile BeaLovestruck
+128 shop BeaLaugh
+133 shop JunWorried
+135 shop JunCry
+138 shop ring
+140 night JunFocus
+142 hotel RafiSmug BeaSmile
+145 hotel JunWorried
+148 hotel door
+151 night JunFocus
+154 hotel BeaLaugh
+158 night JunWorried
+161 hotel BeaLovestruck
+163.8 night JunCry
+169 dream BeaSmile
+174 work JunSigh
+175 work JunGrit
+176 home LuzShout
+178 dream money
+181 night JunCry
+185 night JunDeadpan
+188 hotel JunSigh
+190 hotel door
+192 hotel ring
+196 hotel RafiSmile BeaSmile
+199 hotel BeaStartled
+201 hotel ring
+204 hotel BeaDelighted
+206 shop BeaSmile RafiReady
+210 shop MayaStartled
+213 shop MayaTalk
+215 dream JunSmile
+218 shop MayaTalk
+222 shop BeaWorried
+225 shop ring
+230.7 shop BeaPanic
+232 shop ring
+235 night BeaWorried
+237 home case
+239 home JunFocus
+241 home BeaTalk JunSigh
+243 home JunTalk
+246 home BeaWorried
+247 home JunDeadpan
+248 home BeaPanic
+251 home JunSmile
+253 home JunSigh
+257 night JunSleep
+261 night phone
+263 night JunFocus
+265.6 night phone
+270 city tower
+273 home LuzShout
+276 work JunGrit
+278 shop BeaSmile RafiSmug
+281 city tower
+288 city logo
+291 city JunFocus
+295.8 night JunDeadpan
+299 city JunFocus
+303 home BeaWorried
+307 city JunGrit`.split('\n').map(l=>l.split(' '))
+let pal={home:['#efbb82','#743d34'],work:['#63b9ce','#faba68'],shop:['#234343','#0b2126'],night:['#263552','#090e20'],dream:['#ffce90','#d16747'],hotel:['#7b3935','#251733'],city:['#285175','#101729']}
+function box(x,y,w,h,f){g.fillStyle=f;g.fillRect(x,y,w,h)}
+function label(s,y,n,f='#ffdd92'){g.fillStyle=f;g.font='bold '+n+'px sans-serif';g.textAlign='center';g.fillText(s,270,y)}
+async function init(){
+for(let key of new Set(shots.flatMap(a=>a.slice(2)))){
+if(!/^[A-Z]/.test(key))continue
+let [,name,face]=key.match(/^([A-Z][a-z]+)(.*)$/),im=new Image();im.src='../../CastV2/PNG/'+name+'/'+name+'-'+face+'.png';imgs[key]=im}
+await Promise.all(Object.values(imgs).map(i=>i.decode()))
+}
+function draw(t){
+let i=shots.findLastIndex(s=>+s[0]<=t),[a,b,k,h]=shots[i],p=(t-a)/((shots[i+1]?.[0]||310)-a),z=1+.12*(i%2?p:1-p)
+g.save();g.translate(270,410);g.scale(z,z);g.translate(-270,-410)
+let [f,d]=pal[b],gr=g.createLinearGradient(0,0,0,900);gr.addColorStop(0,f);gr.addColorStop(1,d);box(0,0,540,960,gr)
+if(['city','work','night'].includes(b)){
+for(let j=0;j<8;j++){let y=200+(j*137)%360;box(70*j,y,67,800,'#12233699');for(let v=y+10;v<800;v+=28)box(70*j+8,v,48,8,'#ffdc9466')}
+}else if(b!='dream'){
+for(let j=0;j<3;j++){box(180*j+4,92,172,660,'#eebe7522');box(180*j+7,95,166,654,d)}
+if(b=='home'){box(35,135,190,265,'#ffdf99');for(let j=0;j<4;j++)box(35+48*j,135,6,265,d);box(35,265,190,6,d)}
+if(b=='hotel'){box(151,130,238,600,'#391f24');label('308',230,28)}
+if(b=='shop'){label('A U R U M',145,32);box(0,650,540,130,'#b5eeee66')}
+}
+if(imgs[k]){
+for(let [j,key] of (h?[k,h]:[k]).entries()){
+let w=h?422:720,x=h?145+j*247:270,y=h?170:96
+g.drawImage(imgs[key],x-w/2,y+Math.sin(3*t)*3+(a==163.8?110*p:0),w,w*16/9)
+}
+}else if(k=='ring'){
+g.save();g.translate(270,425+((a==232||a==192)?p*p*210:0));g.rotate(-.18);g.strokeStyle='#ffce59';g.lineWidth=29;g.beginPath();g.ellipse(0,0,151,108,0,0,7);g.stroke();box(-30,-148,60,50,'#edffff');g.restore();if(a>=225)label('G  &  S',445,36)
+}else if(k=='money'){box(157,435,226,244,'#556071');box(157,450,226,12,'#99aab9');box(110,236+135*p,320,144,'#c5dfb9');label('₱150',332+135*p,65,'#145b52')}
+else if(k=='case'){box(211,355,118,74,'#39221d');box(60,396,420,255,'#88472c');for(let x of [123,384])box(x,396,30,255,'#4c2720')}
+else if(k=='phone'){box(145,190,250,490,'#080d14');box(154,201,232,463,'#1e394b');label('MANILA',365,30);label('●',586,70,'#67d8af')}
+else if(b=='city'){box(99,123,342,760,'#132531');for(let j=0;j<23;j++)box(110,145+30*j,320,10,'#95b6c977');box(42,325,456,145,'#0e1927');label('MONTEVERDE',390,45);label('G L O B A L   E N E R G Y',433,19)}
+g.restore();let sh=g.createLinearGradient(0,575,0,960);sh.addColorStop(0,'#070d1900');sh.addColorStop(1,'#070d19fa');box(0,575,540,385,sh)
+}
+window.ready=init();function play(){draw(audio.currentTime);requestAnimationFrame(play)}ready.then(()=>{if(!location.search)play()})
+</script>

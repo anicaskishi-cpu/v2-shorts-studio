@@ -3,7 +3,9 @@
 Read [AGENTS.md](AGENTS.md) for creative direction and [PASTE.txt](PASTE.txt) for the next account. That account needs access to the private GitHub repository. Chat history and Space links may be unavailable there.
 
 The [vertical cover](Tagalog/03-Kuwago/Thumbnail.png) is a reimagined promotional scene based on three episode frames. It is separate from the master.
-Latest episode is **03 Kuwago** (Mang Tino, daga and owl nest box, about 66 seconds). The creator flagged softness. Compare the master at native resolution with the small preview before diagnosing it. Check the beard and animal realism on future passes. Next episode topic is open. The old vending machine pilot is retired.
+Current drama in progress → [Ang ₱150 na Singsing](Tagalog/04-Singsing/README.md). Temporary voice-only animatic. Reference music pending separation.
+
+Latest farm episode is **03 Kuwago** (Mang Tino, daga and owl nest box, about 66 seconds). The creator flagged softness. Compare the master at native resolution with the small preview before diagnosing it. Check the beard and animal realism on future passes. Next episode topic is open. The old vending machine pilot is retired.
 
 | Source folder under Tagalog | Build script | Master under Tagalog/Masters |
 |---|---|---|
