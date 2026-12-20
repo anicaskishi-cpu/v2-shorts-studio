@@ -1,3 +1,7 @@
+## Latest garment revision
+
+Open Niyog-Tailored.blend. Original clothing remains in Basis. Smooth left fold and Subtle fullness are independent, reversible shape keys, both set to 1. Set the second to 0 for original size. Rebuild with tailor.py after nature_fit.py. Review Tailored-0365 and Tailored-1608. Full video still paused.
+
 ## Latest • Nature v07
 
 Open Niyog-Ben-Nature.blend for the newest working file. It is a separate Cycles scene with the original 11 nature assets, a linked palm instance for the comparison, the previous fruit clusters and the original Ben wardrobe. Reference images in review/Nature-*.png were rendered from that file. Ben-Fit.mp4 predates the environment change. Do not use the older ModernGL run.py for final export without porting these new assets and hand offsets. No full render has been started.
