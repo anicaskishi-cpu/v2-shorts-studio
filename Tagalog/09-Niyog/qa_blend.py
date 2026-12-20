@@ -20,7 +20,7 @@ def load(path):
  mods=[(m.type,m.vertex_group,getattr(m,'strength',None),getattr(m,'factor',None),getattr(m,'iterations',None)) for m in g.modifiers]
  return s,g,h.hexdigest(),mods
 old=load('wardrobe/Ben-Wardrobe-v07.blend')[2:]
-s,g,sha,mods=load('Niyog-Ben-v07.blend');assert (sha,mods)==old
+s,g,sha,mods=load(os.getenv('CHECK_FILE','Niyog-Ben-v07.blend'));assert (sha,mods)==old
 print('Geometry, shader inputs, weights and modifier check',sha)
 ref=json.load(open('reference/camera-keys-v07.json'));cam=s.camera
 for owner,name in [(cam,'objects'),(cam.data,'optics')]:
@@ -41,3 +41,10 @@ if os.getenv('STILL'):
  s.render.resolution_percentage=33;s.cycles.samples=3;s.cycles.use_denoising=True
  for frame in [365,567]:
   s.frame_set(frame);s.render.filepath=os.path.abspath(f'review/Blender-{frame}.png');b.ops.render.render(write_still=True)
+if 'Nature v07' in b.data.collections:
+ nature=b.data.collections['Nature v07']
+ assert len(nature.all_objects)==11
+ palm=next(o for o in nature.all_objects if o.name.startswith("Coconut palm"))
+ assert not any(m.show_render for m in palm.modifiers if m.type=='SUBSURF')
+ assert s.sequence_editor.strips[0].sound.packed_file
+ print('11 nature assets, subdivision off, packed voice')

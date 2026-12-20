@@ -1,7 +1,7 @@
 # Current handoff • Tagalog Shorts
 
 Read [AGENTS.md](AGENTS.md) for creative direction and [PASTE.txt](PASTE.txt) for the next account. That account needs access to the private GitHub repository. Chat history and Space links may be unavailable there.
-[Niyog V3 • Ben](Tagalog/09-Niyog/START-HERE.md) • Supplied v07 clothing attached and verified. Review the motion test. Full render remains paused.
+[Niyog V3 • Ben](Tagalog/09-Niyog/START-HERE.md) • Nature v07 and Ben wardrobe fitted. Use Niyog-Ben-Nature.blend and review/Nature-*.png. Full render remains paused.
 
 [Niyog V2](Tagalog/08-Niyog/START-HERE.md) • [Full HD](Tagalog/Masters/Niyog-V2.mp4) and [mobile](Tagalog/08-Niyog/Preview.mp4) verified. Use the [production skill](skills/filipino-shorts/SKILL.md). Keep Saging colors. Suhi remake cancelled.
 

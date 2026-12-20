@@ -1,3 +1,15 @@
+## Latest • Nature v07
+
+Open Niyog-Ben-Nature.blend for the newest working file. It is a separate Cycles scene with the original 11 nature assets, a linked palm instance for the comparison, the previous fruit clusters and the original Ben wardrobe. Reference images in review/Nature-*.png were rendered from that file. Ben-Fit.mp4 predates the environment change. Do not use the older ModernGL run.py for final export without porting these new assets and hand offsets. No full render has been started.
+
+From this folder with Blender Python 5.3.1, rebuild and verify using
+
+    "$PY" nature_fit.py
+    CHECK_FILE=Niyog-Ben-Nature.blend "$PY" qa_blend.py
+    SAMPLES=7 "$PY" nature_preview.py 1608 365 1 758 171 1609 1610
+
+Sunlit clearing, foliage and mountain node trees are supplied in nature/. Background grove and front ridge were shifted for camera clearance. Preserve the fixed sky and cloth side lights, original covered garment, face animation, voice and camera. Preview salt is supplemental geometry. Motion review and a full export remain pending.
+
 # Niyog V3 • Ben wardrobe integration
 
 Full video paused by creator. This milestone covers wardrobe only. Start with Niyog-Ben-v07.blend and review/Ben-Fit.mp4. The 229-frame sample joins portions of the existing recording for checks, not a single uninterrupted take. The face, lip timing, camera curves and original voice are retained. Use the same Saging colors. Camera source and directions are in reference/. The native camera has fixed per-shot parent alignments for this set.
