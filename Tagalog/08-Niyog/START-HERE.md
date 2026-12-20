@@ -28,3 +28,7 @@ Edit direction.py to change the camera for both exports. Blender file edits are 
 ## Milestones
 
 Opening and camera export verified. The first blocking export had reversed visibility on facial cards. Repaired and checked the saved file at eight frames. Full export pending.
+
+## Segment timing correction
+
+The first segment test exposed a local-clock caption reset. Use run.py with absolute PTS at the ASS filter and reset timestamps after burn-in. Run python check_captions.py ../Masters/Niyog-V2.mp4 to check decoded yellow glyphs against reference text masks every half second. Keep clean segments separate from older tests.
