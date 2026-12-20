@@ -27,7 +27,7 @@ Edit direction.py to change the camera for both exports. Blender file edits are 
 
 ## Milestones
 
-Opening and camera export verified. The first blocking export had reversed visibility on facial cards. Repaired and checked the saved file at eight frames. Full export pending.
+Opening and camera export verified. The first blocking export had reversed visibility on facial cards. Repaired and checked the saved file at eight frames. Full master and preview verified at 2760 frames and 92 seconds. Explicit concat durations and packet timing preserve exact 30 fps. Caption mask checks passed at 181 samples.
 
 ## Segment timing correction
 
