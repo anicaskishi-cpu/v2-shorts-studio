@@ -9,9 +9,9 @@ def add(start,dur,level,f):
  t=np.arange(N(dur))/sr
  bed[N(start):N(start)+len(t)]+=level*f(t)*np.sin(np.pi*t/dur)**1.5
 def noise(t,hz):return sosfilt(butter(2,hz,fs=sr,output='sos'),rng.normal(size=len(t)))
-for a in [1.13,2.59,3.9,4.84,5.72,6.58,15.74,23.51,27.25,30.84,34.59,42.25,51.48,55.09,57.69,61.39,64.17,66.14,72.36,79.35,89.79]:
+for a in [1.13,2.59,3.97,6.49,15.74,23.51,27.25,30.84,34.59,42.25,51.48,55.09,57.69,61.39,64.17,66.14,72.36,79.35,89.79]:
  add(a,.33,.08,lambda t:noise(t,1240))
-add(.07,.62,.125,lambda t:noise(t,7850)*(.64+.31*np.sin(t*117)))
+add(.36,.53,.125,lambda t:noise(t,7850)*(.64+.31*np.sin(t*117)))
 for a in [3.4,56.14]:
  add(a,2.6 if a<10 else 1.45,.042,lambda t:noise(t,9030)*(.77+.21*np.cos(50*t)))
 for a in [6.71,64.39,66.4]:

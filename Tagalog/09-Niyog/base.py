@@ -39,7 +39,7 @@ void main(){
  if(k==22){base*=.92+.08*sin(31.*Q.x+Q.z*11.);}
  if(k==24) base*=.73+.27*fract(sin(dot(floor(Q*43.),vec3(32.,31.,81.)))*323.);
  
- if(k==2)base=pow(texture(soil,P.xy*.39).rgb,vec3(2.2))*vec3(1.55,1.29,1.1);
+ if(k==2){base=mix(B,pow(texture(soil,P.xy*.39).rgb,vec3(2.2))*vec3(1.55,1.29,1.1),.72);sun=.24+.64*sun;}
  if(k==3){base*=vec3(.65,1.,1.36)*(.95+.05*cos(82.*P.z+P.x*14.));sun+=.43*sh;}
  if(k==4){base*=vec3(.74,1.14,1.);sun+=.12;base=mix(base,vec3(1.16,.55,.012),ripe);}
  vec3 rgb=base*(vec3(.32,.52,.81)*(.73+.36*n.z)+vec3(1.52,1.24,.75)*sun)+vec3(1.,.9,.66)*spec*(.12+.86*sun)*(k==2?.03:.41);
@@ -59,7 +59,14 @@ void main(){
  if(k==25){rgb=vec3(.41,.73,.74)+spec*.66;color=vec4(rgb,.53);return;}
  if(k==26)rgb=base*(.6+.72*sun)+vec3(.6)*spec;
  rgb*=ao;rgb=mix(rgb,vec3(.22,.51,.49),.25*smoothstep(.75,9.,P.y));
- if(k==35){vec3 N=normalize(n);if(N.y>0.)N=-N;rgb=B*(vec3(.52,.54,.59)+vec3(.65,.66,.68)*max(0.,dot(N,normalize(vec3(-.81,-.68,.64)))));}
+ if(k==36){
+ float wood=1.-step(B.r*.96,B.g);
+ vec3 bark=B*(.93+.072*sin(47.*P.z+sin(8.*P.x))+.041*cos(119.*P.z));
+ rgb=mix(B*vec3(.70,1.12,.68)*(.76+.8*sun+.14*n.z),bark*(.74+.61*sun),wood);
+ rgb=mix(rgb,vec3(.13,.39,.38),.43*smoothstep(2.,18.,P.y));}
+ if(k==37)rgb=mix(B*(.71+.32*sun+.07*sin(P.z*8.+P.x*5.)),vec3(.18,.49,.64),.16);
+ if(k==38)rgb=B*vec3(.67,1.02,.72)*(.7+.58*sun);
+ if(k==35){vec3 N=normalize(n);if(N.y>0.)N=-N;rgb=B*(vec3(.32,.36,.43)+vec3(1.,.98,.94)*max(0.,dot(N,normalize(vec3(-1.,-.46,.36)))));}
  rgb*=mix(vec3(1.14,.94,.77),vec3(.23,.42,.78),night);rgb=pow(max(rgb,vec3(0.)),vec3(.465));color=vec4(clamp((rgb-.38)*1.09+.38,0.,1.),1);
 }""")
 for i,(name,path) in enumerate([('tex','../03-Kuwago/Focus.png'),('soil','../03-Kuwago/forest_ground_04.jpg')]):
@@ -129,6 +136,7 @@ def actor(i,x,emo,pose='rest',y=-.22,lean=0,hand=None,walk=0,other=None,elev=0,l
  for j in [-1,1]:
   a=m@V((.124*j,-.018,.04));b=m@V((.25*j,-.04,-.412+.18*f*j));e=m@V((.278*j,-.034,-.19))
   if pose=='laugh' or (pose=='hips' and j==-1):b=m@V((.113*j,-.044,-.22));e=m@V((.346*j,-.04,-.15))
+  if i==5 and pose=="laugh" and (320<=frame+1<=390 or 2520<=frame+1<=2689):b.x+=.035*j;b.z+=.075
   if pose=='point' and j==1:b=m@V((.512,-.09,.1+.05*beat))
   if pose=="stop" and j==-1:b=m@V((-.53,-.16,.28));e=m@V((-.33,-.09,.098))
   if pose=='up':b=m@V((j*(.42+.084*sin(t*15+i)),-.095,.38+.058*beat))

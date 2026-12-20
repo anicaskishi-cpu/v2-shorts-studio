@@ -56,10 +56,11 @@ def current(i):
  eye=off+basis@(pos*scale);rot=basis@rot;angle=rot.to_euler().z
  return eye,rot,focus*scale,stop
 def shoot():
+ global vp,focusM,aperture
  eye,rot,focus,stop=current(frame)
  view=rot.transposed()@T(*(-eye))
  C=Matrix(((2.5*h/w,0,0,0),(0,2.5,0,0),(0,0,-1.0001,-.010001),(0,0,-1,0)))
- put('C',C@view);p['eye']=tuple(eye);ctx.clear(.16,.61,.86);stage()
+ vp=C@view;focusM=focus;aperture=stop;put('C',vp);p['eye']=tuple(eye);ctx.clear(.16,.61,.86);stage()
 def sachet(a,tear=1):
  drift=E(t,.14,.57)-E(t,.66,1.06)
  m=T(-.163-.037*drift,-.31,.986-.179*a+.021*drift)@R(1.74*a-.14*drift)

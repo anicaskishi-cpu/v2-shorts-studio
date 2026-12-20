@@ -3,7 +3,7 @@
 Read [AGENTS.md](AGENTS.md) for creative direction and [PASTE.txt](PASTE.txt) for the next account. That account needs access to the private GitHub repository. Chat history and Space links may be unavailable there.
 [Gabriel episode 2 script](Tagalog/Singsing-Ep02/Gabriel-Ep02.txt) • Tagalog VO draft. [Niyog tailored](Tagalog/09-Niyog/Niyog-Tailored.blend) is the current working copy.
 
-[Niyog V3 • Ben](Tagalog/09-Niyog/START-HERE.md) • Nature v07 and Ben wardrobe fitted. Use Niyog-Ben-Nature.blend and review/Nature-*.png. Full render remains paused.
+[Niyog V3 • Ben](Tagalog/09-Niyog/START-HERE.md) • Nature v07 and Ben wardrobe fitted. Use Niyog-Tailored.blend with approved fit 3. Full render resumed with the supplied v07 camera.
 
 [Niyog V2](Tagalog/08-Niyog/START-HERE.md) • [Full HD](Tagalog/Masters/Niyog-V2.mp4) and [mobile](Tagalog/08-Niyog/Preview.mp4) verified. Use the [production skill](skills/filipino-shorts/SKILL.md). Keep Saging colors. Suhi remake cancelled.
 
