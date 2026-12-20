@@ -1,6 +1,6 @@
 # Bakit Nilalagyan ng Asin ang Puno ng Niyog?
 
-Full render resumed with fit 3. Use Niyog-Tailored.blend. The Blender camera action is checked against v07 keys and retargeted with a fixed parent transform per shot. final_scene.py uses the evaluated wardrobe and Nature meshes. ModernGL lighting approximates the warm Saging palette and differs from the Cycles stills.
+[Full HD](../Masters/Niyog-V3.mp4) and [mobile](Preview.mp4) verified with fit 3. 2711 frames at 30 fps, zero duplicate frames, full VO and 181 caption samples checked. Use Niyog-Tailored.blend. The Blender camera action is checked against v07 keys and retargeted with a fixed parent transform per shot. final_scene.py uses the evaluated wardrobe and Nature meshes. ModernGL lighting approximates the warm Saging palette and differs from the Cycles stills.
 
 Run from this folder with Blender Python 5.3.1 in PY and FFmpeg with libass. Move old segments aside when changing inputs. The renderer resumes by frame count.
 
