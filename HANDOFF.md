@@ -1,6 +1,8 @@
 # Current handoff • Tagalog Shorts
 
 Read [AGENTS.md](AGENTS.md) for creative direction and [PASTE.txt](PASTE.txt) for the next account. That account needs access to the private GitHub repository. Chat history and Space links may be unavailable there.
+[Niyog](Tagalog/07-Niyog/README.md) • Episode 07 in production. Keep full Pochology take, salt packet action, orchard, chloride and root sequences. Follow and farewell are visual only.
+
 
 [Suhi](Tagalog/06-Suhi/README.md) • Episode 06 uses the Arcel replacement recording throughout. Blade pickup, fall, leaf sheaths, corm, suckers and mulch. [Full HD](Tagalog/Masters/Suhi-Full.mp4) and [mobile](Tagalog/06-Suhi/Preview.mp4) verified. Green freshly cut pseudostems and audio-driven V2 mouth poses. Keep expressive eyes independent of speech.
 
