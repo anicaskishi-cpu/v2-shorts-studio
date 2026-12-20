@@ -44,7 +44,7 @@ def episode(t,e):
  a,x,z,d,y=cuts[j-1];l=(t-a)/(cuts[j][0]-a);q=e(a,a+.66)
  underground=30.95<=t<42.39 or 59.69<=t<61.55 or 72.48<=t<76.82
  rise=.11+.15*(1-l);ang=(-1)**j*(.29-.37*q-.16*l)
- if z>3:rise=-.22;ang=-.56+.97*l
+ if z>3:rise=-.53;ang=-.66+.68*l
  if a in (23.71,51.65,45.76):rise=.85-.73*q;d+=3*(1-q)
  if a==57.84:rise=1.15-.88*l
  if a==89.85:z+=1.13*l;d+=3.44*e(a,92);rise=.14+.42*l
