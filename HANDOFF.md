@@ -1,6 +1,8 @@
 # Current handoff • Tagalog Shorts
 
 Read [AGENTS.md](AGENTS.md) for creative direction and [PASTE.txt](PASTE.txt) for the next account. That account needs access to the private GitHub repository. Chat history and Space links may be unavailable there.
+[Niyog V2](Tagalog/08-Niyog/START-HERE.md) • New 45 mm camera cut in progress. Use the [production skill](skills/filipino-shorts/SKILL.md). Keep Saging colors. Suhi remake cancelled.
+
 [Niyog](Tagalog/07-Niyog/README.md) • Episode 07 complete • [Full HD](Tagalog/Masters/Niyog-Full.mp4) • [Preview](Tagalog/07-Niyog/Preview.mp4). Keep full Pochology take, salt packet action, orchard, chloride and root sequences. Follow and farewell are visual only.
 
 
