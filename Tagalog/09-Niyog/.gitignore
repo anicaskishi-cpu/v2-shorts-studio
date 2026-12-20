@@ -1,0 +1,7 @@
+tests/
+segments/
+*.blend1
+bed.wav
+stripped/
+fit.list
+hands
