@@ -1,0 +1,12 @@
+#version 330
+in vec2 uv;uniform sampler2D im,dep;uniform float focus,blur;out vec4 color;
+float z(vec2 a){return .010001/(1.0001-texture(dep,a).x);}
+void main(){
+vec2 px=1./vec2(textureSize(im,0));float d=z(uv);float f=clamp(abs(1.-focus/d)*5.-.63,0.,4.6);
+vec3 c=textureLod(im,uv,f).rgb;
+if(abs(blur)>.0001){for(int j=-4;j<=4;j++)c+=textureLod(im,uv+vec2(blur*float(j)*.13,0),f).rgb;c/=10.;}
+float edge=0.;
+for(int j=0;j<4;j++){vec2 off=vec2(j==0?-1:j==1?1:0,j==2?-1:j==3?1:0);edge=max(edge,d-z(uv+off*vec2(.0049,.00276)));}
+c=mix(c,vec3(.045,.042,.119),smoothstep(.024,.065,edge)*(1.-smoothstep(.8,3.,f))*(1.-smoothstep(.0,.055,abs(blur))));
+c+=max(vec3(0.),textureLod(im,uv,4.7).rgb-.59)*.19;
+c=(c-.34)*1.1+.34;c*=1.05-.57*dot(uv-.5,uv-.5);color=vec4(c,1);}

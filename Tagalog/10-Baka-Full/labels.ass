@@ -1,0 +1,18 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Info,Open Sans ExtraBold,48,&H00B1EAFF,&H000000FF,&H00231710,&H80160907,-1,0,0,0,100,100,1,0,1,4,2,8,30,30,190,1
+Style: Title,Open Sans ExtraBold,64,&H00FFFFFF,&H000000FF,&H00231710,&H80160907,-1,0,0,0,100,100,1,0,1,5,2,8,30,30,200,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:44.75,0:00:47.53,Title,,0,0,0,,{\fad(150,150)}DISBUDDING
+Dialogue: 0,0:00:53.78,0:00:55.33,Info,,0,0,0,,{\fad(120,100)}PANLABAS NA BALAT • KERATIN
+Dialogue: 0,0:00:55.33,0:00:57.87,Info,,0,0,0,,{\fad(80,120)}{\c&H55EFFF&}NERBIYOS    {\c&HADA0FF&}DALUYAN NG DUGO
+Dialogue: 0,0:00:57.87,0:01:00.06,Info,,0,0,0,,{\fad(90,130)}BUTO NG BUNGO • SINUS
+Dialogue: 0,0:01:11.76,0:01:14.16,Title,,0,0,0,,{\fad(130,120)}POLLED CATTLE

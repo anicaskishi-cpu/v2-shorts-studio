@@ -1,6 +1,8 @@
 # Current handoff • Tagalog Shorts
 
 Read [AGENTS.md](AGENTS.md) for creative direction and [PASTE.txt](PASTE.txt) for the next account. That account needs access to the private GitHub repository. Chat history and Space links may be unavailable there.
+[Sungay Full project](Tagalog/10-Baka-Full/README.md) • 85.5s, revised continuous curved horns, 2.5D cast, camera and animation. Supersedes 15s review.
+
 [Sungay Bean 15s](Tagalog/10-Baka-Bean/Sungay-Bean15.mp4) • [Project](Tagalog/10-Baka-Bean/README.md) • latest 2.5D review take, 900 frames. Scope ends at 15 seconds.
 
 [Sungay 0–8 s approval take](Tagalog/10-Baka-Take/README.md) • 60 fps, separate Blender 5.3 rebuild. Wait for approval before proceeding.
