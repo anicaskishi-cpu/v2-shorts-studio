@@ -1,7 +1,7 @@
 # Current handoff • Tagalog Shorts
 
 Read [AGENTS.md](AGENTS.md) for creative direction and [PASTE.txt](PASTE.txt) for the next account. That account needs access to the private GitHub repository. Chat history and Space links may be unavailable there.
-[Pinya project](Tagalog/11-Pinya/README.md) • Mang Daks and Jose in the pineapple field. Full voice, 61 white captions and smooth aerial moves. Camera, drawings and audio packed in [Pinya.blend](Tagalog/11-Pinya/Pinya.blend).
+[Pinya full video](Tagalog/Masters/Pinya.mp4) • 73.483 s, 1080 × 1920, 60 fps, −14 LUFS. [Pinya project](Tagalog/11-Pinya/README.md) • Mang Daks and Jose in the pineapple field. Full voice, 61 white captions and smooth aerial moves. Camera, drawings and audio packed in [Pinya.blend](Tagalog/11-Pinya/Pinya.blend).
 
 **Pinya direction** • Follow the updated Mang Daks and Mang Jose rules in AGENTS.md. Track the itak and crown into the catch, lift over the pineapple rows, then glide down to Mang Jose for his reaction. Keep the scene bright and green. Preserve the original Sungay master.
 
