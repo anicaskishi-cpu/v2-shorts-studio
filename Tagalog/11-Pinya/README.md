@@ -30,3 +30,20 @@ The uploaded voice.mp3 stays intact. sound.py adds original effects and audio.sh
 check.py decodes the video, checks stream lengths and image content, compares audio, and makes review sheets in /tmp/pfinal.jpg and /tmp/pcaptions.png.
 
 [Pinya Reels cover](Pinya-Thumbnail.png) is a glossy edit based on frame 302. For the next character pass, check torso clearance at both table edges and the planter. Test separate rounded head and torso geometry with drawn expressions that follow the head turn.
+
+## Rounded bean pass • V3
+
+[12-second camera test](Pinya-V3-Preview.mp4) · [Full animated scene](Pinya-V3.blend)
+
+Keep the existing environment, camera path and post treatment. The V3 variant reuses the original Pinya source unchanged and overrides the character pass. Each head and torso is a separate closed mesh with elliptical cross sections. The original frontal and three-quarter illustrations are mapped onto these surfaces. Local rotation around the center of the head gives the nose, eyes, mouth and mustache depth as a group. The facial features are drawn together. Use a new atlas for reverse views. This version is built for the existing frontal camera arc.
+
+The shader computes view-dependent highlights and soft ground and furniture shading. Body movement is constrained in the planter/table corridor, and Daks raises his elbow and free hand above the tabletop. verify_clearance.py checks the horizontal separation between the torso mesh vertices and those two obstacles at each frame. It does not certify fingers, tools or all possible collisions. Recalculate the constraints for new scenery.
+
+Run bash audio.sh first. The original build.py, assets and shader are required alongside the new files.
+
+    "$B" verify_clearance.py
+    "$B" bake_rounded.py
+    "$B" rounded.py
+    bash preview.sh
+
+The default render is 720 frames starting at zero. Use FRAMES=4409 for a complete raw take in /dev/shm/bean3.mp4 and remove the 12-second trim and fade from a copy of preview.sh when assembling a full-length release. Use a new filename to keep the original master safe. The Blender scene includes the complete timeline. Custom GLSL highlights, post effects and FFmpeg captions appear in the MP4.
