@@ -1,0 +1,1 @@
+/workspace/scratch/lab/venv/bin/python "$1" > /tmp/"$1".log 2>&1

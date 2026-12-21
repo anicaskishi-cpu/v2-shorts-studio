@@ -1,0 +1,7 @@
+# Ang Wakas • Episode 3
+
+Music-led cultivation adaptation with yellow Tagalog captions. No Episode 3 recording was supplied. Voice.txt follows the edited timeline. The previous recording belongs to Episode 2 and should stay there. Gabriel completes the first qi circulation by choosing restraint. Isabella recognizes the technique and carries the same jade pendant.
+
+Run bash launch sets.py, bash launch cars.py and bash launch office.py to rebuild Blender Cycles plates with the studio bpy interpreter. The checked-in plates are sufficient for the cutout render. Estate, Convoy and Tower are editable Blender scenes. Reuse CastV2 and Episode 1 plates, the Episode 2 renderer and its v07 camera curve adapter. Animation uses reframed still backgrounds, with the new 3D assets baked into them. No new 3D car motion is simulated.
+
+Run npm ci in ../04-Singsing and bash run.sh here. Output is staged at /dev/shm/Episode3.mp4 before verification. Episode 1 Panaginip instrumental is faded at the end. Check music rights before commercial release.

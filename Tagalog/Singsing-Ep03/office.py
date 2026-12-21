@@ -1,0 +1,25 @@
+exec(open('sets.py').read().split('for i in range(-6,7)')[0])
+for i in range(17):
+ x=i*2-16;z=r.uniform(-3,5)
+ box(x,10+r.random()*4,z-6,1.96,2,12,glass)
+ for j in range(9):box(x,8.85,z-j*.56,1.95,.05,.07,silver)
+for i in range(9):box(i*1.8-7.2,3,2.5,.12,.24,5,dark)
+for x in [-4,4]:
+ box(x,1,2.5,2.52,1,5,wood)
+ for j in range(12):box(x-1.22+.21*j,.48,2.5,.09,.095,5,gold if j==0 else wood)
+ for j in range(5):
+  box(x,.25,.34+j*.9,2.36,.66,.07,dark);box(x,.14,.29+j*.9,2.2,.05,.05,warm)
+  for i in range(5):box(x-.86+i*.164,.13,.67+j*.9,.14,.31,r.uniform(.44,.61),r.choice([cream,wood,dark]))
+ pot(x*.67,0,0)
+box(0,1.2,.98,1,.36,1.44,paint,.14)
+box(0,0,.45,4.33,1.44,.92,wood,.05);box(0,0,.97,4.55,1.66,.16,dark,.046)
+for i in range(-32,33):box(i*.066,-.731,.48,.026,.03,.83,wood)
+box(0,-.757,.84,4.24,.04,.024,gold)
+box(0,0,1.066,1.92,.99,.025,paint)
+for i in range(3):box(-.39+i*.02,0,1.094+.021*i,.45,.59,.019,cream).rotation_euler.z=.1*i
+box(1.46,.4,1.55,1.1,.11,.72,paint,.048);cyl(1.46,.4,1.26,.044,.46,silver)
+cyl(-1.53,0,1.52,.032,.94,gold);cyl(-1.53,0,1.07,.22,.04,gold);cyl(-1.53,0,1.95,.33,.35,cream);cyl(-1.53,0,1.77,.31,.03,warm)
+lamp((0,-3,4),(0,.2,1),640,5)
+shoot('office',(-1,-5,1.65),(0,.3,1.68),30)
+shoot('desk',(.42,-1.5,2.61),(-.24,0,1.1),33)
+b.ops.wm.save_as_mainfile(filepath=os.path.abspath('Tower.blend'),compress=True)

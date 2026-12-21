@@ -1,0 +1,115 @@
+2.4 grille title|ANG WAKAS
+2.8 convoy GFocus say|Mukhang magkikita ulit tayo bukas…
+2.2 sedan GDeadpan say|Sa opisina ko.
+3 sedan AStartled shock|Nanghina ang mga tuhod ni Marco.
+3.6 convoy mock3|Ang lalaking pinagtawanan niya…
+3.2 grille badge|ang bago niyang presidente.
+2.9 sedan AWorried say|Sir Gabriel, pasensya na po.
+2.3 sedan AStartled say|Hindi ko po kasi alam na…
+2.4 convoy GFocus say|Na ano? Na mayaman ako?
+3.3 convoy mock3|Kung mahirap talaga ako,
+3.1 sedan GDeadpan say|ayos lang na bastusin mo ako?
+2.8 sedan AStartled close|Hindi makatingin si Marco.
+2.5 convoy SWorried walk|Gabriel…
+2.5 convoy SWorried say|Sino ka ba talaga?
+3 sedan ask|Ako pa rin naman 'to, Sofia.
+3.2 home gift|Yung inaabutan mo ng sandaan
+2.8 home cash|at limampung piso araw-araw.
+2.9 night bed|Yung natutulog sa papag.
+2.9 room listen|At yung lalaking niloko mo.
+2.6 sedan SCry close|Gabriel, ako…
+2.9 grille carview|Bumukas ang pinto ng kotse.
+2.7 sedan DReady walk|Bumaba ang isang matanda.
+3.2 convoy MStartled say|Kayo po ba si Don Alejandro?
+3.3 city badge|Chairman ng Monteverde Global Energy.
+2.8 convoy fatherpair|Pero iisa lang ang sinabi niya.
+2.1 sedan DCry say|Anak…
+3.3 sedan DWorried say|Puwede na ba kitang yakapin?
+2.5 convoy GCry close|Binitiwan ni Gabriel ang maleta.
+3.6 convoy embrace|Sa yakap ng ama niya, bumigay siya.
+3.4 sedan GCry say|Pa… pagod na pagod na po ako.
+3.1 sedan DCry say|Alam ko, anak. Alam ko.
+3.1 convoy charm|Biglang uminit ang palawit ni Gabriel.
+3.2 convoy DStartled close|Anak, huminga ka. Gaya ng turo ni Mama.
+3 estate view|Sampung taon bago ang araw na iyon…
+3.4 doorway lesson|Tuwing madaling-araw, tinuturuan siya
+2.9 estate meditate|ng ina niya na mag-ipon ng qi.
+3.3 doorway lesson|Anak, sa bawat hinga, damhin mo
+2.8 estate meditate|ang init sa ilalim ng pusod mo.
+3.5 estate orbit|Paikutin mo hanggang sa puso.
+3.3 doorway mentor|Kapag galit ka, huwag mong itulak.
+2.9 estate meditate|Hayaan mong bumalik sa gitna.
+3.3 night charm|Nang mamatay ang mama niya,
+3.3 night GClench close|hindi na niya kayang tapusin ang ikot.
+2.8 office quarrel|Puro ka na lang kumpanya, Pa!
+3.2 office GClench yell|Kahit noong naghihingalo si Mama,
+2.8 office DSigh close|nasa meeting ka pa rin!
+2.8 office DWorried say|Anak, makinig ka muna…
+3 doorway GCry say|Ang gusto ko lang naman…
+3.4 doorway GCry close|kahit minsan, maging pamilya tayo.
+3.1 estate leave|Iniwan niya ang mansyon.
+3.5 work load|Namasukan siya sa isang construction site.
+3 work GSigh drink|Tubig ang tanghalian niya.
+3 work SReady walk|Hanggang may lumapit na dalaga.
+2.9 work SSmile say|Kuya, bakit hindi ka kumakain?
+2.5 work GWorried say|Hindi ako gutom.
+3.3 work SSmile say|Eh, naririnig ko ang sikmura mo!
+2.9 work lunch|Hinati ni Sofia ang baon niya.
+2.3 work SSmile close|Kain tayo.
+3.2 work GSmile close|Doon siya unang nangarap ulit.
+3.2 work lunch|Pag umasenso ako sa sarili kong sikap,
+3.5 shop proposal|siya ang unang bibigyan ko ng magandang buhay.
+3.6 room lovers|Pero ang nagbigay ng kalahati ng baon niya…
+3.2 room fall|siya ring dumurog sa puso niya.
+2.4 convoy family|Ngayon, sa harap ng mga kotse…
+3.2 sedan MSmile say|Gabriel! Bakit hindi mo sinabi?
+3.5 convoy MSmile say|Parang anak na rin ang turing namin sa 'yo!
+2.2 sedan GDeadpan close|Anak?
+3 home scold|Ang anak n'yo po ba…
+2.7 home plates|pinapakain ng tira-tira?
+3.3 night bed|Pinatutulog sa labas kapag may bisita?
+3.2 home parents|Tinatawag n'yong palamunin…
+3.6 sedan GFocus say|kahit siya ang nagbabayad ng tubig at ilaw?
+3 convoy DClench yell|Ganito n'yo tinrato ang anak ko?!
+2.5 sedan MStartled say|Don Alejandro, hindi po…
+2.8 convoy sparkup|Kumirot ang dibdib ni Gabriel.
+3.1 grille quake|Nanginig ang mga salamin ng kotse.
+2.8 sedan AStartled shock|Napatras si Marco.
+3.2 convoy GClench close|Isang suntok lang sana…
+3.1 doorway mentor|Anak, ibalik mo sa gitna.
+3.5 convoy breathe|Pumikit siya. Huminga nang malalim.
+3.4 convoy orbit|Umakyat ang init hanggang sa puso.
+3.6 convoy release|Sa wakas, nakumpleto niya ang ikot.
+3.1 sedan DStartled close|Ang unang antas ng Pagtipon ng Qi…
+3.3 convoy fatherpair|Sampung taon mong sinubukan 'yan, anak.
+3.4 sedan GReady say|Ngayon ko lang po natutunang bumitiw.
+2.7 convoy leave|Uwi na tayo, Pa.
+3.3 sedan touch|Pero may humawak sa kamay niya.
+3.3 convoy ask|Sa unang pagkakataon sa sampung taon…
+3 sedan SCry say|Gabriel, huwag mo akong iwan!
+2.7 sedan ringhand|Tatanggapin ko na ang singsing!
+3.4 convoy GCry say|Sampung taon kong hinintay 'to, Sofia.
+2.8 convoy GCry close|Pero bakit ngayon pa?
+3.6 sedan carview|Kung hindi dumating ang mga kotseng 'yan…
+3.4 sedan hands|hahawakan mo pa rin ba ang kamay ko?
+3.2 convoy SCry close|Hindi nakasagot si Sofia.
+2.6 sedan GSigh say|Paalam, Sofia.
+3.6 convoy away|Naiwan si Sofia sa gitna ng kalsada.
+3 sedan finger|Hawak pa rin niya ang singsing.
+3 city view|Kinabukasan, sa Monteverde Tower…
+2.9 office view|Sa ika-walumpung palapag…
+3.3 office sec|Sir, ito na po ang pinahanap ninyo.
+3 desk file|Marco Villareal?
+3.1 office boss3|Siya ang finance manager natin?
+3 office sec|Opo. Pero may isa pa po.
+3.2 desk marriage|May asawa na siya, Sir.
+3.1 office GStartled shock|At dalawa na ang anak nila.
+2.8 office knock|May kumatok sa pinto.
+3.4 office sec|Sir, narito po ang asawa ni Marco.
+3.2 desk charm|Uminit ulit ang palawit ni Gabriel.
+3.5 office twin|May kapareho nito ang babaeng pumasok.
+2.5 office IWorried say|Gabriel…
+2.5 office GStartled say|Isabella?!
+3.2 office IFocus say|Sino'ng nagturo sa 'yo ng ikot na 'yan?
+3.3 office twin|Akala ko, ako lang ang tinuruan ng mama mo.
+2.3 grille endcard|Itutuloy…
