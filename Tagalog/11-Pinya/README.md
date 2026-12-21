@@ -47,3 +47,18 @@ Run bash audio.sh first. The original build.py, assets and shader are required a
     bash preview.sh
 
 The default render is 720 frames starting at zero. Use FRAMES=4409 for a complete raw take in /dev/shm/bean3.mp4 and remove the 12-second trim and fade from a copy of preview.sh when assembling a full-length release. Use a new filename to keep the original master safe. The Blender scene includes the complete timeline. Custom GLSL highlights, post effects and FFmpeg captions appear in the MP4.
+
+## V4
+
+[Camera test](Pinya-V4-Preview.mp4) · [Full Blender timeline](Pinya-V4.blend)
+
+Use V4 for new shots. V3 projected the same ink onto both sides of a closed mesh. Viewed obliquely the rear copy could become visible. In V4 one open surface joins the curved head and shirt, with a single UV projection, unique X/Z samples and no reverse layer. The root yaws towards the moving camera while the original poses, gaze and gestures remain. The camera itself and the farm are unchanged.
+
+Adjust the Expression stretch shape key on each character. The weighted deformation affects the existing drawn eyes and mouth most strongly, tapering towards the outline. Expressions use the original drawing atlas. New camera paths need a rebuild to update the baked heading. Use the existing Pinya environment and dependencies. Run these commands in this directory after bash audio.sh.
+
+    "$B" check4.py
+    "$B" bake4.py
+    "$B" curved.py
+    bash preview4.sh
+
+The preview contains the first 720 frames. Set FRAMES=4409 for a full raw render, then adapt the preview duration and fade before encoding to a separate filename. The native scene has the complete 4409-frame timeline and packed audio. The custom surface reflections, tone mapping and captions come from the rendering and encoding scripts. The clearance check covers the barong against the planter and table only.
