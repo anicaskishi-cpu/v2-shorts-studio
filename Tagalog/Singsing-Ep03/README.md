@@ -1,4 +1,8 @@
 # Ang Wakas • Episode 3
+ 
+## Recorded cut
+
+Use Final.srt and final-shots.txt with the new user instrumental extracted from the MP4 and the December 21 ElevenLabs take. The following preview section is historical. Run python sync.py, bash mix-final.sh and bash render-final.sh from this directory. Validate with python verify-final.py ../Masters/Gabriel-Ep03.mp4. Timing uses reviewed speech boundaries and a heuristic vowel alignment, not a phonetic transcription. Preserve dialogue.cjs for this version.
 
 Music-led cultivation adaptation with yellow Tagalog captions. No Episode 3 recording was supplied. Voice.txt follows the edited timeline. The previous recording belongs to Episode 2 and should stay there. Gabriel completes the first qi circulation by choosing restraint. Isabella recognizes the technique and carries the same jade pendant.
 

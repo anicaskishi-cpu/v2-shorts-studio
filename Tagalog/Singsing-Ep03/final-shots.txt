@@ -1,0 +1,116 @@
+0.0 grille title
+2.0416666666666665 convoy GFocus say
+4.625 sedan GDeadpan say
+6.083333333333333 sedan AStartled shock
+8.583333333333334 convoy mock3
+10.5 grille badge
+12.458333333333334 sedan AWorried say
+14.916666666666666 sedan AStartled say
+16.416666666666668 convoy GFocus say
+18.458333333333332 convoy mock3
+19.875 sedan GDeadpan say
+21.875 sedan AStartled close
+23.875 convoy SWorried walk
+25.041666666666668 convoy SWorried say
+26.583333333333332 sedan ask
+28.583333333333332 home gift
+30.25 home cash
+32.125 night bed
+33.958333333333336 room listen
+35.958333333333336 sedan SCry close
+37.583333333333336 grille carview
+39.666666666666664 sedan DReady walk
+41.416666666666664 convoy MStartled say
+43.25 city badge
+47.25 convoy fatherpair
+49.375 sedan DCry say
+50.375 sedan DWorried say
+52.041666666666664 convoy GCry close
+54.291666666666664 convoy embrace
+56.875 sedan GCry say
+59.458333333333336 sedan DCry say
+61.625 convoy charm
+64.0 convoy DStartled close
+67.0 estate view
+69.45833333333333 doorway lesson
+71.45833333333333 estate meditate
+73.58333333333333 doorway lesson
+75.95833333333333 estate meditate
+78.75 estate orbit
+80.875 doorway mentor
+83.29166666666667 estate meditate
+85.29166666666667 night charm
+87.04166666666667 night GClench close
+89.29166666666667 office quarrel
+91.125 office GClench yell
+92.95833333333333 office DSigh close
+94.95833333333333 office DWorried say
+96.45833333333333 doorway GCry say
+97.95833333333333 doorway GCry close
+100.91666666666667 estate leave
+102.54166666666667 work load
+105.08333333333333 work GSigh drink
+106.75 work SReady walk
+108.66666666666667 work SSmile say
+110.95833333333333 work GWorried say
+112.16666666666667 work SSmile say
+114.70833333333333 work lunch
+116.66666666666667 work SSmile close
+117.625 work GSmile close
+119.70833333333333 work lunch
+122.25 shop proposal
+125.20833333333333 room lovers
+128.0 room fall
+130.125 convoy family
+134.5 sedan MSmile say
+137.75 convoy MSmile say
+140.41666666666666 sedan GDeadpan close
+141.54166666666666 home scold
+143.04166666666666 home plates
+144.95833333333334 night bed
+147.54166666666666 home parents
+149.54166666666666 sedan GFocus say
+152.45833333333334 convoy DClench yell
+154.54166666666666 sedan MStartled say
+156.875 convoy sparkup
+159.08333333333334 grille quake
+161.625 sedan AStartled shock
+163.20833333333334 convoy GClench close
+165.41666666666666 doorway mentor
+167.625 convoy breathe
+170.79166666666666 convoy orbit
+173.375 convoy release
+176.58333333333334 sedan DStartled close
+179.45833333333334 convoy fatherpair
+182.08333333333334 sedan GReady say
+184.70833333333334 convoy leave
+186.0 sedan touch
+188.20833333333334 convoy ask
+190.95833333333334 sedan SCry say
+193.20833333333334 sedan ringhand
+195.125 convoy GCry say
+197.83333333333334 convoy GCry close
+199.45833333333334 sedan carview
+202.125 sedan hands
+204.16666666666666 convoy SCry close
+206.20833333333334 sedan GSigh say
+207.66666666666666 convoy away
+210.625 sedan finger
+212.70833333333334 city view
+215.54166666666666 office view
+217.29166666666666 office sec
+219.625 desk file
+221.04166666666666 office boss3
+222.83333333333334 office sec
+225.29166666666666 desk marriage
+226.83333333333334 office GStartled shock
+228.5 office knock
+230.0 office sec
+232.375 desk charm
+236.91666666666666 office twin
+239.58333333333334 office IWorried say
+240.5 office GStartled say
+241.54166666666666 office IFocus say
+243.75 office twin
+246.58333333333334 grille endcard
+248.625 end end

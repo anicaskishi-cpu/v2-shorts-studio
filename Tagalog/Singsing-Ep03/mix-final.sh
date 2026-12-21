@@ -1,0 +1,2 @@
+set -e
+ffmpeg -v error -y -i voice.mp3 -i instrumental.m4a -filter_complex '[0:a]aresample=48000,volume=9dB,apad=whole_dur=248.625,asplit=2[v][side];[1:a]atrim=start=1.93,asetpts=PTS-STARTPTS,volume=-12dB,afade=t=in:d=0.38,afade=t=out:st=244.5:d=4.12[b];[b][side]sidechaincompress=threshold=0.07:ratio=1.8:attack=45:release=480[bed];[v]pan=stereo|c0=c0|c1=c0[st];[st][bed]amix=inputs=2:normalize=0:duration=first,alimiter=limit=0.82:level=0:latency=1' -t 248.625 -b:a 224k Mix.m4a

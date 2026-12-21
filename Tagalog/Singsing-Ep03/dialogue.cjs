@@ -82,7 +82,7 @@ function actor(id,e,x,y,z,a=0,pose='',delay=0){
  end()
 }
 function uSign(a){return a||1}
-const shots=fs.readFileSync('shots.txt','utf8').trim().split('\n').map(r=>r.split(' '))
+const shots=fs.readFileSync('final-shots.txt','utf8').trim().split('\n').map(r=>r.split(' '))
 function render(T,i){
  t=T;g.reset();g.scale(resolution,resolution);g.lineCap='round';g.lineJoin='round';let [a,b,k,pose]=shots[i];scene=b;mode=k;start=+a;dt=t-a;let u=dt/(shots[i+1][0]-a);p=u*u*(3-2*u);beat=levels[Math.floor(24*t)]||0
  let sign=i%2?1:-1,room=['night','room','hall','door'].includes(b),flash=(t>=169&&t<180.93)||pose=='dream'||k=='proposal'||i>0&&start==215

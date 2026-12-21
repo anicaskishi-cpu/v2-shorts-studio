@@ -14,3 +14,5 @@ a=s.index('const levels=');b=s.index('const cam=',a)
 s=s[:a]+'const levels=[]\n'+s[b:]
 s=s.replace("if('ILAM'.includes(id)","if(e.endsWith('Base')||'ILAM'.includes(id)").replace("n<7308","n<cues.length")
 Path('dialogue.cjs').write_text(s)
+P=Path('dialogue.cjs')
+P.write_text(P.read_text().replace('shots.txt','final-shots.txt'))
