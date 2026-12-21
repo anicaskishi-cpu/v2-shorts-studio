@@ -1,7 +1,7 @@
 # Current handoff • Tagalog Shorts
 
 Read [AGENTS.md](AGENTS.md) for creative direction and [PASTE.txt](PASTE.txt) for the next account. That account needs access to the private GitHub repository. Chat history and Space links may be unavailable there.
-[Pinya V5](Tagalog/11-Pinya/README.md#v5) • [12-second test](Tagalog/11-Pinya/Pinya-V5-Preview.mp4) and [Blender scene](Tagalog/11-Pinya/Pinya-V5-Test.blend). Solid heads and bodies with the ink on a front-only mask. Await creator feedback before extending.
+[Pinya V6](Tagalog/11-Pinya/README.md#v6) • Creator requested glossy 2.5D again. Keep the original drawn actors on one curved surface each with moving highlights, facial stretch and directional shading. Keep the 3D Pinya set and camera. V5 solid actors retired. [12s preview](Tagalog/11-Pinya/Pinya-V6-Preview.mp4) • [Blender](Tagalog/11-Pinya/Pinya-V6-Gloss.blend).
 
 [Pinya V4](Tagalog/11-Pinya/README.md#v4) • Use a single open camera-following curved surface per actor with a local drawn expression stretch. Retain the farm, lighting, one-take camera and timing. Retire the closed V3 shells which duplicated the artwork. [12-second test](Tagalog/11-Pinya/Pinya-V4-Preview.mp4) and [complete Blender timeline](Tagalog/11-Pinya/Pinya-V4.blend).
 

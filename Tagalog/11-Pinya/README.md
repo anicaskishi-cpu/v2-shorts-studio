@@ -77,3 +77,20 @@ Use the dependencies listed above, run bash audio.sh, then run these in the Piny
     bash preview5.sh
 
 The Blender file includes packed drawings and a 12-second sound clip. Its native lighting, material masks and frame sampling approximate the final render. The video uses solid.glsl, the existing post pass, and burned-in captions from preview5.sh. check5.py tests closed topology and barong clearance against the table and planting bed. It does not check every interaction with limbs or tools.
+
+## V6
+
+[Glossy 2.5D preview](Pinya-V6-Preview.mp4) · [12-second Blender scene](Pinya-V6-Gloss.blend)
+
+The creator prefers the illustrated characters with a sense of volume. Use the original art and a single curved surface per actor. Keep the 3D surroundings and props. The V5 solid character experiment is archived.
+
+gloss.py uses the V4 camera follow and facial stretch. gloss.glsl shades the original illustration with a rounded lighting gradient, cool reflected edge, warm light, chin shadow and a moving specular stripe. The central facial features shift slightly with the view. Keep dark outlines readable and keep the artwork off the back. The first 720 frames use the Pinya dialogue, 32 mm camera, farm and white captions. The pineapple stays a little farther from the face in the final beat.
+
+Run bash audio.sh and use the same dependencies as the original.
+
+    "$B" check6.py
+    "$B" bake6.py
+    "$B" gloss.py
+    bash preview6.sh
+
+The native scene has packed drawings and audio, custom normals, coat and keyframed expressions. The exact highlight, view-linked texture motion, grading and white subtitles are part of the scripted MP4 pass. The clearance test covers the barong vs the table and planting bed only.
