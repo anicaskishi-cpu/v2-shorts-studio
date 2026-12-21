@@ -1,0 +1,1 @@
+W=360 /workspace/scratch/lab/venv/bin/python build.py 0 36 85 140 166 238 310 348 380 402 435 465 && montage /tmp/v{0,36,85,140,166,238,310,348,380,402,435,465}.jpg -tile 6x -geometry 170x302 /tmp/look.jpg

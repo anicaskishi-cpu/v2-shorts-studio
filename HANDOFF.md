@@ -1,6 +1,8 @@
 # Current handoff • Tagalog Shorts
 
 Read [AGENTS.md](AGENTS.md) for creative direction and [PASTE.txt](PASTE.txt) for the next account. That account needs access to the private GitHub repository. Chat history and Space links may be unavailable there.
+[Sungay 0–8 s approval take](Tagalog/10-Baka-Take/README.md) • 60 fps, separate Blender 5.3 rebuild. Wait for approval before proceeding.
+
 [Sungay — Mang Daks and Mang Jose](Tagalog/Masters/Sungay.mp4) • [Source](Tagalog/10-Baka/README.md) • 85.5 seconds, original cattle geometry, voice ends at punchline.
 
 [Ang Wakas • Episodes 1 to 3](Tagalog/Masters/Ang-Wakas.mp4) • [Widescreen project](Tagalog/Ang-Wakas/README.md). 13m06s continuous edit, 1920×1080, 24 fps, replacement instrumental only.
