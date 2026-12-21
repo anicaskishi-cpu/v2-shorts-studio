@@ -1,6 +1,8 @@
 # Current handoff • Tagalog Shorts
 
 Read [AGENTS.md](AGENTS.md) for creative direction and [PASTE.txt](PASTE.txt) for the next account. That account needs access to the private GitHub repository. Chat history and Space links may be unavailable there.
+**Pinya direction** • Follow the updated Mang Daks and Mang Jose rules in AGENTS.md. Track the itak and crown into the catch, lift over the pineapple rows, then glide down to Mang Jose for his reaction. Keep the scene bright and green. Preserve the original Sungay master.
+
 [Sungay 85.5s final](Tagalog/Masters/Sungay-BeanFull.mp4) • 1080×1920, 60fps, 72 white captions, −14 LUFS. [Source](Tagalog/10-Baka-Full/README.md)
 
 [Sungay Full project](Tagalog/10-Baka-Full/README.md) • 85.5s, revised continuous curved horns, 2.5D cast, camera and animation. Supersedes 15s review.
