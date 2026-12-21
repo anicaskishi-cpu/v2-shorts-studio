@@ -1,6 +1,12 @@
 const fs=require('fs'),{createCanvas,loadImage,Path2D}=require('@napi-rs/canvas'),{Resvg}=require('@resvg/resvg-js')
 const read=n=>fs.readFileSync('../../CastV2/source/'+n,'utf8'),j=n=>JSON.parse(read(n+'.json')),data={people:j('roster').map(([n])=>j(n)),faces:j('expressions')},svg=Function('data',read('art.js')+';return svg')(data)
 const resolution=Number(process.env.SCALE||1),C=createCanvas(720*resolution,1280*resolution),g=C.getContext('2d'),{sin,cos,PI}=Math,black='#1d1726',gold='#ffc967',faces={},bg={}
+for(const key of ['Deadpan','Focus','Cry','Worried','Startled','Ready']){
+ let v=data.faces[key],index=0
+ let mouth='<ellipse fill="#211521" cx="0" cy="111" rx="44" ry="31"/><ellipse fill="#ad5c65" cx="0" cy="127" rx="24" ry="9"/>'
+ data.faces[key+'Open']=v.replace(/<path[^>]*\/>/g,part=>/d="M(39,110|-68,133)/.test(part)?mouth:part)
+ if(!data.faces[key+'Open'].includes('<ellipse fill="#211521"'))data.faces[key+'Open']=data.faces.WorriedOpen||v
+}
 const codes={G:3,S:2,A:8,M:4,F:5,J:9,D:6,B:1}
 async function face(id,e,a){
  let i=codes[id],key=id+e+a;if(faces[key])return
@@ -31,7 +37,7 @@ function arm(x,y,u,v,a){line(`M${x} ${y} Q${(x+u)/2+a*12} ${(y+v)/2+25} ${u} ${v
 function actor(id,e,x,y,z,a=0,pose='',delay=0){
  let walk=['walk','run','load'].includes(pose),cycle=t*(pose=='run'?13:7)+delay,step=walk?sin(cycle):0,breath=sin(t*3+delay),wet=e=='Cry',droop=['Sigh','Cry','Worried'].includes(e),talk=pose=='say'||pose=='yell'||pose=='call',m=pose=='fall'?Math.min(1,dt/2.6):mode=='proposal'&&id=='G'?.7:0
  let blink=(t+delay*1.2+id.charCodeAt(0)*.71)%3.8<.12
- let emo=blink?'Blink':talk&&beat>.018&&sin(t*29)>.02?(pose=='yell'?'Shout':'Talk'):e
+ let emo=blink?'Blink':talk&&beat>.018&&sin(t*29)>.02?(pose=='yell'?'Shout':data.faces[e+'Open']?e+'Open':'Talk'):e
  let woman='SMJ'.includes(id),shirt=({G:['#7bc1de','#2775a8','#143c66'],S:['#ffd0b9','#e46e6b','#a93350'],D:['#596887','#202535','#101421'],B:['#454254','#151a23','#090a0e'],A:['#515066','#292635','#12121d'],M:['#cb7b91','#9e395c','#591845'],F:['#dab381','#997442','#58372e'],J:['#7ba5a4','#296368','#173747']})[id]
  at(x,y,z);if(mode!='bed')oval(0,350,91,11,'#14062644');let bob=breath*2-Math.abs(step)*8+m*127
  for(let i of [-1,1]){
@@ -247,7 +253,7 @@ function paper(a,b){
 
 async function main(){
  for(let k of new Set(shots.slice(0,-1).map(s=>s[1])))bg[k]=await loadImage('../04-Singsing/plates/'+k+'.jpg')
- for(let id in codes)for(let e of Object.keys(data.faces))for(let a of [-1,0,1])if(id=='G'||id=='S'||id=='D'||'Ready Smile Focus Talk Shout Blink Clench Suspicious Startled Smug'.split(' ').includes(e))await face(id,e,a)
+ for(let id in codes)for(let e of Object.keys(data.faces))for(let a of [-1,0,1])if(e.endsWith('Open')||id=='G'||id=='S'||id=='D'||'Ready Smile Focus Talk Shout Blink Clench Suspicious Startled Smug'.split(' ').includes(e))await face(id,e,a)
  if(process.argv[2]=='test'){
  for(let i=0;i<shots.length-1;i++){let T=(Number(shots[i][0])+Number(shots[i+1][0]))/2;render(T,i);fs.writeFileSync('/tmp/screen/'+shots[i][0]+'.jpg',C.toBuffer('image/jpeg',90))}
  return}

@@ -1,6 +1,8 @@
 # Current handoff • Tagalog Shorts
 
 Read [AGENTS.md](AGENTS.md) for creative direction and [PASTE.txt](PASTE.txt) for the next account. That account needs access to the private GitHub repository. Chat history and Space links may be unavailable there.
+[Ang Wakas • Episode 2](Tagalog/Masters/Gabriel-Ep02.mp4) • [Source and recorded timeline](Tagalog/Singsing-Ep02/README.md) • 720×1280, 24 fps, Panaginip. Supersedes the earlier draft below.
+
 [Gabriel episode 2 script](Tagalog/Singsing-Ep02/Gabriel-Ep02.txt) • Tagalog VO draft. [Niyog tailored](Tagalog/09-Niyog/Niyog-Tailored.blend) is the current working copy.
 
 [Niyog V3 • Ben](Tagalog/09-Niyog/START-HERE.md) • Nature v07 and Ben wardrobe fitted. Use Niyog-Tailored.blend with approved fit 3. [Full HD](Tagalog/Masters/Niyog-V3.mp4) and [mobile](Tagalog/09-Niyog/Preview.mp4) verified with the supplied v07 camera.

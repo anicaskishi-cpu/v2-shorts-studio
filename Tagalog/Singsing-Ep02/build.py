@@ -23,3 +23,11 @@ s=s.replace('if(flash){','if((t>=54.9&&t<72.5)||(t>=77.5&&t<99.6)||(t>=132.7&&t<
 s=s.replace('async function main',Path('props.js').read_text()+'\nasync function main')
 s=s.replace("for(let n=0;n<7440;n++){","for(let n=0;n<6562;n++){").replace('length:7440','length:6562').replace('maxBuffer:1e7','maxBuffer:2e7')
 Path('episode.cjs').write_text(s)
+s=s.replace("const codes=", """for(const key of ['Deadpan','Focus','Cry','Worried','Startled','Ready']){
+ let v=data.faces[key],index=0
+ let mouth='<ellipse fill="#211521" cx="0" cy="111" rx="44" ry="31"/><ellipse fill="#ad5c65" cx="0" cy="127" rx="24" ry="9"/>'
+ data.faces[key+'Open']=v.replace(/<path[^>]*\\/>/g,part=>/d="M(39,110|-68,133)/.test(part)?mouth:part)
+ if(!data.faces[key+'Open'].includes('<ellipse fill="#211521"'))data.faces[key+'Open']=data.faces.WorriedOpen||v
+}
+const codes=""").replace("pose=='yell'?'Shout':'Talk'","pose=='yell'?'Shout':data.faces[e+'Open']?e+'Open':'Talk'").replace("if(id=='G'||id=='S'||id=='D'||","if(e.endsWith('Open')||id=='G'||id=='S'||id=='D'||")
+Path('episode.cjs').write_text(s)
