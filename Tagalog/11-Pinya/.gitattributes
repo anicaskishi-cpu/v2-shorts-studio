@@ -3,3 +3,5 @@ Pinya-V3.blend filter=lfs diff=lfs merge=lfs -text
 Pinya-V3-Preview.mp4 filter=lfs diff=lfs merge=lfs -text
 Pinya-V4.blend filter=lfs diff=lfs merge=lfs -text
 Pinya-V4-Preview.mp4 filter=lfs diff=lfs merge=lfs -text
+Pinya-V5-Preview.mp4 filter=lfs diff=lfs merge=lfs -text
+Pinya-V5-Test.blend filter=lfs diff=lfs merge=lfs -text

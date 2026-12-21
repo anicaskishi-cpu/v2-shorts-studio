@@ -1,6 +1,8 @@
 # Current handoff • Tagalog Shorts
 
 Read [AGENTS.md](AGENTS.md) for creative direction and [PASTE.txt](PASTE.txt) for the next account. That account needs access to the private GitHub repository. Chat history and Space links may be unavailable there.
+[Pinya V5](Tagalog/11-Pinya/README.md#v5) • [12-second test](Tagalog/11-Pinya/Pinya-V5-Preview.mp4) and [Blender scene](Tagalog/11-Pinya/Pinya-V5-Test.blend). Solid heads and bodies with the ink on a front-only mask. Await creator feedback before extending.
+
 [Pinya V4](Tagalog/11-Pinya/README.md#v4) • Use a single open camera-following curved surface per actor with a local drawn expression stretch. Retain the farm, lighting, one-take camera and timing. Retire the closed V3 shells which duplicated the artwork. [12-second test](Tagalog/11-Pinya/Pinya-V4-Preview.mp4) and [complete Blender timeline](Tagalog/11-Pinya/Pinya-V4.blend).
 
 [Pinya full video](Tagalog/Masters/Pinya.mp4) • 73.483 s, 1080 × 1920, 60 fps, −14 LUFS. [Pinya project](Tagalog/11-Pinya/README.md) • Mang Daks and Jose in the pineapple field. Full voice, 61 white captions and smooth aerial moves. Camera, drawings and audio packed in [Pinya.blend](Tagalog/11-Pinya/Pinya.blend).

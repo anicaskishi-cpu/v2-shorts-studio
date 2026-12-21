@@ -62,3 +62,18 @@ Adjust the Expression stretch shape key on each character. The weighted deformat
     bash preview4.sh
 
 The preview contains the first 720 frames. Set FRAMES=4409 for a full raw render, then adapt the preview duration and fade before encoding to a separate filename. The native scene has the complete 4409-frame timeline and packed audio. The custom surface reflections, tone mapping and captions come from the rendering and encoding scripts. The clearance check covers the barong against the planter and table only.
+
+## V5
+
+[12-second preview](Pinya-V5-Preview.mp4) · [Blender 5.3 scene](Pinya-V5-Test.blend)
+
+Test of the first 720 frames only. The original Pinya camera, landscape, narration and captions are retained. The two leads have smooth closed heads and clothed torsos. Independent local head turns, side tufts, sculpted spikes, ears, buttons and belt details supply depth. The ink mask uses local front orientation and a soft central window so only the front of the head receives the drawn features. The original V2 expression art, speech cues and estimated mouth swaps remain in use. This take is a style test awaiting review.
+
+Use the dependencies listed above, run bash audio.sh, then run these in the Pinya folder.
+
+    "$B" check5.py
+    "$B" bake5.py
+    "$B" solid.py
+    bash preview5.sh
+
+The Blender file includes packed drawings and a 12-second sound clip. Its native lighting, material masks and frame sampling approximate the final render. The video uses solid.glsl, the existing post pass, and burned-in captions from preview5.sh. check5.py tests closed topology and barong clearance against the table and planting bed. It does not check every interaction with limbs or tools.
