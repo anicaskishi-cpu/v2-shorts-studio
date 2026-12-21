@@ -1,0 +1,36 @@
+#version 330
+in vec3 N,P,Q,C;flat in int k;out vec4 frag;uniform vec3 eye;uniform sampler2D jose,daks;uniform sampler2D shad;uniform mat4 L;
+float hash(vec2 v){return fract(sin(dot(v,vec2(43.77,73.11)))*7521.1);}
+void main(){
+if(k>=10){
+ vec2 uv=vec2(Q.x,-Q.z)*.5+.5;
+ vec4 a=k==11?texture(jose,uv):texture(daks,uv);
+ if(a.a<.55)discard;
+ float side=Q.x*(uv.y<.39?1.94:2.99);
+ float soft=clamp(abs(side),0.,1.);
+ float line=abs(side-.66+.144*sin(6.*Q.z+dot(normalize(eye-P),vec3(2.7,.0,.5))));
+ float shine=.23*exp(-line*line*240.)+.085*exp(-line*line*23.);
+ vec3 b=a.rgb*mix(vec3(.91,.856,.83),vec3(.47,.49,.67),soft*soft*.75);
+ b+=vec3(.62,.87,1.)*shine*smoothstep(.24,.71,a.r+a.g+a.b);
+ b+=vec3(.16,.064,.007)*smoothstep(.52,1.,-side);
+ frag=vec4(b,1.);return;
+}
+vec3 n=normalize(N),v=normalize(eye-P),l=normalize(vec3(-.53,1.,.54));if(dot(v,n)<0.)n=-n;
+vec3 S=(L*vec4(P,1)).xyz*.5+.5;
+float sh=0.;for(int i=-1;i<=1;i++)for(int j=-1;j<=1;j++)sh+=step(S.z-.0017,texture(shad,S.xy+vec2(i,j)/1280.).r)/9.;
+float rim=pow(1.-max(dot(v,n),0.),2.5);
+vec3 c=C;
+if(k==4){float a=sin(Q.x*8.+sin(Q.z*13.))+cos(Q.y*10.+cos(Q.x*7.))+sin(Q.z*8.+Q.x*4.);c=mix(vec3(.18,.107,.124),vec3(1.,.862,.723),smoothstep(.44,.48,a));if(Q.z<.125)c=vec3(.15,.088,.068);}
+if(k==8)c*=.91+.066*sin(73.*Q.x+3.*sin(Q.y*5.))+.04*sin(99.*Q.z+Q.x*4.)+.058*hash(floor(P.xy*143.));
+if(k==2)c*=.95+.045*sin(Q.z*266.)+.038*sin(Q.x*215.);
+float diffuse=max(dot(n,l),0.);
+float h=clamp(P.z*3.,0.,1.);
+vec3 rgb=c*(vec3(.62,.574,.66)*(.83+.17*n.z)+vec3(.28,.205,.141)*max(dot(n,normalize(vec3(.52,-.81,.45))),0.)+sh*vec3(1.,.61,.24)*diffuse);
+rgb+=vec3(1.,.52,.17)*rim*(.46+.7*sh)*max(.0,dot(n,l)+.29);
+if(k==3)rgb=c*(.32+.77*smoothstep(-.2,.32,reflect(-v,n).z)+.15*sin(n.x*30.))+rim*.4;
+if(k==8&&P.z>.018&&P.x>2.&&P.y<1.)rgb+=vec3(.32,.158,.022);if(k==8)rgb*=.61+.34*sh;
+if(k==5)rgb=vec3(1.54,.87,.37);
+if(k==9)rgb=c*.63;
+rgb*=.68+.32*h;
+rgb=mix(rgb,vec3(.88,.412,.278),smoothstep(1.,14.,P.y)*.61);
+frag=vec4(rgb,1);}
