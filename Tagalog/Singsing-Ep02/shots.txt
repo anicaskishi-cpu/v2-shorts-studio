@@ -1,0 +1,136 @@
+0 home title
+2.2 home pack
+4.45 home packin
+6.9 home SWorried close
+9.3 home ringhand
+11.25 home finger
+13.2 home SWorried say
+14.6 home ask
+16.4 home SWorried say
+18.3 home GFocus close
+20.6 home GSmile close
+21.8 home GWorried close
+24.6 home GSmile say
+25.6 home GDeadpan say
+27.3 home SWorried close
+30 work GReady walk
+32 work load
+33.9 home SReady walk
+36.1 home tin
+38.2 home tinclose
+40 home open
+42.2 home SStartled close
+44.2 home shake
+46.8 home receipt
+50 home envelope
+53.1 home letter
+54.9 night GFocus close
+56.9 night writing
+58 home SWorried close
+60.3 home gift
+62.6 home SSmile dream
+63.8 shop proposal
+65.9 home scold
+67.2 home parents
+68.6 work load
+70.45 night save
+72.5 home question
+74.3 home SCry close
+77.5 home gift
+79.7 home cash
+81.4 home GSmile dream
+83.4 work GWorried close
+85 work GSigh close
+86.8 night save
+88.1 night cash
+90.6 shop dinner
+92 shop lovers
+93.7 shop ASmug close
+95.2 work GSigh drink
+97.4 work GWorried close
+99.6 night GSigh walk
+102 night GSigh close
+103.6 night ask
+105.7 night ringhand
+107.5 night SWorried say
+108.5 night finger
+110.6 night GStartled close
+112 night finger
+113.8 night GDeadpan say
+114.7 night GWorried say
+117.6 night SStartled say
+118.3 door found
+121 night GDeadpan say
+123.8 night SStartled shock
+127 night SWorried say
+128 night SCry say
+130 night GWorried say
+132.7 home couple
+134.9 home hands
+137.7 night bed
+139.6 night GSigh close
+141.2 night GWorried say
+142.4 room listen
+144 room lovers
+146.7 room fall
+149.4 night SCry close
+150.8 night GCry say
+152.6 night sit
+155.1 night SCry close
+157.3 night MClench walk
+159.4 night MClench yell
+161.9 night scold
+163.4 night MClench yell
+164.6 night scold
+167.6 night GSigh close
+170.1 home scold
+172.3 night GDeadpan close
+174.2 night GFocus close
+176.5 night GReady say
+177.7 night MClench close
+178.7 night GFocus say
+180.8 night papag
+182.9 night GSigh close
+184.3 night GFocus call
+187 night dial
+189 night GWorried call
+191 night GDeadpan call
+191.9 night GCry call
+193.5 city office
+196.4 city father
+199.1 city father
+200.2 city dad
+203.3 city sunday
+205 city gate
+206.9 home case
+209.1 city leave
+211.6 city rival
+214 room lovers
+216.3 city ASmug say
+217.7 city mock
+219.2 city ASmug say
+220.8 city GDeadpan close
+223.3 city convoy
+225.6 city motor
+227 city stop
+229.4 city guards
+231.6 city lineup
+233.7 city family
+236.4 city meet
+237.9 city bow
+240.9 city salute
+242.4 city GFocus close
+244.9 city phonefall
+247.8 city AStartled shock
+250.9 city emblem
+254.1 city brand
+256.5 city AStartled say
+257.6 city meet
+259.3 city AStartled say
+261.6 city turn
+264.1 city GReady close
+265.8 city GFocus close
+267.4 city GDeadpan say
+270 city GFocus say
+271.54 city endcard
+273.4 end end

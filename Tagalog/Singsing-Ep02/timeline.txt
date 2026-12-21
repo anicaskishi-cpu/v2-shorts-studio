@@ -1,0 +1,136 @@
+0 home title|ANG WAKAS
+2.2 home pack|Habang patuloy na naglalagay ng mga damit
+4.45 home packin|si Gabriel sa kanyang lumang maleta,
+6.9 home SWorried close|hindi mapakali si Sofia.
+9.3 home ringhand|Paulit-ulit niyang tinitingnan
+11.25 home finger|ang singsing na hawak niya.
+13.2 home SWorried say|Gabriel…
+14.6 home ask|Sigurado ka bang trabaho lang
+16.4 home SWorried say|ang dahilan ng pag-alis mo?
+18.3 home GFocus close|Saglit na tumigil si Gabriel.
+20.6 home GSmile close|Ngumiti ito,
+21.8 home GWorried close|kahit halatang pinipigilan niyang umiyak.
+24.6 home GSmile say|Bakit?
+25.6 home GDeadpan say|May iba pa bang dahilan?
+27.3 home SWorried close|Hindi nakasagot si Sofia.
+30 work GReady walk|Kinabukasan, maagang pumasok
+32 work load|sa trabaho si Gabriel.
+33.9 home SReady walk|At habang nagliligpit si Sofia,
+36.1 home tin|may napansin siyang lumang lata
+38.2 home tinclose|sa ilalim ng papag nito.
+40 home open|Dahan-dahan niya itong binuksan.
+42.2 home SStartled close|Ngunit nang makita niya ang laman,
+44.2 home shake|biglang nanginig ang kanyang mga kamay.
+46.8 home receipt|Isang resibo mula sa tindahan ng alahas.
+50 home envelope|At isang sulat na nakapangalan sa kanya.
+53.1 home letter|Mahal kong Sofia…
+54.9 night GFocus close|Pasensya ka na kung sampung taon
+56.9 night writing|kitang pinaghintay.
+58 home SWorried close|Alam kong marami akong pagkukulang.
+60.3 home gift|Pero araw-araw kong pinapangarap
+62.6 home SSmile dream|na balang araw,
+63.8 shop proposal|matatawag din kitang asawa ko.
+65.9 home scold|Hindi man ako mayaman
+67.2 home parents|sa paningin ng pamilya mo…
+68.6 work load|Pangako kong ibibigay ko sa iyo
+70.45 night save|ang lahat ng kaya ko.
+72.5 home question|Pakakasalan mo ba ako?
+74.3 home SCry close|Dahan-dahang tumulo ang luha ni Sofia.
+77.5 home gift|Naalala niya ang bawat umagang
+79.7 home cash|inaabutan niya ng isang daan
+81.4 home GSmile dream|at limampung piso si Gabriel.
+83.4 work GWorried close|Ang perang dapat sana'y
+85 work GSigh close|ipambibili nito ng pagkain.
+86.8 night save|Ngunit ni minsan,
+88.1 night cash|hindi pala iyon ginastos ni Gabriel.
+90.6 shop dinner|Habang siya'y kumakain
+92 shop lovers|sa mga mamahaling restaurant
+93.7 shop ASmug close|kasama ang ibang lalaki…
+95.2 work GSigh drink|Tubig lamang ang ipinantatawid
+97.4 work GWorried close|ni Gabriel sa kanyang gutom.
+99.6 night GSigh walk|Pagsapit ng gabi, umuwi si Gabriel
+102 night GSigh close|na pagod na pagod.
+103.6 night ask|Ngunit bago pa siya makapagpahinga,
+105.7 night ringhand|hinarap na siya ni Sofia.
+107.5 night SWorried say|Gabriel…
+108.5 night finger|Para sa akin ba ang singsing na 'to?
+110.6 night GStartled close|Napatingin si Gabriel
+112 night finger|sa singsing na hawak nito.
+113.8 night GDeadpan say|Oo.
+114.7 night GWorried say|Dapat sana, kahapon ko pa ibibigay sa 'yo.
+117.6 night SStartled say|Pero…
+118.3 door found|Bakit nasa labas 'to ng kuwarto sa hotel?
+121 night GDeadpan say|Kasi nandoon din ako, Sofia.
+123.8 night SStartled shock|Biglang nanlamig ang buong katawan ng dalaga.
+127 night SWorried say|Gabriel…
+128 night SCry say|Hayaan mong magpaliwanag ako.
+130 night GWorried say|Alam mo kung ano ang pinakamasakit, Sofia?
+132.7 home couple|Sa sampung taon nating pagsasama…
+134.9 home hands|Kahit kamay mo, natatakot akong hawakan.
+137.7 night bed|Kahit katabi mo sa pagtulog,
+139.6 night GSigh close|hindi ko naranasan.
+141.2 night GWorried say|Pero kagabi…
+142.4 room listen|Sa kabilang kuwarto…
+144 room lovers|Narinig kitang tumawa nang ganoon kasaya.
+146.7 room fall|Masaya pala ang tunog ng tawa mo, Sofia.
+149.4 night SCry close|Sayang…
+150.8 night GCry say|Hindi ako ang dahilan.
+152.6 night sit|Napaupo si Sofia sa sahig.
+155.1 night SCry close|Ngunit bago pa siya makapagsalita,
+157.3 night MClench walk|biglang pumasok ang kanyang ina.
+159.4 night MClench yell|Ano na namang ginagawa mo sa anak ko, Gabriel?!
+161.9 night scold|Kung aalis ka rin lang naman,
+163.4 night MClench yell|umalis ka na!
+164.6 night scold|Sampung taon ka nang palamunin sa bahay na 'to!
+167.6 night GSigh close|Tahimik lamang na yumuko si Gabriel.
+170.1 home scold|Gaya ng palagi niyang ginagawa.
+172.3 night GDeadpan close|Ngunit sa pagkakataong ito,
+174.2 night GFocus close|may kakaiba sa kanyang mga mata.
+176.5 night GReady say|Opo, Nay.
+177.7 night MClench close|Sa Linggo po,
+178.7 night GFocus say|hindi n'yo na ako makikita rito.
+180.8 night papag|Kinagabihan, habang mag-isang nakaupo
+182.9 night GSigh close|sa kanyang papag,
+184.3 night GFocus call|kinuha ni Gabriel ang lumang cellphone niya.
+187 night dial|At tinawagan ang isang numerong
+189 night GWorried call|matagal niyang iniwasang tawagan.
+191 night GDeadpan call|Pa…
+191.9 night GCry call|Uuwi na po ako.
+193.5 city office|Sa kabilang linya,
+196.4 city father|isang matandang lalaki ang napaluha.
+199.1 city father|Anak…
+200.2 city dad|Sampung taon kong hinintay na sabihin mo 'yan.
+203.3 city sunday|Makalipas ang ilang araw,
+205 city gate|sumapit na ang Linggo.
+206.9 home case|Bitbit ang kanyang lumang maleta,
+209.1 city leave|maagang lumabas ng bahay si Gabriel.
+211.6 city rival|Ngunit sa labas, naghihintay ang lalaking
+214 room lovers|kasama ni Sofia sa hotel.
+216.3 city ASmug say|Aalis ka na pala?
+217.7 city mock|Magkano ba pamasahe mo?
+219.2 city ASmug say|Ako na magbabayad.
+220.8 city GDeadpan close|Ngunit bago pa makasagot si Gabriel…
+223.3 city convoy|Isang mahabang hanay ng mga itim
+225.6 city motor|na mamahaling sasakyan
+227 city stop|ang huminto sa harapan ng kanilang bahay.
+229.4 city guards|Isa-isang bumaba ang mga lalaking
+231.6 city lineup|nakasuot ng itim na amerikana.
+233.7 city family|Napatingin ang buong pamilya ni Sofia.
+236.4 city meet|At sa kanilang harapan…
+237.9 city bow|Sabay-sabay na yumuko ang mga ito kay Gabriel.
+240.9 city salute|Maligayang pagbabalik,
+242.4 city GFocus close|Young Master.
+244.9 city phonefall|Nabitawan ni Sofia ang hawak niyang cellphone.
+247.8 city AStartled shock|Ngunit mas lalong namutla ang lalaking katabi niya.
+250.9 city emblem|Nakilala niya ang logo sa pintuan ng sasakyan.
+254.1 city brand|Monteverde Global Energy?!
+256.5 city AStartled say|Hindi maaari…
+257.6 city meet|Siya ang bagong presidente
+259.3 city AStartled say|ng kumpanyang pinagtatrabahuhan ko?!
+261.6 city turn|Dahan-dahang lumingon si Gabriel.
+264.1 city GReady close|Sa unang pagkakataon,
+265.8 city GFocus close|hindi na siya nakayuko.
+267.4 city GDeadpan say|Mukhang magkikita ulit tayo bukas.
+270 city GFocus say|Sa opisina ko.
+271.54 city endcard|Itutuloy…
+273.4 end end|
