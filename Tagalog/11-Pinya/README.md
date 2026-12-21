@@ -28,3 +28,5 @@ For a quick frame test run W=360 "$B" build.py 0 98 476 2410 3040 4211. This wri
 The uploaded voice.mp3 stays intact. sound.py adds original effects and audio.sh measures and normalizes the mix. There is no music bed. Edit cues to update the timing and rebuild Pinya.srt. Speaker time ranges are in person(). Mouth poses are approximations using voice energy, text timing and the closest available drawing. The original 92 drawings used in this take are listed in drawings.txt. Additional expressions may need additional PNGs from the V2 library. labels.ass contains three separate teaching labels.
 
 check.py decodes the video, checks stream lengths and image content, compares audio, and makes review sheets in /tmp/pfinal.jpg and /tmp/pcaptions.png.
+
+[Pinya Reels cover](Pinya-Thumbnail.png) is a glossy edit based on frame 302. For the next character pass, check torso clearance at both table edges and the planter. Test separate rounded head and torso geometry with drawn expressions that follow the head turn.
