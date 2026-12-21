@@ -13,6 +13,7 @@ t=[float(m)*60+int(a)+int(b)/1000 for m,a,b in re.findall(r'00:(\d\d):(\d\d),(\d
 assert len(t)==232 and np.all(np.diff(t)>=0)
 ix=[round((a+b)*12) for a,b in zip(t[::2],t[1::2])]
 sel='+'.join('eq(n\\,%d)'%j for j in ix)
+sel="+".join("("+("+".join(sel.split("+")[i:i+20]))+")" for i in range(0,len(ix),20))
 raw=sp.check_output(['ffmpeg','-v','error','-threads','3','-i',f,'-vf','select='+sel+',scale=216:384','-fps_mode','passthrough','-pix_fmt','rgb24','-f','rawvideo','-'])
 a=np.frombuffer(raw,np.uint8).reshape(len(ix),384,216,3)
 r,g,b=a[:,238:316].transpose(3,0,1,2)
