@@ -1,0 +1,13 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Info,Open Sans ExtraBold,48,&H00B1EAFF,&H000000FF,&H00231710,&H80160907,-1,0,0,0,100,100,1,0,1,4,2,8,30,30,190,1
+Style: Title,Open Sans ExtraBold,64,&H00FFFFFF,&H000000FF,&H00231710,&H80160907,-1,0,0,0,100,100,1,0,1,5,2,8,30,30,200,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text

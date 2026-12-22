@@ -1,6 +1,8 @@
 # Current handoff • Tagalog Shorts
 
 Read [AGENTS.md](AGENTS.md) for creative direction and [PASTE.txt](PASTE.txt) for the next account. That account needs access to the private GitHub repository. Chat history and Space links may be unavailable there.
+[Palay](Tagalog/13-Palay/README.md) • [Vertical master](Tagalog/Masters/Palay.mp4). Daks drains the field, Jose boasts and bogs down. User removed the final joke, follow and farewell. Keep the ending on Jose calling for help. No public upload.
+
 [Baboy V2](Tagalog/Masters/Baboy-V2.mp4) • Use the Pinya illustrated faces and pig barn. Travel briskly between speakers then slow down gently on arrival. Show the action first, then follow it into a graphic explaining the cause or effect. [Source](Tagalog/12-Baboy/README.md#baboy-v2). No public upload.
 
 [Baboy](Tagalog/12-Baboy/README.md) • Mang Daks and Jose, adobo take. Pinya V8 derived procedural drawings with new speaking expressions, pig barn and one camera. [Vertical master](Tagalog/Masters/Baboy.mp4). No public upload.
