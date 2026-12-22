@@ -1,6 +1,8 @@
 # Current handoff • Tagalog Shorts
 
 Read [AGENTS.md](AGENTS.md) for creative direction and [PASTE.txt](PASTE.txt) for the next account. That account needs access to the private GitHub repository. Chat history and Space links may be unavailable there.
+[Mama • Sino Nag Tanong](Tagalog/Mama/README.md) • 10-minute [review animatic](Tagalog/Masters/Mama-Review.mp4), Luz and Rafi, Episode 3 user instrumental. Pending art and timing review. No public upload.
+
 [Start here for a new account](START-HERE-PALAY.md) • Tagalog production guide and caption transcript.
 
 [Palay V2](Tagalog/Masters/Palay-V2.mp4) • Latest action revision with the same audio. Use [V2 instructions](Tagalog/13-Palay/README.md) and Palay-V2.blend.

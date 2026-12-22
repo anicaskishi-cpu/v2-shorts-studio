@@ -1,0 +1,394 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1280
+PlayResY: 720
+WrapStyle: 0
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Talk,Open Sans ExtraBold,43,&H004BE3FF,&H00000000,&H0017101E,&H80100A14,-1,0,0,0,100,100,0,0,1,3,1,2,32,32,48,1
+Style: Note,Open Sans,26,&H00E5F6FF,&H00000000,&H0017101E,&H99100A14,-1,0,0,0,100,100,1,0,3,9,0,7,44,44,38,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.11,0:00:01.66,Talk,,0,0,0,,Ma… May oras na ako.
+Dialogue: 0,0:00:01.66,0:00:03.21,Talk,,0,0,0,,Nabili ko na rin ang
+Dialogue: 0,0:00:03.21,0:00:05.33,Talk,,0,0,0,,dalawang tiket natin papuntang
+Dialogue: 0,0:00:05.33,0:00:07.51,Talk,,0,0,0,,Baguio. Pero bakit ngayon, ikaw
+Dialogue: 0,0:00:07.51,0:00:08.75,Talk,,0,0,0,,naman ang wala?
+Dialogue: 0,0:00:08.82,0:00:10.63,Talk,,0,0,0,,Dalawampung taon bago ang araw
+Dialogue: 0,0:00:10.63,0:00:12.14,Talk,,0,0,0,,na iyon, sa isang maliit
+Dialogue: 0,0:00:12.14,0:00:13.56,Talk,,0,0,0,,na bahay sa probinsya,
+Dialogue: 0,0:00:13.56,0:00:15.22,Talk,,0,0,0,,magkasamang naninirahan ang
+Dialogue: 0,0:00:15.22,0:00:16.83,Talk,,0,0,0,,mag-inang Elena at Miguel.
+Dialogue: 0,0:00:16.83,0:00:18.45,Talk,,0,0,0,,Maagang namatay ang ama ni
+Dialogue: 0,0:00:18.45,0:00:20.39,Talk,,0,0,0,,Miguel. Kaya mula noon, mag-isang
+Dialogue: 0,0:00:20.39,0:00:22.24,Talk,,0,0,0,,itinaguyod ni Elena ang kanyang
+Dialogue: 0,0:00:22.24,0:00:24.00,Talk,,0,0,0,,anak. Araw-araw, alas tres pa
+Dialogue: 0,0:00:24.00,0:00:25.85,Talk,,0,0,0,,lamang ng madaling-araw, gising
+Dialogue: 0,0:00:25.85,0:00:27.32,Talk,,0,0,0,,na siya upang gumawa ng
+Dialogue: 0,0:00:27.32,0:00:29.26,Talk,,0,0,0,,mga kakaning ilalako sa palengke.
+Dialogue: 0,0:00:29.33,0:00:31.12,Talk,,0,0,0,,Isang gabi, habang magkatabing
+Dialogue: 0,0:00:31.12,0:00:33.04,Talk,,0,0,0,,nanonood ng lumang telebisyon ang
+Dialogue: 0,0:00:33.04,0:00:34.55,Talk,,0,0,0,,mag-ina, may ipinakitang
+Dialogue: 0,0:00:34.55,0:00:36.19,Talk,,0,0,0,,magagandang tanawin mula sa
+Dialogue: 0,0:00:36.19,0:00:36.77,Talk,,0,0,0,,Baguio.
+Dialogue: 0,0:00:36.88,0:00:38.26,Talk,,0,0,0,,Ma, gusto mo rin bang
+Dialogue: 0,0:00:38.26,0:00:39.27,Talk,,0,0,0,,pumunta diyan?
+Dialogue: 0,0:00:39.83,0:00:41.49,Talk,,0,0,0,,Ay, oo naman, anak!
+Dialogue: 0,0:00:41.49,0:00:44.04,Talk,,0,0,0,,Ang ganda-ganda siguro roon, ano?
+Dialogue: 0,0:00:44.04,0:00:46.59,Talk,,0,0,0,,Ang lamig-lamig. Tapos ang daming
+Dialogue: 0,0:00:46.59,0:00:47.82,Talk,,0,0,0,,puno ng pino.
+Dialogue: 0,0:00:47.94,0:00:49.27,Talk,,0,0,0,,Kapag malaki na ako, Ma,
+Dialogue: 0,0:00:49.27,0:00:50.43,Talk,,0,0,0,,dadalhin kita diyan!
+Dialogue: 0,0:00:50.43,0:00:51.85,Talk,,0,0,0,,Bibilhan pa kita ng bagong
+Dialogue: 0,0:00:51.85,0:00:52.36,Talk,,0,0,0,,jacket!
+Dialogue: 0,0:00:52.48,0:00:54.54,Talk,,0,0,0,,Talaga? Dadalhin mo talaga si
+Dialogue: 0,0:00:54.54,0:00:55.78,Talk,,0,0,0,,Mama sa Baguio?
+Dialogue: 0,0:00:55.78,0:00:57.50,Talk,,0,0,0,,O, ha! Baka naman kapag
+Dialogue: 0,0:00:57.50,0:00:59.51,Talk,,0,0,0,,may asawa ka na, makalimutan
+Dialogue: 0,0:00:59.51,0:01:00.93,Talk,,0,0,0,,mo na ang mama mo!
+Dialogue: 0,0:01:01.05,0:01:03.57,Talk,,0,0,0,,Promise, Ma! Tayong dalawa lang!
+Dialogue: 0,0:01:03.69,0:01:06.10,Talk,,0,0,0,,Sige, anak. Hihintayin ko ’yan.
+Dialogue: 0,0:01:06.10,0:01:08.34,Talk,,0,0,0,,Mahal na mahal kita, Miguel.
+Dialogue: 0,0:01:08.41,0:01:10.03,Talk,,0,0,0,,Lumipas ang maraming taon.
+Dialogue: 0,0:01:10.03,0:01:11.60,Talk,,0,0,0,,Nakapagtapos si Miguel ng
+Dialogue: 0,0:01:11.60,0:01:13.40,Talk,,0,0,0,,kolehiyo at natanggap sa isang
+Dialogue: 0,0:01:13.40,0:01:15.16,Talk,,0,0,0,,malaking kumpanya sa Maynila.
+Dialogue: 0,0:01:15.24,0:01:16.80,Talk,,0,0,0,,Isiniksik din nito sa bulsa
+Dialogue: 0,0:01:16.80,0:01:18.49,Talk,,0,0,0,,ng kanyang pantalon ang limang
+Dialogue: 0,0:01:18.49,0:01:20.01,Talk,,0,0,0,,daang piso. Iyon na lamang
+Dialogue: 0,0:01:20.01,0:01:21.66,Talk,,0,0,0,,ang natitirang pera ni Elena.
+Dialogue: 0,0:01:21.77,0:01:23.38,Talk,,0,0,0,,Ma, huwag ka nang mag-alala!
+Dialogue: 0,0:01:23.38,0:01:24.94,Talk,,0,0,0,,Kapag sumahod ako, hindi mo
+Dialogue: 0,0:01:24.94,0:01:26.76,Talk,,0,0,0,,na kailangang maglako ng kakanin.
+Dialogue: 0,0:01:26.76,0:01:28.14,Talk,,0,0,0,,Ako naman ang bahala sa
+Dialogue: 0,0:01:28.14,0:01:28.49,Talk,,0,0,0,,’yo.
+Dialogue: 0,0:01:28.61,0:01:30.25,Talk,,0,0,0,,At saka… Tatawag ka sa
+Dialogue: 0,0:01:30.25,0:01:32.22,Talk,,0,0,0,,akin, ha? Kahit saglit lang.
+Dialogue: 0,0:01:32.22,0:01:34.15,Talk,,0,0,0,,Para naman alam kong ligtas
+Dialogue: 0,0:01:34.15,0:01:36.01,Talk,,0,0,0,,ka. Ingat ka palagi, anak.
+Dialogue: 0,0:01:36.09,0:01:38.06,Talk,,0,0,0,,Sa mga unang buwan, araw-araw
+Dialogue: 0,0:01:38.06,0:01:39.54,Talk,,0,0,0,,tumatawag si Miguel.
+Dialogue: 0,0:01:39.61,0:01:41.20,Talk,,0,0,0,,Ngunit habang tumataas ang
+Dialogue: 0,0:01:41.20,0:01:42.84,Talk,,0,0,0,,kanyang posisyon, unti-unti
+Dialogue: 0,0:01:42.84,0:01:44.48,Talk,,0,0,0,,namang umiikli ang kanilang
+Dialogue: 0,0:01:44.48,0:01:45.23,Talk,,0,0,0,,pag-uusap.
+Dialogue: 0,0:01:45.35,0:01:47.28,Talk,,0,0,0,,Hello, anak. Wala naman.
+Dialogue: 0,0:01:47.28,0:01:49.33,Talk,,0,0,0,,Kumustahin lang sana kita.
+Dialogue: 0,0:01:49.44,0:01:51.29,Talk,,0,0,0,,Ma naman, kakatawag mo lang
+Dialogue: 0,0:01:51.29,0:01:53.29,Talk,,0,0,0,,kahapon! Marami akong ginagawa
+Dialogue: 0,0:01:53.29,0:01:53.93,Talk,,0,0,0,,ngayon.
+Dialogue: 0,0:01:54.05,0:01:56.10,Talk,,0,0,0,,Anak, kumain ka na ba?
+Dialogue: 0,0:01:56.22,0:01:57.02,Talk,,0,0,0,,Oo na, Ma.
+Dialogue: 0,0:01:57.02,0:01:58.18,Talk,,0,0,0,,Nakakain na ako.
+Dialogue: 0,0:01:58.18,0:01:59.78,Talk,,0,0,0,,Sige na. Tatawag na lang
+Dialogue: 0,0:01:59.78,0:02:00.64,Talk,,0,0,0,,ako mamaya.
+Dialogue: 0,0:02:00.76,0:02:02.96,Talk,,0,0,0,,Sige. Hihintayin ko ’yung tawag
+Dialogue: 0,0:02:02.96,0:02:03.65,Talk,,0,0,0,,mo, ha?
+Dialogue: 0,0:02:03.73,0:02:05.45,Talk,,0,0,0,,Ngunit madalas, hindi na siya
+Dialogue: 0,0:02:05.45,0:02:07.31,Talk,,0,0,0,,tumatawag. Isang Linggo, maagang
+Dialogue: 0,0:02:07.31,0:02:09.17,Talk,,0,0,0,,nagising si Elena upang ipagluto
+Dialogue: 0,0:02:09.17,0:02:10.85,Talk,,0,0,0,,ang kanyang anak ng paborito
+Dialogue: 0,0:02:10.85,0:02:12.18,Talk,,0,0,0,,nitong adobong manok.
+Dialogue: 0,0:02:12.18,0:02:13.86,Talk,,0,0,0,,Birthday niya kasi nang araw
+Dialogue: 0,0:02:13.86,0:02:15.25,Talk,,0,0,0,,na iyon. At nangako si
+Dialogue: 0,0:02:15.25,0:02:16.78,Talk,,0,0,0,,Miguel na uuwi sila upang
+Dialogue: 0,0:02:16.78,0:02:18.02,Talk,,0,0,0,,sabay na magdiwang.
+Dialogue: 0,0:02:18.10,0:02:19.52,Talk,,0,0,0,,Alas dose ng tanghali.
+Dialogue: 0,0:02:19.52,0:02:20.94,Talk,,0,0,0,,Wala pa rin si Miguel.
+Dialogue: 0,0:02:20.94,0:02:22.36,Talk,,0,0,0,,Alas kuwatro ng hapon.
+Dialogue: 0,0:02:22.36,0:02:23.25,Talk,,0,0,0,,Wala pa rin.
+Dialogue: 0,0:02:23.25,0:02:25.11,Talk,,0,0,0,,Hanggang sa tumunog ang kanyang
+Dialogue: 0,0:02:25.11,0:02:25.88,Talk,,0,0,0,,cellphone.
+Dialogue: 0,0:02:26.00,0:02:27.99,Talk,,0,0,0,,Hello, Miguel! Anak, nasaan ka
+Dialogue: 0,0:02:27.99,0:02:29.55,Talk,,0,0,0,,na? Nakaluto na ako ng
+Dialogue: 0,0:02:29.55,0:02:31.00,Talk,,0,0,0,,paborito mong adobo!
+Dialogue: 0,0:02:31.00,0:02:32.73,Talk,,0,0,0,,Binilhan pa kita ng leche
+Dialogue: 0,0:02:32.73,0:02:33.22,Talk,,0,0,0,,flan!
+Dialogue: 0,0:02:33.34,0:02:34.91,Talk,,0,0,0,,Ay, Ma! Ngayon pala ’yon?
+Dialogue: 0,0:02:34.91,0:02:36.63,Talk,,0,0,0,,Pasensya na. Nakalimutan ko.
+Dialogue: 0,0:02:36.63,0:02:38.15,Talk,,0,0,0,,Nandito kasi kami ng mga
+Dialogue: 0,0:02:38.15,0:02:39.68,Talk,,0,0,0,,kaibigan ko sa Batangas.
+Dialogue: 0,0:02:39.68,0:02:41.10,Talk,,0,0,0,,Sa susunod na lang ako
+Dialogue: 0,0:02:41.10,0:02:41.81,Talk,,0,0,0,,uuwi, ha?
+Dialogue: 0,0:02:41.93,0:02:42.98,Talk,,0,0,0,,Ah… Ganoon ba?
+Dialogue: 0,0:02:42.98,0:02:44.68,Talk,,0,0,0,,Ay, naku! Okay lang, anak!
+Dialogue: 0,0:02:44.68,0:02:46.48,Talk,,0,0,0,,Hindi naman importante ’yon.
+Dialogue: 0,0:02:46.48,0:02:47.98,Talk,,0,0,0,,Marami pa naman tayong
+Dialogue: 0,0:02:47.98,0:02:49.52,Talk,,0,0,0,,pagkakataong magkasama.
+Dialogue: 0,0:02:49.60,0:02:51.22,Talk,,0,0,0,,Nang gabing iyon, mag-isang
+Dialogue: 0,0:02:51.22,0:02:52.89,Talk,,0,0,0,,hinipan ni Elena ang kandila
+Dialogue: 0,0:02:52.89,0:02:53.96,Talk,,0,0,0,,sa kanyang cake.
+Dialogue: 0,0:02:54.53,0:02:56.31,Talk,,0,0,0,,Happy birthday sa akin.
+Dialogue: 0,0:02:56.31,0:02:58.33,Talk,,0,0,0,,Sana sa susunod na birthday
+Dialogue: 0,0:02:58.33,0:03:00.23,Talk,,0,0,0,,ko, kasama na kita, anak.
+Dialogue: 0,0:03:00.31,0:03:01.83,Talk,,0,0,0,,Ilang buwan ang lumipas.
+Dialogue: 0,0:03:01.83,0:03:03.65,Talk,,0,0,0,,Habang naglalako ng kakanin sa
+Dialogue: 0,0:03:03.65,0:03:05.61,Talk,,0,0,0,,palengke, biglang nahilo si Elena
+Dialogue: 0,0:03:05.61,0:03:07.08,Talk,,0,0,0,,at bumagsak sa kalsada.
+Dialogue: 0,0:03:07.08,0:03:08.66,Talk,,0,0,0,,Isinugod siya ng kanilang
+Dialogue: 0,0:03:08.66,0:03:10.09,Talk,,0,0,0,,kapitbahay sa ospital.
+Dialogue: 0,0:03:10.09,0:03:11.81,Talk,,0,0,0,,Matapos ang ilang pagsusuri,
+Dialogue: 0,0:03:11.81,0:03:13.72,Talk,,0,0,0,,nalaman niyang mayroon na siyang
+Dialogue: 0,0:03:13.72,0:03:15.49,Talk,,0,0,0,,malubhang karamdaman sa puso.
+Dialogue: 0,0:03:15.61,0:03:17.49,Talk,,0,0,0,,Hello, Miguel? Anak…
+Dialogue: 0,0:03:17.49,0:03:19.73,Talk,,0,0,0,,May sasabihin sana ako sa
+Dialogue: 0,0:03:19.73,0:03:21.47,Talk,,0,0,0,,’yo. Kasi, kanina…
+Dialogue: 0,0:03:21.47,0:03:23.71,Talk,,0,0,0,,Galing ako sa ospital at…
+Dialogue: 0,0:03:23.83,0:03:24.89,Talk,,0,0,0,,Ma, sandali lang!
+Dialogue: 0,0:03:24.89,0:03:26.45,Talk,,0,0,0,,May importante akong meeting
+Dialogue: 0,0:03:26.45,0:03:28.05,Talk,,0,0,0,,ngayon. Puwede bang mamaya na
+Dialogue: 0,0:03:28.05,0:03:28.46,Talk,,0,0,0,,lang?
+Dialogue: 0,0:03:28.58,0:03:30.48,Talk,,0,0,0,,Ah… May meeting ka pala.
+Dialogue: 0,0:03:30.48,0:03:32.55,Talk,,0,0,0,,Sige, anak. Mamaya na lang.
+Dialogue: 0,0:03:32.63,0:03:34.08,Talk,,0,0,0,,Makalipas ang ilang araw,
+Dialogue: 0,0:03:34.08,0:03:35.85,Talk,,0,0,0,,nagdesisyon si Elena na puntahan
+Dialogue: 0,0:03:35.85,0:03:37.17,Talk,,0,0,0,,na lamang si Miguel sa
+Dialogue: 0,0:03:37.17,0:03:37.76,Talk,,0,0,0,,Maynila.
+Dialogue: 0,0:03:37.84,0:03:39.38,Talk,,0,0,0,,Anim na oras siyang bumiyahe
+Dialogue: 0,0:03:39.38,0:03:40.23,Talk,,0,0,0,,sakay ng bus.
+Dialogue: 0,0:03:40.23,0:03:41.98,Talk,,0,0,0,,Pagdating sa malaking gusali kung
+Dialogue: 0,0:03:41.98,0:03:43.52,Talk,,0,0,0,,saan nagtatrabaho si Miguel,
+Dialogue: 0,0:03:43.52,0:03:45.15,Talk,,0,0,0,,ilang oras siyang naghintay sa
+Dialogue: 0,0:03:45.15,0:03:45.61,Talk,,0,0,0,,labas.
+Dialogue: 0,0:03:45.73,0:03:47.61,Talk,,0,0,0,,Miguel! Anak! Andito ako!
+Dialogue: 0,0:03:47.61,0:03:49.56,Talk,,0,0,0,,Surprise! Dinalhan kita ng
+Dialogue: 0,0:03:49.56,0:03:51.15,Talk,,0,0,0,,paborito mong adobo!
+Dialogue: 0,0:03:51.15,0:03:52.74,Talk,,0,0,0,,Mainit-init pa ’yan.
+Dialogue: 0,0:03:52.74,0:03:54.74,Talk,,0,0,0,,Binalot ko nang mabuti para
+Dialogue: 0,0:03:54.74,0:03:55.94,Talk,,0,0,0,,hindi lumamig.
+Dialogue: 0,0:03:56.06,0:03:57.99,Talk,,0,0,0,,Ma?! Anong ginagawa mo rito?
+Dialogue: 0,0:03:57.99,0:03:59.70,Talk,,0,0,0,,Ma naman! Bakit hindi ka
+Dialogue: 0,0:03:59.70,0:04:01.57,Talk,,0,0,0,,muna nagsabi na pupunta ka?
+Dialogue: 0,0:04:01.69,0:04:03.08,Talk,,0,0,0,,Pasensya ka na, anak.
+Dialogue: 0,0:04:03.08,0:04:04.58,Talk,,0,0,0,,Ilang beses kasi kitang
+Dialogue: 0,0:04:04.58,0:04:06.38,Talk,,0,0,0,,tinawagan… Baka hindi mo lang
+Dialogue: 0,0:04:06.38,0:04:06.98,Talk,,0,0,0,,nakita.
+Dialogue: 0,0:04:07.09,0:04:08.56,Talk,,0,0,0,,Tingnan mo nga ’yang suot
+Dialogue: 0,0:04:08.56,0:04:09.98,Talk,,0,0,0,,mo! Ang daming tao rito!
+Dialogue: 0,0:04:10.09,0:04:11.84,Talk,,0,0,0,,Ay… Marumi ba ’yung damit
+Dialogue: 0,0:04:11.84,0:04:13.08,Talk,,0,0,0,,ko? Pasensya na.
+Dialogue: 0,0:04:13.08,0:04:15.25,Talk,,0,0,0,,Ito lang kasi ’yung pinakamaganda
+Dialogue: 0,0:04:15.25,0:04:16.72,Talk,,0,0,0,,kong damit sa bahay.
+Dialogue: 0,0:04:16.84,0:04:18.48,Talk,,0,0,0,,Ma, hindi ako puwedeng sumama
+Dialogue: 0,0:04:18.48,0:04:19.41,Talk,,0,0,0,,sa ’yo ngayon.
+Dialogue: 0,0:04:19.41,0:04:20.78,Talk,,0,0,0,,May pupuntahan pa kami.
+Dialogue: 0,0:04:20.78,0:04:22.38,Talk,,0,0,0,,Magkano ba ang kailangan mo?
+Dialogue: 0,0:04:22.50,0:04:24.27,Talk,,0,0,0,,Hindi, anak. Hindi ako pumunta
+Dialogue: 0,0:04:24.27,0:04:25.85,Talk,,0,0,0,,rito para humingi ng pera.
+Dialogue: 0,0:04:25.85,0:04:27.49,Talk,,0,0,0,,May sasabihin lang sana ako
+Dialogue: 0,0:04:27.49,0:04:28.06,Talk,,0,0,0,,sa ’yo.
+Dialogue: 0,0:04:28.17,0:04:29.80,Talk,,0,0,0,,Eh, ano bang kailangan mo,
+Dialogue: 0,0:04:29.80,0:04:30.10,Talk,,0,0,0,,Ma?
+Dialogue: 0,0:04:30.22,0:04:31.43,Talk,,0,0,0,,Kahit sandali lang…
+Dialogue: 0,0:04:31.43,0:04:33.07,Talk,,0,0,0,,Puwede ba tayong kumain nang
+Dialogue: 0,0:04:33.07,0:04:34.76,Talk,,0,0,0,,magkasama? Kahit dito lang sa
+Dialogue: 0,0:04:34.76,0:04:36.31,Talk,,0,0,0,,labas. Matagal na rin kasi
+Dialogue: 0,0:04:36.31,0:04:38.09,Talk,,0,0,0,,tayong hindi nagsasabay kumain.
+Dialogue: 0,0:04:38.20,0:04:40.06,Talk,,0,0,0,,Ma… wala talaga akong oras
+Dialogue: 0,0:04:40.06,0:04:41.86,Talk,,0,0,0,,ngayon. Umuwi ka na muna.
+Dialogue: 0,0:04:41.98,0:04:43.11,Talk,,0,0,0,,Ah… Sige, anak.
+Dialogue: 0,0:04:43.11,0:04:44.69,Talk,,0,0,0,,Naiintindihan ko naman.
+Dialogue: 0,0:04:44.69,0:04:46.10,Talk,,0,0,0,,O, ito na lang ’yung
+Dialogue: 0,0:04:46.10,0:04:48.14,Talk,,0,0,0,,pagkain mo. ’Wag mong kalimutang
+Dialogue: 0,0:04:48.14,0:04:49.87,Talk,,0,0,0,,kainin, ha? Sandali, anak.
+Dialogue: 0,0:04:49.87,0:04:51.61,Talk,,0,0,0,,Nakataas ’yung kuwelyo mo.
+Dialogue: 0,0:04:51.61,0:04:53.70,Talk,,0,0,0,,Ayan… Ang guwapo-guwapo talaga ng
+Dialogue: 0,0:04:53.70,0:04:54.94,Talk,,0,0,0,,anak ko. Sige na.
+Dialogue: 0,0:04:54.94,0:04:56.57,Talk,,0,0,0,,Baka hinihintay ka na ng
+Dialogue: 0,0:04:56.57,0:04:57.64,Talk,,0,0,0,,mga kasama mo.
+Dialogue: 0,0:04:57.64,0:04:58.77,Talk,,0,0,0,,Ingat ka, anak.
+Dialogue: 0,0:04:58.85,0:05:00.92,Talk,,0,0,0,,Iyon pala ang huling pagkakataong
+Dialogue: 0,0:05:00.92,0:05:02.94,Talk,,0,0,0,,mahahawakan ni Elena ang kanyang
+Dialogue: 0,0:05:02.94,0:05:03.41,Talk,,0,0,0,,anak.
+Dialogue: 0,0:05:03.49,0:05:05.33,Talk,,0,0,0,,Sa kanyang kandungan, hawak-hawak
+Dialogue: 0,0:05:05.33,0:05:06.91,Talk,,0,0,0,,niya ang resulta ng kanyang
+Dialogue: 0,0:05:06.91,0:05:08.66,Talk,,0,0,0,,pagsusuri. Hindi na niya nasabi
+Dialogue: 0,0:05:08.66,0:05:10.29,Talk,,0,0,0,,kay Miguel kung bakit talaga
+Dialogue: 0,0:05:10.29,0:05:11.18,Talk,,0,0,0,,siya pumunta.
+Dialogue: 0,0:05:11.25,0:05:12.98,Talk,,0,0,0,,Makalipas ang dalawang linggo,
+Dialogue: 0,0:05:12.98,0:05:14.38,Talk,,0,0,0,,natanggap ni Miguel ang
+Dialogue: 0,0:05:14.38,0:05:16.24,Talk,,0,0,0,,pinakamagandang balita sa kanyang
+Dialogue: 0,0:05:16.24,0:05:17.96,Talk,,0,0,0,,karera. Na-promote siya bilang
+Dialogue: 0,0:05:17.96,0:05:19.82,Talk,,0,0,0,,manager ng kanilang departamento.
+Dialogue: 0,0:05:19.82,0:05:21.63,Talk,,0,0,0,,Nang gabing iyon, nagdiwang sila
+Dialogue: 0,0:05:21.63,0:05:23.18,Talk,,0,0,0,,ng kanyang mga kaibigan sa
+Dialogue: 0,0:05:23.18,0:05:24.81,Talk,,0,0,0,,isang mamahaling restaurant.
+Dialogue: 0,0:05:24.93,0:05:26.84,Talk,,0,0,0,,Hay… si Mama na naman.
+Dialogue: 0,0:05:26.84,0:05:28.61,Talk,,0,0,0,,Hello, Ma? Ano ’yon?
+Dialogue: 0,0:05:28.73,0:05:30.71,Talk,,0,0,0,,Hello, Miguel? Anak…
+Dialogue: 0,0:05:30.71,0:05:32.91,Talk,,0,0,0,,Hindi ba kita naaabala?
+Dialogue: 0,0:05:33.03,0:05:34.52,Talk,,0,0,0,,Oo, Ma! Manager na ako!
+Dialogue: 0,0:05:34.52,0:05:36.32,Talk,,0,0,0,,Kaya nga nagse-celebrate kami
+Dialogue: 0,0:05:36.32,0:05:37.16,Talk,,0,0,0,,ngayon, eh!
+Dialogue: 0,0:05:37.28,0:05:39.20,Talk,,0,0,0,,Talaga?! Manager ka na?
+Dialogue: 0,0:05:39.20,0:05:41.69,Talk,,0,0,0,,Naku! Ang galing-galing naman ng
+Dialogue: 0,0:05:41.69,0:05:42.54,Talk,,0,0,0,,anak ko!
+Dialogue: 0,0:05:42.66,0:05:44.29,Talk,,0,0,0,,Miguel… Puwede bang huwag mo
+Dialogue: 0,0:05:44.29,0:05:45.78,Talk,,0,0,0,,munang ibaba ’yung tawag?
+Dialogue: 0,0:05:45.78,0:05:47.18,Talk,,0,0,0,,Kahit saglit lang sana.
+Dialogue: 0,0:05:47.18,0:05:48.76,Talk,,0,0,0,,Gusto ko lang marinig ’yung
+Dialogue: 0,0:05:48.76,0:05:49.44,Talk,,0,0,0,,boses mo.
+Dialogue: 0,0:05:49.56,0:05:50.79,Talk,,0,0,0,,Ma, ang ingay dito!
+Dialogue: 0,0:05:50.79,0:05:52.51,Talk,,0,0,0,,Hindi kita masyadong marinig!
+Dialogue: 0,0:05:52.51,0:05:54.18,Talk,,0,0,0,,Bukas na lang tayo mag-usap,
+Dialogue: 0,0:05:54.18,0:05:54.74,Talk,,0,0,0,,puwede?
+Dialogue: 0,0:05:54.86,0:05:56.71,Talk,,0,0,0,,Sige, anak. Bukas na lang.
+Dialogue: 0,0:05:56.71,0:05:58.39,Talk,,0,0,0,,Mag-enjoy ka diyan, ha?
+Dialogue: 0,0:05:58.50,0:05:59.36,Talk,,0,0,0,,Oo na, Ma.
+Dialogue: 0,0:05:59.36,0:06:00.54,Talk,,0,0,0,,Mamaya na lang!
+Dialogue: 0,0:06:01.11,0:06:02.86,Talk,,0,0,0,,Mahal na mahal kita, anak.
+Dialogue: 0,0:06:02.93,0:06:04.48,Talk,,0,0,0,,At pinatay niya ang tawag.
+Dialogue: 0,0:06:04.48,0:06:06.25,Talk,,0,0,0,,Kinabukasan, nagising si Miguel
+Dialogue: 0,0:06:06.25,0:06:07.71,Talk,,0,0,0,,dahil sa walang tigil na
+Dialogue: 0,0:06:07.71,0:06:09.43,Talk,,0,0,0,,pagtunog ng kanyang cellphone.
+Dialogue: 0,0:06:09.43,0:06:11.21,Talk,,0,0,0,,Dalawampu’t pitong missed calls
+Dialogue: 0,0:06:11.21,0:06:12.85,Talk,,0,0,0,,mula sa kanilang kapitbahay.
+Dialogue: 0,0:06:13.41,0:06:14.52,Talk,,0,0,0,,Hello? Bakit po?
+Dialogue: 0,0:06:14.52,0:06:15.78,Talk,,0,0,0,,Anong nangyari? Ha?
+Dialogue: 0,0:06:15.78,0:06:17.58,Talk,,0,0,0,,Ano pong ibig ninyong sabihin?
+Dialogue: 0,0:06:17.58,0:06:19.04,Talk,,0,0,0,,Hindi po… Hindi puwede!
+Dialogue: 0,0:06:19.04,0:06:20.46,Talk,,0,0,0,,Kausap ko lang si Mama
+Dialogue: 0,0:06:20.46,0:06:22.21,Talk,,0,0,0,,kagabi! Pakibigay po sa kanya
+Dialogue: 0,0:06:22.21,0:06:23.82,Talk,,0,0,0,,’yung cellphone! Pakiusap!
+Dialogue: 0,0:06:23.82,0:06:25.62,Talk,,0,0,0,,Gusto ko lang siyang makausap!
+Dialogue: 0,0:06:25.70,0:06:27.11,Talk,,0,0,0,,Pumanaw si Elena nang
+Dialogue: 0,0:06:27.11,0:06:29.01,Talk,,0,0,0,,madaling-araw. Mag-isa. Sa loob
+Dialogue: 0,0:06:29.01,0:06:30.77,Talk,,0,0,0,,ng kanilang maliit na bahay.
+Dialogue: 0,0:06:30.77,0:06:32.28,Talk,,0,0,0,,Nang makauwi si Miguel,
+Dialogue: 0,0:06:32.28,0:06:34.24,Talk,,0,0,0,,sinalubong siya ng puting tolda,
+Dialogue: 0,0:06:34.24,0:06:36.00,Talk,,0,0,0,,mga nakaupong kapitbahay, at
+Dialogue: 0,0:06:36.00,0:06:37.61,Talk,,0,0,0,,isang kabaong sa gitna ng
+Dialogue: 0,0:06:37.61,0:06:39.61,Talk,,0,0,0,,kanilang sala. Dahan-dahan siyang
+Dialogue: 0,0:06:39.61,0:06:40.27,Talk,,0,0,0,,lumapit.
+Dialogue: 0,0:06:40.84,0:06:42.47,Talk,,0,0,0,,Ma? Ma, nandito na ako.
+Dialogue: 0,0:06:42.47,0:06:43.75,Talk,,0,0,0,,Umuwi na ako, Ma.
+Dialogue: 0,0:06:43.75,0:06:45.32,Talk,,0,0,0,,Hindi ba sabi mo gusto
+Dialogue: 0,0:06:45.32,0:06:46.55,Talk,,0,0,0,,mo akong makita?
+Dialogue: 0,0:06:46.55,0:06:47.71,Talk,,0,0,0,,Nandito na ako!
+Dialogue: 0,0:06:47.71,0:06:49.81,Talk,,0,0,0,,Bakit hindi mo ako tinitingnan?!
+Dialogue: 0,0:06:49.89,0:06:51.67,Talk,,0,0,0,,Matapos ang libing, mag-isang
+Dialogue: 0,0:06:51.67,0:06:53.31,Talk,,0,0,0,,pumasok si Miguel sa silid
+Dialogue: 0,0:06:53.31,0:06:54.38,Talk,,0,0,0,,ng kanyang ina.
+Dialogue: 0,0:06:54.45,0:06:55.86,Talk,,0,0,0,,Sa ibabaw ng maliit na
+Dialogue: 0,0:06:55.86,0:06:57.57,Talk,,0,0,0,,mesa, nakita niya ang lumang
+Dialogue: 0,0:06:57.57,0:06:59.12,Talk,,0,0,0,,cellphone ng kanyang ina.
+Dialogue: 0,0:06:59.12,0:07:00.38,Talk,,0,0,0,,Binuksan niya iyon.
+Dialogue: 0,0:07:00.38,0:07:01.64,Talk,,0,0,0,,At sa loob ng voice
+Dialogue: 0,0:07:01.64,0:07:03.20,Talk,,0,0,0,,recorder, nakita niya ang
+Dialogue: 0,0:07:03.20,0:07:05.09,Talk,,0,0,0,,dose-dosenang recording na hindi
+Dialogue: 0,0:07:05.09,0:07:06.84,Talk,,0,0,0,,kailanman naipadala sa kanya.
+Dialogue: 0,0:07:06.84,0:07:08.69,Talk,,0,0,0,,Isa-isa niya itong pinakinggan.
+Dialogue: 0,0:07:08.80,0:07:10.52,Talk,,0,0,0,,Anak… Pasensya ka na kung
+Dialogue: 0,0:07:10.52,0:07:12.07,Talk,,0,0,0,,madalas akong tumawag.
+Dialogue: 0,0:07:12.07,0:07:13.89,Talk,,0,0,0,,Minsan kasi, kapag gabi na…
+Dialogue: 0,0:07:13.89,0:07:15.72,Talk,,0,0,0,,Ang tahimik-tahimik dito sa
+Dialogue: 0,0:07:15.72,0:07:17.75,Talk,,0,0,0,,bahay. Dati, ang ingay-ingay mo
+Dialogue: 0,0:07:17.75,0:07:19.78,Talk,,0,0,0,,rito. Lagi kitang pinapagalitan
+Dialogue: 0,0:07:19.78,0:07:21.65,Talk,,0,0,0,,dahil ayaw mong matulog nang
+Dialogue: 0,0:07:21.65,0:07:23.78,Talk,,0,0,0,,maaga. Ngayon… Kahit pagalitan pa
+Dialogue: 0,0:07:23.78,0:07:25.28,Talk,,0,0,0,,kita nang buong gabi…
+Dialogue: 0,0:07:25.28,0:07:27.05,Talk,,0,0,0,,Basta marinig ko lang ulit
+Dialogue: 0,0:07:27.05,0:07:28.20,Talk,,0,0,0,,’yung ingay mo.
+Dialogue: 0,0:07:28.20,0:07:29.86,Talk,,0,0,0,,Anak… Natatakot si Mama.
+Dialogue: 0,0:07:29.86,0:07:31.73,Talk,,0,0,0,,Sabi ng doktor, kailangan ko
+Dialogue: 0,0:07:31.73,0:07:33.06,Talk,,0,0,0,,na raw magpagamot.
+Dialogue: 0,0:07:33.06,0:07:34.83,Talk,,0,0,0,,Gusto sana kitang sabihan.
+Dialogue: 0,0:07:34.83,0:07:36.81,Talk,,0,0,0,,Kaso… Baka madagdagan pa ’yung
+Dialogue: 0,0:07:36.81,0:07:38.02,Talk,,0,0,0,,mga problema mo.
+Dialogue: 0,0:07:38.02,0:07:39.63,Talk,,0,0,0,,Kaya ko pa naman, anak.
+Dialogue: 0,0:07:39.63,0:07:41.13,Talk,,0,0,0,,Huwag kang mag-alala.
+Dialogue: 0,0:07:41.69,0:07:43.59,Talk,,0,0,0,,Ma… Bakit hindi mo sinabi
+Dialogue: 0,0:07:43.59,0:07:44.37,Talk,,0,0,0,,sa akin?
+Dialogue: 0,0:07:44.44,0:07:46.05,Talk,,0,0,0,,Ngunit bigla niyang naalala…
+Dialogue: 0,0:07:46.05,0:07:47.76,Talk,,0,0,0,,Ilang beses nga bang sinubukan
+Dialogue: 0,0:07:47.76,0:07:49.23,Talk,,0,0,0,,ng kanyang ina na sabihin
+Dialogue: 0,0:07:49.23,0:07:50.67,Talk,,0,0,0,,sa kanya? At ilang beses
+Dialogue: 0,0:07:50.67,0:07:51.81,Talk,,0,0,0,,niyang sinagot ng…
+Dialogue: 0,0:07:51.81,0:07:52.75,Talk,,0,0,0,,Mamaya na, Ma.
+Dialogue: 0,0:07:52.82,0:07:54.79,Talk,,0,0,0,,Habang inaayos niya ang higaan,
+Dialogue: 0,0:07:54.79,0:07:56.56,Talk,,0,0,0,,may nahulog na lumang sobre
+Dialogue: 0,0:07:56.56,0:07:58.11,Talk,,0,0,0,,mula sa ilalim ng unan.
+Dialogue: 0,0:07:58.11,0:07:59.83,Talk,,0,0,0,,Nakasulat sa harapan nito…
+Dialogue: 0,0:07:59.83,0:08:01.49,Talk,,0,0,0,,Pamasahe natin sa Baguio.
+Dialogue: 0,0:08:01.49,0:08:03.26,Talk,,0,0,0,,Nang buksan niya ang sobre,
+Dialogue: 0,0:08:03.26,0:08:04.92,Talk,,0,0,0,,tumambad sa kanya ang mga
+Dialogue: 0,0:08:04.92,0:08:06.53,Talk,,0,0,0,,barya at lukot na perang
+Dialogue: 0,0:08:06.53,0:08:07.08,Talk,,0,0,0,,papel.
+Dialogue: 0,0:08:07.15,0:08:09.22,Talk,,0,0,0,,At isang maliit na sulat.
+Dialogue: 0,0:08:09.33,0:08:11.20,Talk,,0,0,0,,Para sa pinakamamahal kong anak
+Dialogue: 0,0:08:11.20,0:08:12.15,Talk,,0,0,0,,na si Miguel…
+Dialogue: 0,0:08:12.15,0:08:13.63,Talk,,0,0,0,,Anak, naaalala mo pa ba
+Dialogue: 0,0:08:13.63,0:08:15.16,Talk,,0,0,0,,’yung pangako mo sa akin
+Dialogue: 0,0:08:15.16,0:08:16.44,Talk,,0,0,0,,noong maliit ka pa?
+Dialogue: 0,0:08:16.44,0:08:18.26,Talk,,0,0,0,,’Yung pupunta tayong dalawa sa
+Dialogue: 0,0:08:18.26,0:08:19.79,Talk,,0,0,0,,Baguio? Matagal na akong
+Dialogue: 0,0:08:19.79,0:08:21.76,Talk,,0,0,0,,nag-iipon para sa pamasahe natin.
+Dialogue: 0,0:08:21.76,0:08:23.19,Talk,,0,0,0,,Para kapag may oras ka
+Dialogue: 0,0:08:23.19,0:08:24.82,Talk,,0,0,0,,na… Hindi mo na kailangang
+Dialogue: 0,0:08:24.82,0:08:26.69,Talk,,0,0,0,,gumastos. Kahit isang araw lang
+Dialogue: 0,0:08:26.69,0:08:28.27,Talk,,0,0,0,,tayo roon, masaya na ako.
+Dialogue: 0,0:08:28.27,0:08:30.09,Talk,,0,0,0,,Hindi naman talaga mahalaga sa
+Dialogue: 0,0:08:30.09,0:08:31.82,Talk,,0,0,0,,akin kung saan tayo pupunta.
+Dialogue: 0,0:08:31.82,0:08:33.35,Talk,,0,0,0,,Ang gusto ko lang naman…
+Dialogue: 0,0:08:33.35,0:08:34.52,Talk,,0,0,0,,Makasama ka ulit.
+Dialogue: 0,0:08:34.64,0:08:36.59,Talk,,0,0,0,,Anak, kung sakaling dumating ang
+Dialogue: 0,0:08:36.59,0:08:37.89,Talk,,0,0,0,,araw na hindi mo na
+Dialogue: 0,0:08:37.89,0:08:39.61,Talk,,0,0,0,,ako maabutan sa pag-uwi mo…
+Dialogue: 0,0:08:39.61,0:08:41.56,Talk,,0,0,0,,Huwag mong pababayaan ang sarili
+Dialogue: 0,0:08:41.56,0:08:42.92,Talk,,0,0,0,,mo, ha? Kumain ka sa
+Dialogue: 0,0:08:42.92,0:08:44.68,Talk,,0,0,0,,tamang oras. Matulog ka nang
+Dialogue: 0,0:08:44.68,0:08:46.39,Talk,,0,0,0,,maaga. At kapag napagod ka…
+Dialogue: 0,0:08:46.39,0:08:47.90,Talk,,0,0,0,,Magpahinga ka. Hindi mo
+Dialogue: 0,0:08:47.90,0:08:49.71,Talk,,0,0,0,,kailangang patunayan sa buong
+Dialogue: 0,0:08:49.71,0:08:51.12,Talk,,0,0,0,,mundo na magaling ka.
+Dialogue: 0,0:08:51.12,0:08:52.48,Talk,,0,0,0,,Dahil para kay Mama…
+Dialogue: 0,0:08:52.48,0:08:54.04,Talk,,0,0,0,,Kahit noong wala ka pang
+Dialogue: 0,0:08:54.04,0:08:55.55,Talk,,0,0,0,,nararating… Ikaw na ang
+Dialogue: 0,0:08:55.55,0:08:57.50,Talk,,0,0,0,,pinakamalaking tagumpay ng buhay
+Dialogue: 0,0:08:57.50,0:08:59.07,Talk,,0,0,0,,ko. Mahal na mahal kita,
+Dialogue: 0,0:08:59.07,0:09:00.15,Talk,,0,0,0,,Miguel. Palagi.
+Dialogue: 0,0:09:00.72,0:09:02.41,Talk,,0,0,0,,Ma… Ako ’yung nangako sa
+Dialogue: 0,0:09:02.41,0:09:03.99,Talk,,0,0,0,,’yo, eh. Bakit ikaw pa
+Dialogue: 0,0:09:03.99,0:09:05.17,Talk,,0,0,0,,’yung nag-ipon?
+Dialogue: 0,0:09:05.24,0:09:07.41,Talk,,0,0,0,,Kinabukasan, bumili si Miguel ng
+Dialogue: 0,0:09:07.41,0:09:09.59,Talk,,0,0,0,,dalawang tiket papuntang Baguio.
+Dialogue: 0,0:09:09.70,0:09:11.30,Talk,,0,0,0,,Pero kahit pala makuha ko
+Dialogue: 0,0:09:11.30,0:09:12.53,Talk,,0,0,0,,lahat ng gusto ko…
+Dialogue: 0,0:09:12.53,0:09:14.13,Talk,,0,0,0,,Hindi ko na kayang bilhin
+Dialogue: 0,0:09:14.13,0:09:15.77,Talk,,0,0,0,,kahit isang minuto lang na
+Dialogue: 0,0:09:15.77,0:09:17.51,Talk,,0,0,0,,makasama ka. Pasensya ka na,
+Dialogue: 0,0:09:17.51,0:09:18.90,Talk,,0,0,0,,Ma. Sa lahat ng tawag
+Dialogue: 0,0:09:18.90,0:09:20.24,Talk,,0,0,0,,na hindi ko sinagot.
+Dialogue: 0,0:09:20.24,0:09:21.79,Talk,,0,0,0,,Sa lahat ng pagkakataong
+Dialogue: 0,0:09:21.79,0:09:23.48,Talk,,0,0,0,,ikinahiya kita. Sa lahat ng
+Dialogue: 0,0:09:23.48,0:09:25.17,Talk,,0,0,0,,pangakong hindi ko tinupad.
+Dialogue: 0,0:09:25.74,0:09:27.10,Talk,,0,0,0,,Ma… May oras na ako.
+Dialogue: 0,0:09:27.10,0:09:28.77,Talk,,0,0,0,,Kahit buong araw pa tayong
+Dialogue: 0,0:09:28.77,0:09:30.73,Talk,,0,0,0,,magkuwentuhan. Kahit paulit-ulit
+Dialogue: 0,0:09:30.73,0:09:32.35,Talk,,0,0,0,,mo pa akong tanungin kung
+Dialogue: 0,0:09:32.35,0:09:33.38,Talk,,0,0,0,,kumain na ako.
+Dialogue: 0,0:09:33.38,0:09:34.79,Talk,,0,0,0,,Hindi na ako maiinis.
+Dialogue: 0,0:09:34.79,0:09:36.36,Talk,,0,0,0,,Kaya lang… Hindi ko alam
+Dialogue: 0,0:09:36.36,0:09:37.98,Talk,,0,0,0,,na mauubusan pala tayo ng
+Dialogue: 0,0:09:37.98,0:09:38.58,Talk,,0,0,0,,mamaya.
+Dialogue: 0,0:09:38.65,0:09:40.50,Talk,,0,0,0,,Inilabas ni Miguel ang cellphone
+Dialogue: 0,0:09:40.50,0:09:41.53,Talk,,0,0,0,,ng kanyang ina.
+Dialogue: 0,0:09:41.53,0:09:43.29,Talk,,0,0,0,,At muli niyang pinakinggan ang
+Dialogue: 0,0:09:43.29,0:09:44.91,Talk,,0,0,0,,pinakamaikling recording na
+Dialogue: 0,0:09:44.91,0:09:45.77,Talk,,0,0,0,,naiwan nito.
+Dialogue: 0,0:09:46.34,0:09:48.25,Talk,,0,0,0,,Anak… Kumain ka na ba?
+Dialogue: 0,0:09:48.82,0:09:49.70,Talk,,0,0,0,,Hindi pa, Ma…
+Dialogue: 0,0:09:49.70,0:09:51.39,Talk,,0,0,0,,Hinihintay kasi kitang sabayan
+Dialogue: 0,0:09:51.39,0:09:52.27,Talk,,0,0,0,,akong kumain.
+Dialogue: 0,0:09:52.35,0:09:53.61,Talk,,0,0,0,,Kaya kung may nanay ka
+Dialogue: 0,0:09:53.61,0:09:54.96,Talk,,0,0,0,,pang matatawagan ngayon…
+Dialogue: 0,0:09:54.96,0:09:55.84,Talk,,0,0,0,,Tawagan mo na.
+Dialogue: 0,0:09:55.84,0:09:57.28,Talk,,0,0,0,,Huwag mo nang hintayin ang
+Dialogue: 0,0:09:57.28,0:09:57.80,Talk,,0,0,0,,mamaya.
+Dialogue: 1,0:00:01.00,0:00:06.00,Note,,0,0,0,,{\fad(300,300)}MAMA, MAY ORAS NA AKO…
+Dialogue: 1,0:00:09.00,0:00:13.00,Note,,0,0,0,,{\fad(300,300)}20 TAON ANG NAKARAAN
+Dialogue: 1,0:02:19.00,0:02:21.00,Note,,0,0,0,,{\fad(300,300)}12:00 NN
+Dialogue: 1,0:02:22.00,0:02:24.00,Note,,0,0,0,,{\fad(300,300)}4:00 PM
+Dialogue: 1,0:06:09.00,0:06:13.00,Note,,0,0,0,,{\fad(300,300)}27 MISSED CALLS
+Dialogue: 1,0:07:09.00,0:07:14.00,Note,,0,0,0,,{\fad(300,300)}VOICE RECORDER   •   MAMA
+Dialogue: 1,0:07:58.00,0:08:04.00,Note,,0,0,0,,{\fad(300,300)}PAMASAHE NATIN SA BAGUIO

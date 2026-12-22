@@ -1,0 +1,77 @@
+m 0 10.08 grave Cry Ma… May oras na ako. Nabili ko na rin ang dalawang tiket natin papuntang Baguio. Pero bakit ngayon, ikaw naman ang wala?
+n 10.08 33 stall Smile Dalawampung taon bago ang araw na iyon, sa isang maliit na bahay sa probinsya, magkasamang naninirahan ang mag-inang Elena at Miguel. Maagang namatay ang ama ni Miguel. Kaya mula noon, mag-isang itinaguyod ni Elena ang kanyang anak. Araw-araw, alas tres pa lamang ng madaling-araw, gising na siya upang gumawa ng mga kakaning ilalako sa palengke.
+n 40.44 48.60 tv Smile Isang gabi, habang magkatabing nanonood ng lumang telebisyon ang mag-ina, may ipinakitang magagandang tanawin mula sa Baguio.
+m 51.80 54.33 tv Round Ma, gusto mo rin bang pumunta diyan?
+e 0 8.42 tv Delighted Ay, oo naman, anak! Ang ganda-ganda siguro roon, ano? Ang lamig-lamig. Tapos ang daming puno ng pino.
+m 54.33 58.9225 tv Delighted Kapag malaki na ako, Ma, dadalhin kita diyan! Bibilhan pa kita ng bagong jacket!
+e 16 24.88 tv Laugh Talaga? Dadalhin mo talaga si Mama sa Baguio? O, ha! Baka naman kapag may asawa ka na, makalimutan mo na ang mama mo!
+m 58.9225 61.62 tv Smile Promise, Ma! Tayong dalawa lang!
+e 24.88 30.95 tv Smile Sige, anak. Hihintayin ko ’yan. Mahal na mahal kita, Miguel.
+n 71.99 79.23 bag Ready Lumipas ang maraming taon. Nakapagtapos si Miguel ng kolehiyo at natanggap sa isang malaking kumpanya sa Maynila.
+n 84.93 91.98 bag Worried Isiniksik din nito sa bulsa ng kanyang pantalon ang limang daang piso. Iyon na lamang ang natitirang pera ni Elena.
+m 91.98 99.01 bag Smile Ma, huwag ka nang mag-alala! Kapag sumahod ako, hindi mo na kailangang maglako ng kakanin. Ako naman ang bahala sa ’yo.
+e 53.066 61.8 bag Worried At saka… Tatawag ka sa akin, ha? Kahit saglit lang. Para naman alam kong ligtas ka. Ingat ka palagi, anak.
+n 99.01 102.64 office Smile Sa mga unang buwan, araw-araw tumatawag si Miguel.
+n 110.02 116.14 office Focus Ngunit habang tumataas ang kanyang posisyon, unti-unti namang umiikli ang kanilang pag-uusap.
+e 73.70 78 home Smile Hello, anak. Wala naman. Kumustahin lang sana kita.
+m 119.03 123.75 office Grit Ma naman, kakatawag mo lang kahapon! Marami akong ginagawa ngayon.
+e 82.03 84.24 home Worried Anak, kumain ka na ba?
+m 123.75 128.5 office SideEye Oo na, Ma. Nakakain na ako. Sige na. Tatawag na lang ako mamaya.
+e 84.24 87.24 home Smile Sige. Hihintayin ko ’yung tawag mo, ha?
+n 128.5 144.53 cake Smile Ngunit madalas, hindi na siya tumatawag. Isang Linggo, maagang nagising si Elena upang ipagluto ang kanyang anak ng paborito nitong adobong manok. Birthday niya kasi nang araw na iyon. At nangako si Miguel na uuwi sila upang sabay na magdiwang.
+n 152.41 161.42 cake Worried Alas dose ng tanghali. Wala pa rin si Miguel. Alas kuwatro ng hapon. Wala pa rin. Hanggang sa tumunog ang kanyang cellphone.
+e 87.24 95 cake Smile Hello, Miguel! Anak, nasaan ka na? Nakaluto na ako ng paborito mong adobo! Binilhan pa kita ng leche flan!
+m 161.42 170.71 beach SideEye Ay, Ma! Ngayon pala ’yon? Pasensya na. Nakalimutan ko. Nandito kasi kami ng mga kaibigan ko sa Batangas. Sa susunod na lang ako uuwi, ha?
+e 95 103.55 cake Worried Ah… Ganoon ba? Ay, naku! Okay lang, anak! Hindi naman importante ’yon. Marami pa naman tayong pagkakataong magkasama.
+n 172.41 176.96 cake Sigh Nang gabing iyon, mag-isang hinipan ni Elena ang kandila sa kanyang cake.
+e 107.02 114.45 cake Cry Happy birthday sa akin. Sana sa susunod na birthday ko, kasama na kita, anak.
+n 184.28 200.31 stall Worried Ilang buwan ang lumipas. Habang naglalako ng kakanin sa palengke, biglang nahilo si Elena at bumagsak sa kalsada. Isinugod siya ng kanilang kapitbahay sa ospital. Matapos ang ilang pagsusuri, nalaman niyang mayroon na siyang malubhang karamdaman sa puso.
+e 114.45 123.81 clinic Worried Hello, Miguel? Anak… May sasabihin sana ako sa ’yo. Kasi, kanina… Galing ako sa ospital at…
+m 212.83 217.77 office Grit Ma, sandali lang! May importante akong meeting ngayon. Puwede bang mamaya na lang?
+e 123.81 128.61 clinic Sigh Ah… May meeting ka pala. Sige, anak. Mamaya na lang.
+n 221.14 226.47 bus Ready Makalipas ang ilang araw, nagdesisyon si Elena na puntahan na lamang si Miguel sa Maynila.
+n 231.71 240.01 bus Smile Anim na oras siyang bumiyahe sakay ng bus. Pagdating sa malaking gusali kung saan nagtatrabaho si Miguel, ilang oras siyang naghintay sa labas.
+e 128.61 139.24 lobby Delighted Miguel! Anak! Andito ako! Surprise! Dinalhan kita ng paborito mong adobo! Mainit-init pa ’yan. Binalot ko nang mabuti para hindi lumamig.
+m 244.71 250.63 lobby Startled Ma?! Anong ginagawa mo rito? Ma naman! Bakit hindi ka muna nagsabi na pupunta ka?
+e 139.24 144.9 lobby Worried Pasensya ka na, anak. Ilang beses kasi kitang tinawagan… Baka hindi mo lang nakita.
+m 250.63 253.73 lobby Grit Tingnan mo nga ’yang suot mo! Ang daming tao rito!
+e 144.90 151.90 lobby Sigh Ay… Marumi ba ’yung damit ko? Pasensya na. Ito lang kasi ’yung pinakamaganda kong damit sa bahay.
+m 253.73 259.55 lobby SideEye Ma, hindi ako puwedeng sumama sa ’yo ngayon. May pupuntahan pa kami. Magkano ba ang kailangan mo?
+e 151.90 158.46 lobby Worried Hindi, anak. Hindi ako pumunta rito para humingi ng pera. May sasabihin lang sana ako sa ’yo.
+m 265.58 267.55 lobby Grit Eh, ano bang kailangan mo, Ma?
+e 158.46 167.27 lobby Worried Kahit sandali lang… Puwede ba tayong kumain nang magkasama? Kahit dito lang sa labas. Matagal na rin kasi tayong hindi nagsasabay kumain.
+m 267.55 271.72 lobby SideEye Ma… wala talaga akong oras ngayon. Umuwi ka na muna.
+e 167.27 186.11 lobby Sigh Ah… Sige, anak. Naiintindihan ko naman. O, ito na lang ’yung pagkain mo. ’Wag mong kalimutang kainin, ha? Sandali, anak. Nakataas ’yung kuwelyo mo. Ayan… Ang guwapo-guwapo talaga ng anak ko. Sige na. Baka hinihintay ka na ng mga kasama mo. Ingat ka, anak.
+n 281.23 286.03 bus Cry Iyon pala ang huling pagkakataong mahahawakan ni Elena ang kanyang anak.
+n 291.97 300.26 bus Cry Sa kanyang kandungan, hawak-hawak niya ang resulta ng kanyang pagsusuri. Hindi na niya nasabi kay Miguel kung bakit talaga siya pumunta.
+n 300.26 314.66 party Smile Makalipas ang dalawang linggo, natanggap ni Miguel ang pinakamagandang balita sa kanyang karera. Na-promote siya bilang manager ng kanilang departamento. Nang gabing iyon, nagdiwang sila ng kanyang mga kaibigan sa isang mamahaling restaurant.
+m 319.13 323.66 party SideEye Hay… si Mama na naman. Hello, Ma? Ano ’yon?
+e 186.11 190.99 night Worried Hello, Miguel? Anak… Hindi ba kita naaabala?
+m 323.66 327.98 party Delighted Oo, Ma! Manager na ako! Kaya nga nagse-celebrate kami ngayon, eh!
+e 190.99 196.51 night Smile Talaga?! Manager ka na? Naku! Ang galing-galing naman ng anak ko!
+e 202.05 209.57 night Worried Miguel… Puwede bang huwag mo munang ibaba ’yung tawag? Kahit saglit lang sana. Gusto ko lang marinig ’yung boses mo.
+m 327.98 333.28 party Grit Ma, ang ingay dito! Hindi kita masyadong marinig! Bukas na lang tayo mag-usap, puwede?
+e 209.57 213.48 night Sigh Sige, anak. Bukas na lang. Mag-enjoy ka diyan, ha?
+m 333.28 335.62 party SideEye Oo na, Ma. Mamaya na lang!
+e 213.48 215.43 night Cry Mahal na mahal kita, anak.
+n 335.62 347.35 call Worried At pinatay niya ang tawag. Kinabukasan, nagising si Miguel dahil sa walang tigil na pagtunog ng kanyang cellphone. Dalawampu’t pitong missed calls mula sa kanilang kapitbahay.
+m 349 363.26 call Panic Hello? Bakit po? Anong nangyari? Ha? Ano pong ibig ninyong sabihin? Hindi po… Hindi puwede! Kausap ko lang si Mama kagabi! Pakibigay po sa kanya ’yung cellphone! Pakiusap! Gusto ko lang siyang makausap!
+n 366.65 383.82 wake Sigh Pumanaw si Elena nang madaling-araw. Mag-isa. Sa loob ng kanilang maliit na bahay. Nang makauwi si Miguel, sinalubong siya ng puting tolda, mga nakaupong kapitbahay, at isang kabaong sa gitna ng kanilang sala. Dahan-dahan siyang lumapit.
+m 383.82 395.07 wake Cry Ma? Ma, nandito na ako. Umuwi na ako, Ma. Hindi ba sabi mo gusto mo akong makita? Nandito na ako! Bakit hindi mo ako tinitingnan?!
+n 395.07 399.84 room Worried Matapos ang libing, mag-isang pumasok si Miguel sa silid ng kanyang ina.
+n 410.02 425.64 room Sigh Sa ibabaw ng maliit na mesa, nakita niya ang lumang cellphone ng kanyang ina. Binuksan niya iyon. At sa loob ng voice recorder, nakita niya ang dose-dosenang recording na hindi kailanman naipadala sa kanya. Isa-isa niya itong pinakinggan.
+e 246.47 281.394 memory Cry Anak… Pasensya ka na kung madalas akong tumawag. Minsan kasi, kapag gabi na… Ang tahimik-tahimik dito sa bahay. Dati, ang ingay-ingay mo rito. Lagi kitang pinapagalitan dahil ayaw mong matulog nang maaga. Ngayon… Kahit pagalitan pa kita nang buong gabi… Basta marinig ko lang ulit ’yung ingay mo. Anak… Natatakot si Mama. Sabi ng doktor, kailangan ko na raw magpagamot. Gusto sana kitang sabihan. Kaso… Baka madagdagan pa ’yung mga problema mo. Kaya ko pa naman, anak. Huwag kang mag-alala.
+m 425.64 429.12 room Cry Ma… Bakit hindi mo sinabi sa akin?
+n 429.12 439.13 room Sigh Ngunit bigla niyang naalala… Ilang beses nga bang sinubukan ng kanyang ina na sabihin sa kanya? At ilang beses niyang sinagot ng… Mamaya na, Ma.
+n 439.13 454.47 letter Worried Habang inaayos niya ang higaan, may nahulog na lumang sobre mula sa ilalim ng unan. Nakasulat sa harapan nito… Pamasahe natin sa Baguio. Nang buksan niya ang sobre, tumambad sa kanya ang mga barya at lukot na perang papel.
+n 457.86 459.97 letter Worried At isang maliit na sulat.
+e 281.394 308.52 past Smile Para sa pinakamamahal kong anak na si Miguel… Anak, naaalala mo pa ba ’yung pangako mo sa akin noong maliit ka pa? ’Yung pupunta tayong dalawa sa Baguio? Matagal na akong nag-iipon para sa pamasahe natin. Para kapag may oras ka na… Hindi mo na kailangang gumastos. Kahit isang araw lang tayo roon, masaya na ako. Hindi naman talaga mahalaga sa akin kung saan tayo pupunta. Ang gusto ko lang naman… Makasama ka ulit.
+e 319.67 346.84 past Sigh Anak, kung sakaling dumating ang araw na hindi mo na ako maabutan sa pag-uwi mo… Huwag mong pababayaan ang sarili mo, ha? Kumain ka sa tamang oras. Matulog ka nang maaga. At kapag napagod ka… Magpahinga ka. Hindi mo kailangang patunayan sa buong mundo na magaling ka. Dahil para kay Mama… Kahit noong wala ka pang nararating… Ikaw na ang pinakamalaking tagumpay ng buhay ko. Mahal na mahal kita, Miguel. Palagi.
+m 459.97 466.02 letter Cry Ma… Ako ’yung nangako sa ’yo, eh. Bakit ikaw pa ’yung nag-ipon?
+n 466.02 470.52 grave Sigh Kinabukasan, bumili si Miguel ng dalawang tiket papuntang Baguio.
+m 487.92 504.74 grave Cry Pero kahit pala makuha ko lahat ng gusto ko… Hindi ko na kayang bilhin kahit isang minuto lang na makasama ka. Pasensya ka na, Ma. Sa lahat ng tawag na hindi ko sinagot. Sa lahat ng pagkakataong ikinahiya kita. Sa lahat ng pangakong hindi ko tinupad.
+m 504.74 518.50 grave Cry Ma… May oras na ako. Kahit buong araw pa tayong magkuwentuhan. Kahit paulit-ulit mo pa akong tanungin kung kumain na ako. Hindi na ako maiinis. Kaya lang… Hindi ko alam na mauubusan pala tayo ng mamaya.
+n 518.50 525.81 grave Sigh Inilabas ni Miguel ang cellphone ng kanyang ina. At muli niyang pinakinggan ang pinakamaikling recording na naiwan nito.
+e 346.84 349 memory Smile Anak… Kumain ka na ba?
+m 525.81 530.09 table Cry Hindi pa, Ma… Hinihintay kasi kitang sabayan akong kumain.
+n 539.04 544.76 table Sigh Kaya kung may nanay ka pang matatawagan ngayon… Tawagan mo na. Huwag mo nang hintayin ang mamaya.
