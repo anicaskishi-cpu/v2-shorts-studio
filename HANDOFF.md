@@ -1,6 +1,8 @@
 # Current handoff • Tagalog Shorts
 
 Read [AGENTS.md](AGENTS.md) for creative direction and [PASTE.txt](PASTE.txt) for the next account. That account needs access to the private GitHub repository. Chat history and Space links may be unavailable there.
+[Baboy](Tagalog/12-Baboy/README.md) • Mang Daks and Jose, adobo take. Pinya V8 derived procedural drawings with new speaking expressions, pig barn and one camera. [Vertical master](Tagalog/Masters/Baboy.mp4). No public upload.
+
 [Episode 4 • Ang Siyam na Selyo](Tagalog/Singsing-Ep04/README.md) • 297 s vertical review cut, 155 yellow subtitles, new December 22 voice and extended Episode 3 instrumental. [MP4](Tagalog/Masters/Gabriel-Ep04.mp4). No public upload.
 
 [Pinya V8](Tagalog/11-Pinya/Pinya-V8-Orbit.mp4) • Silent 12-second 360° glossy 2.5D turnaround test. [Views](Tagalog/11-Pinya/Pinya-V8-Views.jpg) • [Blender](Tagalog/11-Pinya/Pinya-V8-Orbit.blend). Directional redraw study only, pending creator review. V7 retains the voiced performance.

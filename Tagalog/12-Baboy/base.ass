@@ -1,0 +1,24 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Info,Open Sans ExtraBold,48,&H00B1EAFF,&H000000FF,&H00231710,&H80160907,-1,0,0,0,100,100,1,0,1,4,2,8,30,30,190,1
+Style: Title,Open Sans ExtraBold,64,&H00FFFFFF,&H000000FF,&H00231710,&H80160907,-1,0,0,0,100,100,1,0,1,5,2,8,30,30,200,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:26.76,0:00:30.55,Title,,0,0,0,,{\fad(140,180)}TAIL BITING
+Dialogue: 0,0:00:28.25,0:00:30.55,Info,,0,0,0,,{\pos(540,279)\fad(180,190)}Pagkagat sa buntot
+Dialogue: 0,0:00:31.04,0:00:33.55,Title,,0,0,0,,{\fad(160,160)}SIKSIKAN
+Dialogue: 0,0:00:37.70,0:00:41.15,Info,,0,0,0,,{\fad(160,160)}PANGANIB NG KAGAT
+Dialogue: 0,0:00:43.05,0:00:47.43,Title,,0,0,0,,{\fad(160,155)}IMPEKSIYON
+Dialogue: 0,0:00:53.59,0:00:56.04,Title,,0,0,0,,{\fad(130,120)}TAIL DOCKING
+Dialogue: 0,0:01:00.80,0:01:04.70,Info,,0,0,0,,{\fad(160,140)}MAY PANGANIB PA RIN
+Dialogue: 0,0:01:05.12,0:01:08.39,Title,,0,0,0,,{\fad(180,130)}SAPAT NA ESPASYO
+Dialogue: 0,0:01:08.47,0:01:10.20,Title,,0,0,0,,{\fad(130,130)}SARIWANG HANGIN
+Dialogue: 0,0:01:10.28,0:01:11.58,Title,,0,0,0,,{\fad(130,110)}PAGKAIN
+Dialogue: 0,0:01:12.50,0:01:15.10,Title,,0,0,0,,{\fad(130,170)}DAYAMI
