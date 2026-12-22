@@ -1,6 +1,8 @@
 # Current handoff • Tagalog Shorts
 
 Read [AGENTS.md](AGENTS.md) for creative direction and [PASTE.txt](PASTE.txt) for the next account. That account needs access to the private GitHub repository. Chat history and Space links may be unavailable there.
+[Episode 4 • Ang Siyam na Selyo](Tagalog/Singsing-Ep04/README.md) • 297 s vertical review cut, 155 yellow subtitles, new December 22 voice and extended Episode 3 instrumental. [MP4](Tagalog/Masters/Gabriel-Ep04.mp4). No public upload.
+
 [Pinya V8](Tagalog/11-Pinya/Pinya-V8-Orbit.mp4) • Silent 12-second 360° glossy 2.5D turnaround test. [Views](Tagalog/11-Pinya/Pinya-V8-Views.jpg) • [Blender](Tagalog/11-Pinya/Pinya-V8-Orbit.blend). Directional redraw study only, pending creator review. V7 retains the voiced performance.
 
 [Pinya V7 acting test](Tagalog/11-Pinya/Acting-V7.md) • 12s glossy bean test with planted feet, staggered gestures and catch recoil. Preserve V6 as baseline. Full directional turnaround pending.
