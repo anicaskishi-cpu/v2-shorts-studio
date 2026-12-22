@@ -94,3 +94,11 @@ Run bash audio.sh and use the same dependencies as the original.
     bash preview6.sh
 
 The native scene has packed drawings and audio, custom normals, coat and keyframed expressions. The exact highlight, view-linked texture motion, grading and white subtitles are part of the scripted MP4 pass. The clearance test covers the barong vs the table and planting bed only.
+
+## V8
+
+Silent 12 s turntable in the Pinya clearing. Compare frames 1, 181, 361 and 541. A single camera travels around both characters. Actors stand diagonally, so each profile is visible. Expect brief foreground occlusion during the two raised crossings. The table and fruit have been restaged off-axis. Hills and crops extend behind the old camera.
+
+Each actor uses one open convex card for head and torso. turns.py draws the direction-dependent ink features, hairline, shirt and back details based on each actor's own bearing. Limbs remain spatial. These are new procedural drawings for the turnaround study. Speech shapes and the scripted V7 business are deliberately excluded.
+
+Run orbit.py with the Pinya bpy environment then bash finish8.sh for the GL preview and four-view sheet. Run bake8.py for the native Blender timeline. As with V7, the packed atlas is a lighter texture preview and the native lights differ from gloss.glsl. Keep the atlas offsets on integer frames. Changing the camera path requires rebaking the view-dependent drawings.

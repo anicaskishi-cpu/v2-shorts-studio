@@ -1,6 +1,8 @@
 # Current handoff • Tagalog Shorts
 
 Read [AGENTS.md](AGENTS.md) for creative direction and [PASTE.txt](PASTE.txt) for the next account. That account needs access to the private GitHub repository. Chat history and Space links may be unavailable there.
+[Pinya V8](Tagalog/11-Pinya/Pinya-V8-Orbit.mp4) • Silent 12-second 360° glossy 2.5D turnaround test. [Views](Tagalog/11-Pinya/Pinya-V8-Views.jpg) • [Blender](Tagalog/11-Pinya/Pinya-V8-Orbit.blend). Directional redraw study only, pending creator review. V7 retains the voiced performance.
+
 [Pinya V7 acting test](Tagalog/11-Pinya/Acting-V7.md) • 12s glossy bean test with planted feet, staggered gestures and catch recoil. Preserve V6 as baseline. Full directional turnaround pending.
 
 [Pinya V6](Tagalog/11-Pinya/README.md#v6) • Creator requested glossy 2.5D again. Keep the original drawn actors on one curved surface each with moving highlights, facial stretch and directional shading. Keep the 3D Pinya set and camera. V5 solid actors retired. [12s preview](Tagalog/11-Pinya/Pinya-V6-Preview.mp4) • [Blender](Tagalog/11-Pinya/Pinya-V6-Gloss.blend).
