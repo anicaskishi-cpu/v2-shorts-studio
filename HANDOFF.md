@@ -1,5 +1,6 @@
 # Current handoff • Tagalog Shorts
 
+[Gabriel Part 5](Tagalog/Masters/Gabriel-Ep05.mp4) • [Project instructions](Tagalog/Singsing-Ep05/README.md). The third seal cracks. The elder has not answered Gabriel yet. No public upload.
 **New account?** Start with [CODEX-ALL-IN-ONE.md](CODEX-ALL-IN-ONE.md) for both pages, the latest masters, the voice edit and the new-chat prompt.
 
 Read [AGENTS.md](AGENTS.md) for creative direction and [PASTE.txt](PASTE.txt) for the next account. That account needs access to the private GitHub repository. Chat history and Space links may be unavailable there.

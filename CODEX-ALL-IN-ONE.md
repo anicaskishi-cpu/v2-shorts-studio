@@ -1,6 +1,6 @@
 # V2 Shorts Studio | Taizn Clips at Sino Nag Tanong?
 
-**Basahin muna ito sa bagong account.** Snapshot ng production hanggang sa vertical revision ng *Mama, May Oras Na Ako…* sa commit `405128a`. Ang huling creative request na nasagot ay SEO ng Mama. Walang pending na render, upload o napiling bagong topic sa puntong ito. Kung may mas bagong bilin sa chat o mas bagong commit, iyon ang sundin.
+**Pinakabagong milestone** — Gabriel Part 5, Ang Pagyukod ng Siyam na Grandmaster. Buong vertical video para sa review. Wala pang public upload o bagong recording para sa Part 6. Basahin ang pinakabagong feedback ng creator bago ituloy.
 
 ## 1. Unang mensahe para sa bagong Codex
 
@@ -22,7 +22,7 @@ Taizn Clips ang educational comedy nina Mang Daks at Mang Jose. Sino Nag Tanong?
 |---|---|---|
 | “Kay Mang Daks at Mang Jose uli” | `Tagalog/Masters/Palay-V2.mp4` at `Pinya.mp4` | Palay V2 ang latest cut. Pinya ang visual benchmark. Wala pang napiling kasunod. |
 | “Yung Mama” | `Tagalog/Masters/Mama-Vertical.mp4` | Buong 10:00, 9:16, 1080×1920, 30 fps, yellow captions. Naibigay na ang SEO. Wala pang sinabi ang creator na final-approved o posted. |
-| “Yung singsing / Gabriel / cultivation” | `Tagalog/Masters/Gabriel-Ep04.mp4` at `Tagalog/Singsing-Ep04/Final.srt` | Episode 4 ang pinakahuling episode. Kung ipagpapatuloy, Episode 5 ang susunod. |
+| “Yung singsing / Gabriel / cultivation” | `Tagalog/Masters/Gabriel-Ep05.mp4`, `Tagalog/Singsing-Ep05/Final.srt` | Part 5 ang latest. Part 6 ang kasunod. |
 | “YouTube compilation” | `Tagalog/Masters/Ang-Wakas.mp4` at `Tagalog/Ang-Wakas/` | Hiwalay na 16:9 project ng Episodes 1–3. Hindi ito ang aspect ratio ng Mama. |
 | “SEO” o “thumbnail” | Pinakahuling aktibong kuwento at aktuwal na frame | Deliver requested item directly. Huwag magpalit ng paksa. |
 
@@ -144,7 +144,8 @@ Emotional betrayal na naging Chinese-drama-inspired cultivation. Sa susunod na e
 - Episode 1 sa `Tagalog/04-Singsing/Singsing-Full.mp4`. Sampung taon, papag at pang-aapi, iniipong ₱150, singsing, pagtataksil sa hotel at pag-alis. Thumbnail concept “10 TAON, SINAYANG?! 💔”.
 - Episode 2 sa `Tagalog/Singsing-Ep02`. Pagkakatuklas sa sakripisyo at koneksyon sa Monteverde, mga kotse at family reveal. Huwag tumalon nang biglaan o maglagay ng mahabang recap.
 - Episode 3 sa `Tagalog/Singsing-Ep03`. Ituloy ang cultivation, hindi puro CEO reveal. Gamitin ang Final.srt at final-shots.txt. Ang user instrumental ang kapalit ng naunang music. Thumbnail “SIYA ANG BOSS?! 😱” na may golden aura, pera at luxury convoy ang naunang concept.
-- Episode 4 sa `Tagalog/Singsing-Ep04`, *Ang Siyam na Selyo*. Sa Monteverde Tower, kasunod ng tanong ni Isabella, uminom si Marco ng ipinagbabawal na pill. Bumigay ang ikalawang selyo. Sa templo, nabasag ang kampana. “Gisingin ang lahat ng matatanda ng angkan.” “Bakit po, Dakilang Guro?” **“Bumalik na ang ating emperador.”** Itutuloy. Kung Episode 5 ang hiling, ito ang tulay. Huwag mag-imbento na may na-record nang sequel. Reklamo ng creator ang templated props, lugar at pagsara ng kurtina. Ipakita ang aktuwal na mekanika sa susunod.
+- Episode 4 sa `Tagalog/Singsing-Ep04`, *Ang Siyam na Selyo*. Sa Monteverde Tower, kasunod ng tanong ni Isabella, uminom si Marco ng ipinagbabawal na pill. Bumigay ang ikalawang selyo. Sa templo, nabasag ang kampana. “Gisingin ang lahat ng matatanda ng angkan.” “Bakit po, Dakilang Guro?” **“Bumalik na ang ating emperador.”** Itutuloy. Ito ang naging tulay sa Episode 5. Huwag mag-imbento na may na-record nang sequel. Reklamo ng creator ang templated props, lugar at pagsara ng kurtina. Ipakita ang aktuwal na mekanika sa susunod.
+- Part 5 sa `Tagalog/Singsing-Ep05`. Si Marco ay bumalik sa ikaapat na antas. Iniwan ni Mama ang alaala at teknik na Pagbabalik ng Isang Libong Agos. Nakita ni Sofia ang pagluhod ng mga grandmaster. May tatlong pulang marka sa palad ng matandang nag-abot ng singsing. Unang bitak pa lang sa ikatlong selyo. Nagtapos sa tanong na “Ikaw ba ang pumatay sa mama ko?” Hindi pa kumpirmado kung sino ang pumatay. I-check ang README, script at final video.
 - `Tagalog/Ang-Wakas/` ang stitched YouTube version. Alisin ang repetitive recaps sa compilation, panatilihin ang natural na tulay at bagong instrumental. Para sa Gabriel pipeline, tingnan ang per-folder README, Node dependencies sa 04-Singsing, Python sync scripts, FFmpeg at Blender set files. Ang Temple.blend ay set lamang.
 
 ## 8. Asset library at pagpili ng tool
@@ -575,3 +576,29 @@ Mula sa Final.srt, huling minuto para sa continuity.
 ```
 
 **Paalala sa susunod na handoff.** I-update muna ang status sa itaas at ilista ang bagong master, audio source, naging desisyon, feedback at verified backup. Panatilihin ang naunang chapters bilang project history.
+
+## E. Part 5 • aktuwal na subtitle ending at timecodes
+
+Master Gabriel-Ep05.mp4 • 1080×1920 • 30 fps • 9:10.53. Gumamit ng original 3D sets at depth-tested glossy bean rig. Tantiya ang visemes. Reference ang Pinya para sa grounded integration.
+
+```text
+00:08:45,480 kaniyang palad.
+00:08:46,950 Dahan-dahang ngumiti
+00:08:48,320 ang matanda.
+00:08:49,790 Mukhang… May naiwan pa
+00:08:51,340 palang mensahe sa inyo
+00:08:53,140 ang inyong ina.
+00:08:54,860 Biglang humigpit ang
+00:08:55,830 kamao ni Gabriel.
+00:08:56,640 At sa loob ng
+00:08:57,450 kaniyang katawan…
+00:08:59,130 Nagkaroon ng unang
+00:09:00,360 bitak ang
+00:09:01,330 ikatlong selyo.
+00:09:02,770 Bago kita hayaang
+00:09:04,190 tumayo… Sagutin mo
+00:09:05,380 muna ang tanong ko.
+00:09:06,760 Ikaw ba ang pumatay
+00:09:08,030 sa mama ko?
+00:09:08,900 Itutuloy…
+```
