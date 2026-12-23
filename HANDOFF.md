@@ -1,5 +1,7 @@
 # Current handoff • Tagalog Shorts
 
+**New account?** Start with [CODEX-ALL-IN-ONE.md](CODEX-ALL-IN-ONE.md) for both pages, the latest masters, the voice edit and the new-chat prompt.
+
 Read [AGENTS.md](AGENTS.md) for creative direction and [PASTE.txt](PASTE.txt) for the next account. That account needs access to the private GitHub repository. Chat history and Space links may be unavailable there.
 [Mama vertical revision](Tagalog/Masters/Mama-Vertical.mp4) • Current 9:16, 1080x1920, 30 fps. See Tagalog/Mama/README.md. Keep the prior mix. Mouth shapes are estimated.
 [Mama • Sino Nag Tanong](Tagalog/Mama/README.md) • 10-minute [review animatic](Tagalog/Masters/Mama-Review.mp4), Luz and Rafi, Episode 3 user instrumental. Pending art and timing review. No public upload.
